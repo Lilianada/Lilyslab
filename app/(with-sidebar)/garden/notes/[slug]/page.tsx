@@ -147,11 +147,11 @@ export default async function NotesPage({ params }: NoteRouteParams) {
 
           <NotesMarkdownWrapper content={note.content} />
         </div>
-        <PostConnections href={`/garden/notes/${slug}`} />
+        {/* <PostConnections href={`/garden/notes/${slug}`} />
         {(() => {
           const seo = postSeo("note", slug);
           return seo ? <JsonLd data={articleJsonLd(seo)} /> : null;
-        })()}
+        })()} */}
         <Webmentions path={`/garden/notes/${slug}`} />
         <Replies page={`notes/${slug}`} title={note.title} />
       </div>

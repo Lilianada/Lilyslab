@@ -119,11 +119,11 @@ export default async function EssaySlugPage({ params }: PageProps) {
           <EssayMarkdownWrapper content={content} />
         </div>
 
-        <PostConnections href={`/garden/essays/${slug}`} />
+        {/* <PostConnections href={`/garden/essays/${slug}`} />
         {(() => {
           const seo = postSeo("essay", slug);
           return seo ? <JsonLd data={articleJsonLd(seo)} /> : null;
-        })()}
+        })()} */}
         <Webmentions path={`/garden/essays/${slug}`} />
         <Replies page={`essays/${slug}`} title={data.title || slug} />
       </div>

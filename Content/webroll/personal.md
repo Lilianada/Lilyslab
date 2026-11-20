@@ -272,3 +272,31 @@ type: webroll
 category: personal
 id: personal-019
 ---
+
+---
+publish: true
+title: "kening zhu"
+url: https://keningzhu.com/
+date: 2026-11-20
+tags:
+  - personal-site
+  - creativity
+notes: "Kening's personal site: writing, courses, art, film and a podcast about inner worlds and creative practice."
+type: webroll
+category: personal
+id: personal-020
+---
+
+---
+publish: true
+title: "marie groover"
+url: https://www.mariegroover.com/about
+date: 2026-11-20
+tags:
+  - personal-site
+  - writing
+notes: "Marie's reflective personal site: rotating contemplations, philosophical archives and writing."
+type: webroll
+category: personal
+id: personal-021
+---

@@ -9,7 +9,7 @@ published: true
 type: evergreen
 ---
 
-I, like many others in that community of [[indie web]] owners and [[webmasters]], decided that I wanted a digital-garden ecosystem: one that existed for itself, without the need for likes, retweets or followers. I wanted people to discover my digital garden not because an "algorithm" pushed my "content" to them, but because they were exploring the web and [[serendipitously]] encountered Lilyslab.
+I, like many others in that community of [[IndieWeb]] owners and [[webmasters]], decided that I wanted a digital-garden ecosystem: one that existed for itself, without the need for likes, retweets or followers. I wanted people to discover my digital garden not because an "algorithm" pushed my "content" to them, but because they were exploring the web and [[serendipitously]] encountered Lilyslab.
 
 I built this website because I wanted a place where I could nurture my ideas, writings, projects, and research work and have them accumulate over time. I also wanted to do it in public as a way of meeting like-minded individuals. I am constantly planting seeds (notes) that reflect my thinking and are meant to stay evergreen[^1].
 

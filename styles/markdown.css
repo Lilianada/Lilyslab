@@ -251,3 +251,12 @@
 .dark .markdown-content a.backlink:hover {
   color: hsl(var(--lightBlue));
 }
+
+/*
+ * Trying DM Mono for essay text. Every <p> is given PP Mori in tailwind.config.ts,
+ * so the font has to be set on the text elements themselves, not just inherited.
+ * Code blocks keep their own mono font.
+ */
+.essay-dm-mono :is(p, li, blockquote, td, th, h1, h2, h3, h4, h5, h6, figcaption) {
+  font-family: var(--font-dm-mono), monospace;
+}
