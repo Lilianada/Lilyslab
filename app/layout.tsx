@@ -6,6 +6,10 @@ import { AuthProvider } from "@/contexts/auth-context"
 import { Toaster } from "@/components/ui/sonner"
 import { GeistSans } from 'geist/font/sans';
 import { GeistMono } from 'geist/font/mono';
+import { DM_Mono } from 'next/font/google';
+
+// Trying DM Mono for essay text. Downloaded at build time and served from this site.
+const dmMono = DM_Mono({ subsets: ['latin'], weight: ['300', '400', '500'], style: ['normal', 'italic'], variable: '--font-dm-mono', display: 'swap' });
 import { VisitorBeacon } from "@/components/analytics/VisitorBeacon"
 import { PersonStructuredData, WebsiteStructuredData } from '@/components/structured-data';
 import FloatingMusicPlayer from '@/components/audio/floating-music-player';
@@ -103,7 +107,7 @@ export default function RootLayout({
   // Next.js handles this automatically based on route groups
 
   return (
-    <html lang="en" suppressHydrationWarning className={`scroll-smooth ${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`scroll-smooth ${GeistSans.variable} ${GeistMono.variable} ${dmMono.variable}`}>
       <head>
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />

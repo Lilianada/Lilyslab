@@ -23,6 +23,7 @@ const config = {
     extend: {
       fontFamily: {
         nitti: ["Nitti", "monospace"],
+        dmmono: ["var(--font-dm-mono)", "monospace"],
         ppmori: ["PP Mori", "sans-serif"],
         heart: ["Rainy Hearts", "cursive"],
         poem: ["Sorts Mill Goudy", "serif"],

@@ -15,8 +15,11 @@ interface EssayMarkdownWrapperProps {
 
 export function EssayMarkdownWrapper({ content }: EssayMarkdownWrapperProps) {
   return (
-    <Suspense fallback={<MarkdownSkeleton />}>
-      <MarkdownRenderer content={content} />
-    </Suspense>
+    // Essay text is set in DM Mono for now, to try it out. Remove "font-dmmono essay-dm-mono" to go back.
+    <div className="">
+      <Suspense fallback={<MarkdownSkeleton />}>
+        <MarkdownRenderer content={content} />
+      </Suspense>
+    </div>
   );
 }
