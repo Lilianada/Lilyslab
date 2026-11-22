@@ -139,10 +139,10 @@ export default async function NotesPage({ params }: NoteRouteParams) {
                     ))}
                   </div>
                 )}
+            {note.aiEdited && <AiEditedBadge className="mt-2" />}
               </div>
             </div>
-            <h1 className="text-xl font-semibold">{note.title}</h1>
-            {note.aiEdited && <AiEditedBadge className="mt-2" />}
+            <h1 className="text-2xl font-semibold">{note.title}</h1>
           </header>
 
           <NotesMarkdownWrapper content={note.content} />
