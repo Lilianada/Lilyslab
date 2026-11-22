@@ -98,10 +98,10 @@ export default async function EssaySlugPage({ params }: PageProps) {
                     ))}
                   </div>
                 )}
+                {isAiEdited(data) && <AiEditedBadge className="mt-2" />}
               </div>
             </div>
-            <h1 className="text-xl font-semibold">{data.title}</h1>
-            {isAiEdited(data) && <AiEditedBadge className="mt-2" />}
+            <h1 className="text-2xl font-semibold">{data.title}</h1>
           </header>
 
           {data.coverImage && (

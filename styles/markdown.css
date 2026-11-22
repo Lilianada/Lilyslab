@@ -1,6 +1,6 @@
 /* Custom markdown styles */
 .markdown-content {
-  @apply text-foreground prose dark:prose-invert max-w-none mt-4 text-[14px] leading-7 sm:text-[15px] sm:leading-[1.8] sm:tracking-wide ;
+  @apply text-foreground prose dark:prose-invert max-w-none mt-4 text-[14px] leading-7 sm:text-[16px] sm:leading-[1.8] sm:tracking-wide font-sans;
   @apply [&_img]:rounded-lg [&_blockquote]:border-l [&_blockquote]:border-muted/50 [&_blockquote]:pl-4;
 }
 

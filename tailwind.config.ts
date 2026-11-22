@@ -24,7 +24,7 @@ const config = {
       fontFamily: {
         nitti: ["Nitti", "monospace"],
         dmmono: ["var(--font-dm-mono)", "monospace"],
-        ppmori: ["PP Mori", "sans-serif"],
+        // ppmori: ["PP Mori", "sans-serif"],
         heart: ["Rainy Hearts", "cursive"],
         poem: ["Sorts Mill Goudy", "serif"],
         sans: ["var(--font-geist-sans)", ...defaultTheme.fontFamily.sans],
