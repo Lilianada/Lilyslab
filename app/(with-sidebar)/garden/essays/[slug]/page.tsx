@@ -9,6 +9,8 @@ import path from "path";
 import matter from "gray-matter";
 import Image from "next/image";
 import { PostConnections } from "@/components/garden/PostConnections";
+import { PrevNext } from "@/components/layout/prev-next";
+import { getNeighbours } from "@/lib/garden/posts";
 import { JsonLd } from "@/components/structured-data";
 import { postSeo } from "@/lib/garden/seo";
 import { articleJsonLd, postMetadata } from "@/lib/seo";
@@ -119,11 +121,13 @@ export default async function EssaySlugPage({ params }: PageProps) {
           <EssayMarkdownWrapper content={content} />
         </div>
 
-        {/* <PostConnections href={`/garden/essays/${slug}`} />
+        <PrevNext {...getNeighbours(`/garden/essays/${slug}`)} />
+        {/* <PostConnections href={`/garden/essays/${slug}`} /> */}
+        {/* Search engine data (who wrote this and when). Invisible on the page. */}
         {(() => {
           const seo = postSeo("essay", slug);
           return seo ? <JsonLd data={articleJsonLd(seo)} /> : null;
-        })()} */}
+        })()}
         <Webmentions path={`/garden/essays/${slug}`} />
         <Replies page={`essays/${slug}`} title={data.title || slug} />
       </div>

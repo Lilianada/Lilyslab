@@ -511,3 +511,16 @@ tags:
 type: website
 id: website-041
 ---
+
+---
+publish: true
+title: "Fabric: Learn"
+url: https://fabric.so/de/learn
+createdAt: 2026-11-22
+tags:
+  - note-taking
+  - digital-garden
+  - pkm
+type: website
+id: website-042
+---

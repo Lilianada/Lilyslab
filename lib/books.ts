@@ -42,8 +42,16 @@ export function getAllBooks(): Book[] {
     for (const file of files) {
       const filePath = path.join(folderPath, file);
       const fileContents = fs.readFileSync(filePath, 'utf8');
-      const { data } = matter(fileContents);
-      
+      // A typo in one book's front matter (like a field listed twice) skips that
+      // book instead of breaking the whole bookshelf.
+      let data: Record<string, any>;
+      try {
+        data = matter(fileContents).data;
+      } catch (error) {
+        console.error(`Skipping ${folder}/${file}: its front matter can't be read.`, error);
+        continue;
+      }
+
       // Skip if explicitly marked as not published
       if (data.publish === false) continue;
 
