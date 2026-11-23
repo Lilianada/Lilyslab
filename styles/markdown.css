@@ -120,12 +120,12 @@
 .markdown-content a {
   @apply text-steelBlue dark:text-lightBlue no-underline hover:text-steelBlue/80 transition-colors;
 }
-/* The site-wide link hover: a thin, faded underline. */
+/* Links in the writing get a plain underline on hover. */
 .markdown-content a:not(.backlink):not(.footnote-ref):hover {
   text-decoration-line: underline;
+  text-decoration-color: currentColor;
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.25em;
-  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 0.2em;
 }
 
 /* Image styling */

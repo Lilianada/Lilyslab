@@ -321,3 +321,18 @@ export function getRelated(href: string, limit = 4): GardenPost[] {
 
 /** Most recently tended first. */
 export const byLastTended = (a: GardenPost, b: GardenPost) => b.lastUpdated.localeCompare(a.lastUpdated);
+
+/**
+ * The essays (or notes) either side of this one, in the order the garden lists
+ * them: by when they were last tended. Prev is the one tended just before, Next just after.
+ */
+export function getNeighbours(href: string) {
+  const post = getGardenPosts().find((p) => p.href === href);
+  if (!post) return {};
+  const sameKind = getGardenPosts()
+    .filter((p) => p.kind === post.kind)
+    .sort((a, b) => a.lastUpdated.localeCompare(b.lastUpdated) || a.title.localeCompare(b.title));
+  const index = sameKind.findIndex((p) => p.href === href);
+  const link = (p?: GardenPost) => (p ? { title: p.title, href: p.href } : undefined);
+  return { prev: link(sameKind[index - 1]), next: link(sameKind[index + 1]) };
+}

@@ -159,7 +159,7 @@
   :root {
     /* Light mode */
     --background: 0 0% 100%; /* #ffffff */
-    --foreground: 0 0% 4%; /* #0a0a0a */
+    --foreground:#151414; /* #0a0a0a */
     --card: 210 1% 98%; /* #ebedef - light zinc */
     --card-foreground: 0 0% 8%; /* #101010 */
     --popover: 0 0% 100%; /* #ffffff */
@@ -253,27 +253,6 @@
   a,
   button {
     @apply transition-colors duration-200;
-  }
-
-  /*
-   * Every link gets the same quiet hover: a thin underline in a faded version of
-   * its own colour. :where() keeps this weaker than any class, so links with
-   * their own hover style (or a no-underline class) keep it.
-   */
-  :where(a) {
-    text-decoration-color: transparent;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.25em;
-    transition-property: color, background-color, border-color, opacity, text-decoration-color;
-  }
-  :where(a):hover,
-  :where(a):focus-visible {
-    text-decoration-line: underline;
-    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
-  }
-  /* Links that wrap a picture or a whole card don't need a line under them. */
-  :where(a:has(img, video, canvas, h2, h3, article)):hover {
-    text-decoration-line: none;
   }
 
   p {

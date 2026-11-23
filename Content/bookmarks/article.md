@@ -2479,3 +2479,28 @@ tags:
 type: article
 id: article-200
 ---
+
+---
+publish: true
+title: "My own little patch"
+url: https://rachsmith.com/my-own-little-patch
+createdAt: 2026-11-22
+tags:
+- personal-website
+- indie-web
+type: article
+id: article-201
+---
+
+---
+publish: true
+title: "Being an imperfect gardener of my digital garden"
+url: https://elizabethtai.com/2023/07/06/being-an-imperfect-gardener-of-my-digital-garden/
+createdAt: 2026-11-22
+tags:
+- digital-garden
+- blogging
+- writing
+type: article
+id: article-202
+---
