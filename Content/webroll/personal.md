@@ -300,3 +300,17 @@ type: webroll
 category: personal
 id: personal-021
 ---
+
+---
+publish: true
+title: "LMNT"
+url: https://lmnt.me/
+date: 2026-11-25
+tags:
+  - personal-site
+  - design
+notes: "Louie Mantia's personal site: a blog, icons, wallpapers, photos and lots of little corners to explore."
+type: webroll
+category: personal
+id: personal-022
+---

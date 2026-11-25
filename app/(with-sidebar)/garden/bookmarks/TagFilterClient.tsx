@@ -1,4 +1,5 @@
 "use client";
+import { newestFirst } from "@/lib/garden/bookmark-order";
 import React, { useState } from "react";
 import type { Bookmark } from "@/lib/garden/bookmarks";
 import { BookmarkItem } from "@/components/digital-garden/bookmark/BookmarkItem";
@@ -66,12 +67,9 @@ export default function TagFilterClient({ bookmarks }: Props) {
   }, []);
   // Sort bookmarks based on selected order
   const sortedBookmarks = [...bookmarks].sort((a, b) => {
-    // Convert to Date objects for safe comparison
-    const dateA = new Date(a.created);
-    const dateB = new Date(b.created);
-    
-    // Sort based on selected order
-    return sortOrder === 'newest' ? dateB.getTime() - dateA.getTime() : dateA.getTime() - dateB.getTime();
+    // Newest first by day added, then by id for bookmarks added the same day.
+    const order = newestFirst({ id: a.id, date: a.created }, { id: b.id, date: b.created });
+    return sortOrder === 'newest' ? order : -order;
   });
   
   // Apply tag, category and search filtering

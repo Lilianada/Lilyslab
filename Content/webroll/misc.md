@@ -856,3 +856,17 @@ type: webroll
 category: misc
 id: misc-062
 ---
+
+---
+publish: true
+title: "Interesting websites for curious minds"
+url: https://www.bored.com/interesting-websites/
+date: 2026-11-25
+tags:
+  - web-discovery
+  - curiosity
+notes: "Bored.com's list of interactive tools, live trackers, maps and archives worth getting lost in."
+type: webroll
+category: misc
+id: misc-063
+---
