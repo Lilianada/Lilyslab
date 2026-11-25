@@ -216,7 +216,7 @@ export default async function HomePage() {
                 <MusicPlayerWidget
                   imageUrl="/images/lily_flower.jpeg"
                   title="Welcome to my digital garden and personal playground!"
-                  artist="Written by Lily, recorded with Play.ai"
+                  artist="Recorded by Lily"
                 />
               </div>
             </div>

@@ -106,6 +106,7 @@ export default function GuestbookPage() {
           <div className="flex flex-col font-mono text-xs text-muted-foreground">
             <div>Created: April 10, 2025</div>
             <div>Last updated: November 5, 2026</div>
+            {!isLoading && entries.length > 0 && <div>Signatures: {entries.length}</div>}
           </div>
         </header>
 

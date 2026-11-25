@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { newestFirst } from "@/lib/garden/bookmark-order";
 import fs from 'fs/promises';
 import path from 'path';
 import matter from 'gray-matter';
@@ -70,11 +71,7 @@ export async function GET() {
     }
 
     // Sort by date (newest first)
-    bookmarks.sort((a, b) => {
-      const dateA = new Date(a.createdAt);
-      const dateB = new Date(b.createdAt);
-      return dateB.getTime() - dateA.getTime();
-    });
+    bookmarks.sort((a, b) => newestFirst({ id: a.id, date: a.createdAt }, { id: b.id, date: b.createdAt }));
 
     return NextResponse.json(bookmarks);
   } catch (error) {

@@ -1,3 +1,4 @@
+import { newestFirst } from "./bookmark-order";
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
@@ -103,15 +104,8 @@ export async function getBookmarks(): Promise<Bookmark[]> {
     }
   }
   
-  // Sort from newest to oldest by date (created)
-  allBookmarks.sort((a, b) => {
-    // Convert to Date objects for safe comparison
-    const dateA = new Date(a.created);
-    const dateB = new Date(b.created);
-    
-    // Sort newest first
-    return dateB.getTime() - dateA.getTime();
-  });
+  // Newest first; same-day bookmarks by id (see bookmark-order.ts).
+  allBookmarks.sort((a, b) => newestFirst({ id: a.id, date: a.created }, { id: b.id, date: b.created }));
   
   return allBookmarks;
 }
@@ -150,15 +144,8 @@ export async function getLegacyBookmarks(): Promise<Bookmark[]> {
     };
   }).filter(Boolean) as Bookmark[];
   
-  // Sort from newest to oldest by date (created)
-  bookmarks.sort((a, b) => {
-    // Convert to Date objects for safe comparison
-    const dateA = new Date(a.created);
-    const dateB = new Date(b.created);
-    
-    // Sort newest first
-    return dateB.getTime() - dateA.getTime();
-  });
+  // Newest first; same-day bookmarks by id (see bookmark-order.ts).
+  bookmarks.sort((a, b) => newestFirst({ id: a.id, date: a.created }, { id: b.id, date: b.created }));
   
   return bookmarks;
 }
