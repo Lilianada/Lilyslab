@@ -42,7 +42,7 @@ export default async function LessonPage({ params }: Props) {
             href={track.href}
             className="font-mono text-xs text-muted-foreground hover:text-foreground"
           >
-            ← {track.title}
+            ← Back
           </Link>
           <h1 className="mb-2 mt-3 text-xl font-semibold">{lesson.title}</h1>
           <div className="flex flex-col font-mono text-xs text-muted-foreground">
