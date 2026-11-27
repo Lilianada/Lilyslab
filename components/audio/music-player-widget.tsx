@@ -5,7 +5,10 @@ import { useState, useEffect, useRef } from "react";
 import { Play, Pause, Volume2 } from "lucide-react";
 import { format } from "date-fns";
 
-const AUDIO_FILE = "/audio/intro.mp3";
+// When you record a new intro, save it under a new name (e.g. intro-2027-01.mp3) and
+// change this line. Browsers keep audio for a day or more, so reusing a name
+// means some visitors keep hearing the old one.
+const AUDIO_FILE = "/audio/intro-2026-11.mp3";
 const PROJECT_ID = process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID;
 
 const formatTime = (seconds: number): string => {

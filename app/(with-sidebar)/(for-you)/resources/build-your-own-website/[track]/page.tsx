@@ -56,7 +56,7 @@ export default async function TrackPage({ params }: Props) {
         {track.description && <p className="mt-2 text-sm text-muted-foreground">{track.description}</p>}
         {position === 0 && (
           <Link
-            href="/garden/essays/why-you-should-own-a-website"
+            href="/garden/essays/you-should-own-a-personal-website"
             className="mt-4 inline-block text-sm underline decoration-primary decoration-2 underline-offset-2 hover:opacity-70"
           >
             Start with: Why you should own your own website →
