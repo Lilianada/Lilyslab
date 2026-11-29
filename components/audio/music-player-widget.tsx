@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { EVENTS, track } from "@/lib/analytics";
 import { useState, useEffect, useRef } from "react";
 import { Play, Pause, Volume2 } from "lucide-react";
 import { format } from "date-fns";
@@ -100,6 +101,7 @@ export const MusicPlayerWidget = ({
     }
 
     audio.play().catch((error) => console.error("Could not play intro:", error));
+    track(EVENTS.welcomeAudioPlay);
     setLastPlayed(format(new Date(), "MMM d, yyyy h:mm a"));
 
     const isLocalhost = ["localhost", "127.0.0.1"].includes(window.location.hostname);

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import { Dices } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { EVENTS, track } from "@/lib/analytics";
 
 let cachedPaths: string[] | null = null;
 
@@ -16,6 +17,7 @@ export function WanderButton({ variant = "icon" }: { variant?: "icon" | "link" }
   const wander = async () => {
     if (isWandering) return;
     setIsWandering(true);
+    track(EVENTS.randomPageClick, { from: pathname });
 
     try {
       cachedPaths ??= (await fetch("/api/wander").then((response) => response.json())) as string[];
