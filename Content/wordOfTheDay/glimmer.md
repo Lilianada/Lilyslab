@@ -3,12 +3,14 @@ date: 2026-05-16
 word: Glimmer
 pronunciation: /ˈɡlɪmər/
 partOfSpeech: noun, verb
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/glimmer_1"
 ---
 
 **Meaning:** 
-1. A faint or unsteady light.
-2. A small sign of hope, understanding, or possibility.
-3. (verb) To shine faintly or flicker.
+1. (noun) A small, unsteady light.
+2. (noun) A small sign of something.
+3. (verb) To shine with a small, unsteady light.
 
 **Example:** 
 - "a glimmer of candlelight in the distance"

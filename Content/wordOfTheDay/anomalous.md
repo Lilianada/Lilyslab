@@ -3,10 +3,12 @@ date: 2025-06-19
 word: Anomalous
 pronunciation: /əˈnɒmələs/
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/anomalous"
 ---
 
 **Meaning:** 
-1. Inconsistent with or deviating from what is usual, normal, or expected.
+1. Different from what is normal or expected.
 
 **Example:** "The scientist noted several anomalous readings in the data that didn't fit the expected pattern."
 

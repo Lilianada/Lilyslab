@@ -3,13 +3,14 @@ date: 2025-06-25
 word: Regurgitate  
 pronunciation: /rɪˈɡɜːrdʒɪteɪt/  
 partOfSpeech: verb
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/regurgitate"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. (formal) To bring food that has been swallowed back up into the mouth again.
+2. (disapproving) To repeat something you have heard or read without really thinking about it or understanding it.
 
-1. To bring swallowed food up again to the mouth; to vomit.
-2. To repeat information without understanding or thinking about it.
-    
 **Example:** "Students often regurgitate facts without truly comprehending their meaning."
 
 **Similar:**

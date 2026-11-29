@@ -3,13 +3,13 @@ date: 2025-06-29
 word: Reticulated  
 pronunciation: /rɪˈtɪkjʊleɪtɪd/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/reticulated"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Built, arranged or marked like a net or network, with many small squares or sections.
 
-1. Having a network of lines or features; arranged in a network or net-like structure.
-2. Having veins, fibers, or lines crossing or branching like a net.
-    
 **Example:** "The plant had beautifully reticulated leaves with intricate vein patterns."
 
 **Similar:**

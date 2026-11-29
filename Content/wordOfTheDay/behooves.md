@@ -3,11 +3,12 @@ date: 2025-07-06
 word: Behooves
 pronunciation: /bɪˈhuvz/
 partOfSpeech: verb
+source: "Oxford Learner's Dictionaries (behove)"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/behove"
 ---
 
 **Meaning:** 
-1. It is a duty or responsibility for someone to do something; it is necessary, proper, or advantageous for.
-2. To be necessary, proper, or advantageous for someone.
+1. It is right or necessary for somebody to do something.
 
 **Example:** "It behooves us to be more careful with our spending."
 

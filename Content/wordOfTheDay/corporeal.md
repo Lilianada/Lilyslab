@@ -3,12 +3,14 @@ date: 2025-06-25
 word: Corporeal  
 pronunciation: /kɔːˈpɔːriəl/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/corporeal"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. That can be touched; physical rather than spiritual.
+2. Of or for the body.
 
-1. Relating to a person's body, especially as opposed to their spirit; physical or material rather than spiritual.
-    
 **Example:** "The meditation helped her transcend corporeal concerns and find inner peace."
 
 **Similar:**

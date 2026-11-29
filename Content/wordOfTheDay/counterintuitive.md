@@ -3,10 +3,12 @@ date: 2025-06-16
 word: Counterintuitive
 pronunciation: /ˌkaʊntərɪnˈtuɪtɪv/
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/counter-intuitive"
 ---
 
 **Meaning:** 
-1. Contrary to intuition or to common-sense expectation.
+1. The opposite of what you would expect or what seems to be obvious.
 
 **Example:** "this explanation sounds perversely counter-intuitive"
 

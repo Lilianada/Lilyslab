@@ -3,12 +3,13 @@ date: 2025-07-22
 word: Tandem
 pronunciation: /ˈtændəm/
 partOfSpeech: noun, adverb
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/tandem"
 ---
 
 **Meaning:** 
-1. A bicycle with seats and pedals for two riders, one behind the other.
-2. A group of two people or things working together.
-3. Having two things arranged one in front of the other.
+1. (noun) A bicycle for two riders, one behind the other.
+2. (in tandem) If somebody/something works or happens in tandem with somebody/something else, they work together or happen at the same time.
 
 **Example:** "They worked in tandem to complete the project"
 

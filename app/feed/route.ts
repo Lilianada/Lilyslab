@@ -312,56 +312,6 @@ export async function GET(request: Request) {
     });
   });
 
-  // Server-side implementation of getAllDailyLogsData
-  async function getAllDailyLogsData(): Promise<LogData[]> {
-    const dailyLogsDirectory = path.join(process.cwd(), 'Content/dailyLogs');
-    
-    try {
-      const filenames = await fs.readdir(dailyLogsDirectory);
-      
-      const dailyLogsPromises = filenames
-        .filter((filename) => /\.mdx?$/.test(filename))
-        .map(async (filename) => {
-          const slug = filename.replace(/\.mdx?$/, '');
-          const fullPath = path.join(dailyLogsDirectory, filename);
-          
-          try {
-            const fileContents = await fs.readFile(fullPath, 'utf8');
-            const { data, content } = matter(fileContents);
-            
-            return {
-              slug,
-              frontmatter: {
-                title: `Daily Log - ${safeFormatDate(data.date)}`,
-                date: data.date,
-                published: true,
-                tags: ['daily-log'],
-                ...data
-              } as LogFrontmatter,
-              content
-            };
-          } catch (error) {
-            console.error(`Error processing daily log file ${filename}:`, error);
-            return null;
-          }
-        });
-        
-      const dailyLogs = (await Promise.all(dailyLogsPromises))
-        .filter((log): log is LogData => log !== null)
-        .sort((a, b) => {
-          const dateA = new Date(a.frontmatter.date);
-          const dateB = new Date(b.frontmatter.date);
-          return dateB.getTime() - dateA.getTime();
-        });
-        
-      return dailyLogs;
-    } catch (error) {
-      console.error("Error reading daily logs directory:", error);
-      return [];
-    }
-  }
-
-  // Server-side implementation of getAllMicroBlogData
   async function getAllMicroBlogData(): Promise<LogData[]> {
     const microBlogDirectory = path.join(process.cwd(), 'Content/microBlog');
     
@@ -463,28 +413,7 @@ export async function GET(request: Request) {
     }
   }
 
-  // Add daily logs to feed
-  const dailyLogs = await getAllDailyLogsData();
-  
-  dailyLogs.forEach((dailyLog: LogData) => {
-    const url = `${siteURL}/daily-logs/${dailyLog.slug}`;
-    
-    feed.addItem({
-      title: dailyLog.frontmatter.title,
-      id: url,
-      link: url,
-      description: dailyLog.content.substring(0, 150) + '...',
-      content: dailyLog.content,
-      author: [
-        {
-          name: "Lilian",
-          link: siteURL,
-        },
-      ],
-      date: new Date(safeFormatDate(dailyLog.frontmatter.date)),
-      ...(dailyLog.frontmatter.tags && dailyLog.frontmatter.tags.length > 0 && { category: dailyLog.frontmatter.tags.map(tag => ({ name: tag })) }),
-    });
-  });
+  // Daily logs are private, so they stay out of the feed.
 
   // Add micro blog posts to feed
   const microBlogs = await getAllMicroBlogData();

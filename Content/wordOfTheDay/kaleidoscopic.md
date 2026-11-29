@@ -3,13 +3,13 @@ date: 2025-06-29
 word: Kaleidoscopic  
 pronunciation: /kəˌlaɪdəˈskɒpɪk/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/kaleidoscopic"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Containing a lot of different parts that are always changing.
 
-1. Resembling a kaleidoscope, especially in having a constantly changing pattern or sequence of elements.
-2. Made up of a complex mix of elements; multicolored and continuously changing.
-    
 **Example:** "The festival was a kaleidoscopic display of costumes, music, and food from around the world."
 
 **Similar:**

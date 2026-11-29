@@ -3,12 +3,13 @@ date: 2025-06-29
 word: Intransigence  
 pronunciation: /ɪnˈtrænsɪdʒəns/  
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/intransigence"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. The quality in people of being unwilling to change their opinions or behaviour in a way that would be helpful to others.
 
-1. Refusal to compromise or agree; stubbornness or inflexibility.
-    
 **Example:** "The negotiations failed due to the intransigence of both parties."
 
 **Similar:**

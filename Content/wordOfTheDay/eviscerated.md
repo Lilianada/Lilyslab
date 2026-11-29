@@ -3,14 +3,14 @@ date: 2025-07-02
 word: Eviscerated  
 pronunciation: /ɪˈvɪsəreɪtɪd/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries (eviscerate)"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/eviscerate"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. To remove the inner organs of a body.
+2. To severely criticize, damage or defeat somebody/something.
 
-1. Having had the internal organs removed.
-2. Having been thoroughly deprived of vital content or significance.
-3. Completely destroyed or devastated.
-    
 **Example:** "His argument was eviscerated by the opposing counsel's detailed rebuttal."
 
 **Similar:**

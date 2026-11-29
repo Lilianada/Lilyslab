@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { AdminOnlyLink } from "@/components/layout/admin-only-link";
+import { ADMIN_ONLY_PATHS } from "@/lib/admin-only";
 import type { Metadata } from "next";
 import { ArrowRight, BookOpen, Flower2, Hammer, Sprout, Smile, type LucideIcon } from "lucide-react";
 import { formatDate } from "@/lib/utils";
@@ -82,10 +84,17 @@ const Bed = ({ bed }: { bed: (typeof BEDS)[number] }) => (
     <ul className="border-l border-dashed border-codeRed/60 pl-4 py-1">
       {bed.items.map((item) => (
         <li key={item.path}>
-          <Link href={item.path} className="group flex items-baseline gap-3 py-1.5">
-            <span className="shrink-0 text-xs group-hover:italic group-hover:text-codeRed">{item.title}</span>
-            <span className="min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground">{item.description}</span>
-          </Link>
+          {ADMIN_ONLY_PATHS.has(item.path) ? (
+            <AdminOnlyLink href={item.path} className="group flex items-baseline gap-3 py-1.5">
+              <span className="shrink-0 text-xs group-hover:italic group-hover:text-codeRed">{item.title}</span>
+              <span className="min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground">{item.description}</span>
+            </AdminOnlyLink>
+          ) : (
+            <Link href={item.path} className="group flex items-baseline gap-3 py-1.5">
+              <span className="shrink-0 text-xs group-hover:italic group-hover:text-codeRed">{item.title}</span>
+              <span className="min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground">{item.description}</span>
+            </Link>
+          )}
         </li>
       ))}
     </ul>

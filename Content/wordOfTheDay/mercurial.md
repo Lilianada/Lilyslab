@@ -3,14 +3,15 @@ date: 2025-06-29
 word: Mercurial  
 pronunciation: /mɜːˈkjʊəriəl/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/mercurial"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. (literary) Often changing or reacting in a way that is unexpected.
+2. (literary) Lively and quick.
+3. (specialist) Containing mercury.
 
-1. Subject to sudden or unpredictable changes of mood or mind.
-2. Volatile, sprightly, or lively in character.
-3. Relating to the planet Mercury or the god Mercury.
-    
 **Example:** "Her mercurial temperament made her exciting but exhausting to be around."
 
 **Similar:**

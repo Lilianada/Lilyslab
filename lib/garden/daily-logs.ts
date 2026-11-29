@@ -69,3 +69,34 @@ export async function getAllDailyLogs(): Promise<DailyLog[]> {
     .filter((log): log is DailyLog => log !== null)
     .sort((a, b) => b.date.getTime() - a.date.getTime());
 }
+
+/** A log as the daily logs page shows it. */
+export interface DisplayLog {
+  date: string;
+  mood: { emoji: string; label: string };
+  body: string;
+}
+
+const MOOD_LABELS: Record<string, string> = {
+  "📚": "Studious",
+  "🎯": "Focused",
+  "💭": "Thoughtful",
+  "💡": "Inspired",
+  "😔": "Reflective",
+  "🌙": "Peaceful",
+  "🌅": "Optimistic",
+  "📝": "Reflective",
+  "😒": "Sad",
+  "🔵": "Blue",
+};
+
+export function toDisplayLogs(logs: DailyLog[]): DisplayLog[] {
+  return logs.map((log) => {
+    const emoji = log.mood || "📝";
+    return {
+      date: log.date.toISOString().split("T")[0],
+      mood: { emoji, label: MOOD_LABELS[emoji] || "Contemplative" },
+      body: log.content,
+    };
+  });
+}

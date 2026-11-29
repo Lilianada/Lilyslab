@@ -3,11 +3,12 @@ date: 2025-07-22
 word: Eureka
 pronunciation: /jʊˈriːkə/
 partOfSpeech: exclamation, noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/eureka"
 ---
 
 **Meaning:** 
-1. An exclamation of triumph at a discovery or realization.
-2. A moment of sudden revelation or insight.
+1. Used to show pleasure at having found something, especially the answer to a problem.
 
 **Example:** "Eureka! I've found the solution to the problem"
 

@@ -3,12 +3,13 @@ date: 2025-07-02
 word: Paucity  
 pronunciation: /ˈpɔːsɪti/  
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/paucity"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. A small amount of something; less than enough of something.
 
-1. The presence of something in only small or insufficient quantities or amounts; scarcity.
-    
 **Example:** "There is a paucity of evidence to support this theory."
 
 **Similar:**

@@ -3,13 +3,13 @@ date: 2025-07-05
 word: Clandestine  
 pronunciation: /klænˈdɛstɪn/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/clandestine"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Done secretly or kept secret.
 
-1. Kept secret or done secretively, especially because illicit or unauthorized.
-2. Conducted with or marked by hidden aims or methods; covert.
-    
 **Example:** "The spy maintained clandestine communications with foreign agents through encrypted messages."
 
 **Similar:**

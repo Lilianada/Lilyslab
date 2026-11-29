@@ -3,12 +3,13 @@ date: 2025-07-02
 word: Comeuppance  
 pronunciation: /kʌmˈʌpəns/  
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/comeuppance"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. A punishment for something bad that you have done that other people feel you really deserve.
 
-1. A punishment or fate that someone deserves, especially a retribution for wrongdoing or bad behavior.
-    
 **Example:** "After years of treating others poorly, he finally got his comeuppance when the board voted to remove him as CEO."
 
 **Similar:**

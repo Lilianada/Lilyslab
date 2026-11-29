@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AdminOnlyLink } from "@/components/layout/admin-only-link";
+import { ADMIN_ONLY_PATHS } from "@/lib/admin-only";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
 import { getAllEssays } from "@/lib/garden/essays";
 import { getAllNotesData } from "@/lib/notes";
@@ -158,9 +160,15 @@ function Label({ node }: { node: SiteNode }) {
 
   return (
     <span className="inline-flex flex-wrap items-baseline gap-x-2">
-      <Link href={node.href} className="text-sm font-medium underline decoration-primary/60 decoration-2 underline-offset-2 hover:decoration-primary">
-        {node.name}
-      </Link>
+      {ADMIN_ONLY_PATHS.has(node.href) ? (
+        <AdminOnlyLink href={node.href} className="inline-flex items-center gap-1.5 text-sm font-medium underline decoration-primary/60 decoration-2 underline-offset-2 hover:decoration-primary">
+          {node.name}
+        </AdminOnlyLink>
+      ) : (
+        <Link href={node.href} className="text-sm font-medium underline decoration-primary/60 decoration-2 underline-offset-2 hover:decoration-primary">
+          {node.name}
+        </Link>
+      )}
       <span className="font-mono text-[11px] text-muted-foreground">{node.href}</span>
       {node.description && <span className="w-full text-xs text-muted-foreground sm:w-auto">{node.description}</span>}
     </span>

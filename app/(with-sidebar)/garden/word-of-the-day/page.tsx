@@ -18,6 +18,7 @@ interface WordOfTheDay {
   example: string;
   similar: string[];
   context: string;
+  source?: { name: string; url: string };
 }
 
 const WordOfTheDayPage: React.FC = () => {
@@ -191,6 +192,19 @@ const WordOfTheDayPage: React.FC = () => {
                             </div>
                           ))}
                         </div>
+                        {word.source && (
+                          <p className="mt-2 font-mono text-[11px] text-muted-foreground">
+                            Source:{" "}
+                            <a
+                              href={word.source.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="underline-offset-2 hover:underline"
+                            >
+                              {word.source.name}
+                            </a>
+                          </p>
+                        )}
                       </div>
                     ) : null}
 

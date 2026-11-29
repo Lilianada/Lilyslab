@@ -3,11 +3,13 @@ date: 2025-06-21
 word: Deprecate
 pronunciation: /ˈdɛprɪkeɪt/
 partOfSpeech: verb
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/deprecate"
 ---
 
 **Meaning:** 
-1. To express disapproval of (something). 
-2. Deprecation is the discouragement of use of something human-made, such as a term, feature, design, or practice. Typically something is deprecated because it is claimed to be inferior compared to other options available.
+1. (formal) To feel and express strong disapproval of something.
+2. (computing) (of a software feature) To be considered outdated and best avoided, even though you can still use it, usually because it has been replaced with a newer feature.
 
 **Example:** "This feature has now become deprecated, The feature has been replaced by a more powerful alternative feature."
 

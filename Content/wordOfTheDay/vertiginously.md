@@ -3,13 +3,13 @@ date: 2025-06-29
 word: Vertiginously  
 pronunciation: /vɜːˈtɪdʒɪnəsli/  
 partOfSpeech: adverb
+source: "Oxford Learner's Dictionaries (vertiginous)"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/vertiginous"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Causing a feeling of vertigo because of being very high.
 
-1. In a way that causes vertigo, dizziness, or a whirling sensation.
-2. In a way suggesting extreme height, steepness, or precariousness.
-    
 **Example:** "The climber looked down vertiginously at the valley far below."
 
 **Similar:**

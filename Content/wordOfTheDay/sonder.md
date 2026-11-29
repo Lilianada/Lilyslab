@@ -3,10 +3,12 @@ date: 2025-06-14
 word: Sonder
 pronunciation: /ˈsɒndə/
 partOfSpeech: noun
+source: "Wikipedia"
+sourceUrl: "https://en.wikipedia.org/wiki/The_Dictionary_of_Obscure_Sorrows"
 ---
 
 **Meaning:** 
-1. The feeling one has on realizing that every other individual one sees has a life as full and real as one's own, in which they are the central character and others, including oneself, have secondary or insignificant roles. Essentially, it's the realization that you are not the central character in everyone else's life, and that everyone else has their own narrative unfolding simultaneously. You might experience sonder when observing people on the street, on public transport, or in any situation where you encounter strangers.
+1. The realization that each random passerby is living a life as vivid and complex as your own.
 
 **Example:** "In a state of sonder, each of us is at once a hero, a supporting cast member, and an extra in overlapping stories."
 

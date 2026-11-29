@@ -17,7 +17,6 @@ const PAGES = [
   "/about",
   "/now",
   "/someday",
-  "/daily-logs",
   "/wants-to-do",
   "/bucket-list",
   "/guestbook",
