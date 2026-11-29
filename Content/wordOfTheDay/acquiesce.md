@@ -3,13 +3,13 @@ date: 2025-07-04
 word: Acquiesce  
 pronunciation: /ˌækwiˈɛs/  
 partOfSpeech: verb
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/acquiesce"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. To accept something without arguing, even if you do not really agree with it.
 
-1. To accept, comply, or submit tacitly or passively.
-2. To agree or consent quietly without protest.
-    
 **Example:** "The committee members eventually acquiesced to the chairman's proposal despite their initial reservations."
 
 **Similar:**

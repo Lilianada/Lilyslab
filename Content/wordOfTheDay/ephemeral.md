@@ -3,12 +3,13 @@ date: 2025-06-20
 word: Ephemeral  
 pronunciation: /ɪˈfɛm(ə)rəl/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/ephemeral"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Lasting or used for only a short period of time.
 
-1. Lasting for a very short time; fleeting or transitory.
-    
 **Example:** "Their digital fame was ephemeral, fading within days."
 
 **Similar:**

@@ -3,13 +3,14 @@ date: 2025-06-25
 word: Virulence  
 pronunciation: /ˈvɪrʊləns/  
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/virulence"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. The degree to which a disease or poison is dangerous or harmful and quick to have an effect.
+2. (formal) The fact of showing strong negative and bitter feelings.
 
-1. The severity or harmfulness of a disease or poison; extreme bitterness or malice.
-2. The degree of pathogenicity of a microorganism.
-    
 **Example:** "The virulence of his criticism left everyone in the room uncomfortable."
 
 **Similar:**

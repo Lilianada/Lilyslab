@@ -5,10 +5,12 @@ pronunciation: /səkəmləʊˈkjuʃɪn/
 partOfSpeech: noun
 createdAt: 2025-06-21
 lastUpdated: 2025-06-21
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/circumlocution"
 ---
 
 **Meaning:** 
-1. A long, complicated way of expressing something. Beating about the bush. Using one too many words when fewer words can be used. Circumlocution comes from the Latin words circum, "circle," and loqui, "to speak." So circumlocution is speaking in circles, going round and round in a wordy way without ever getting to the heart of the matter.
+1. The use of more words than are necessary, instead of speaking or writing in a clear, direct way.
 
 **Example:** "Instead of simply saying 'I don't know,' his circumlocution filled five minutes with 'Well, that's a complex question that requires careful consideration of multiple factors...'"
 

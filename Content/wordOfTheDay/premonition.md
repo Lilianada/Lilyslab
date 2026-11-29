@@ -3,11 +3,12 @@ date: 2026-11-20
 word: Premonition
 pronunciation: /ˌpriːməˈnɪʃən/
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/premonition"
 ---
 
 **Meaning:** 
-1. A strong feeling that something is about to happen, especially something unpleasant.
-2. A warning given in advance; a forewarning.
+1. A feeling that something is going to happen, especially something unpleasant.
 
 **Example:** "He had a premonition that the trip would go wrong, so he packed twice."
 

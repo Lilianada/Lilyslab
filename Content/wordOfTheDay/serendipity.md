@@ -3,10 +3,12 @@ date: 2025-06-03
 word: Serendipity
 pronunciation: /ˌsɛrənˈdɪpɪti/
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/serendipity"
 ---
 
 **Meaning:** 
-1. The occurrence and development of events by chance in a happy or beneficial way.
+1. The fact of something interesting or pleasant happening by chance.
 
 **Example:** "a fortunate stroke of serendipity"
 

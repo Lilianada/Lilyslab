@@ -3,11 +3,12 @@ date: 2025-07-06
 word: Trite
 pronunciation: /traɪt/
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/trite"
 ---
 
 **Meaning:** 
-1. Lacking originality or freshness; dull on account of overuse.
-2. So commonplace as to be obvious and boring.
+1. Boring because it has been expressed so many times before; not original.
 
 **Example:** "The speech was filled with trite phrases and clichés."
 

@@ -3,13 +3,14 @@ date: 2025-06-29
 word: Enunciation  
 pronunciation: /ɪˌnʌnsiˈeɪʃən/  
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/enunciation"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. The act of saying or pronouncing words clearly.
+2. (formal) An act of expressing an idea clearly and exactly.
 
-1. The act of pronouncing words clearly and distinctly.
-2. The act of expressing or stating a proposition, theory, etc., definitively or systematically.
-    
 **Example:** "The speaker's perfect enunciation made the lecture easy to follow despite the complex subject matter."
 
 **Similar:**

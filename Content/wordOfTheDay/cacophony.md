@@ -3,12 +3,13 @@ date: 2025-06-25
 word: Cacophony  
 pronunciation: /kəˈkɒfəni/  
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/cacophony"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. A mixture of loud, unpleasant sounds.
 
-1. A harsh, discordant mixture of sounds; an unpleasant or jarring noise.
-    
 **Example:** "The cacophony of car horns and construction noise made it impossible to concentrate."
 
 **Similar:**

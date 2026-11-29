@@ -3,13 +3,13 @@ date: 2025-06-29
 word: Subterranean  
 pronunciation: /ˌsʌbtəˈreɪniən/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/subterranean"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Under the ground.
 
-1. Existing, occurring, or done under the earth's surface.
-2. Hidden; secret; concealed; underground.
-    
 **Example:** "The old city was connected by a network of subterranean tunnels."
 
 **Similar:**

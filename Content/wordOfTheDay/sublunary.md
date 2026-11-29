@@ -3,13 +3,13 @@ date: 2025-06-29
 word: Sublunary  
 pronunciation: /ˈsʌblʊnəri/  
 partOfSpeech: adjective
+source: "Wikipedia"
+sourceUrl: "https://en.wikipedia.org/wiki/Sublunary_sphere"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. (sublunary sphere) In Aristotelian physics and Greek astronomy, the region of the geocentric cosmos below the Moon, consisting of the four classical elements: earth, water, air, and fire.
 
-1. Situated beneath the moon; earthly or mundane.
-2. Pertaining to this world as contrasted with heaven; worldly, temporal, or earthly.
-    
 **Example:** "The poet contrasted celestial beauty with sublunary concerns."
 
 **Similar:**

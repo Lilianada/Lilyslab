@@ -3,13 +3,14 @@ date: 2025-06-29
 word: Intricacies  
 pronunciation: /ɪnˈtrɪkəsiz/  
 partOfSpeech: noun
+source: "Oxford Learner's Dictionaries (intricacy)"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/intricacy"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. The complicated parts or details of something.
+2. The fact of having complicated parts, details or patterns.
 
-1. The quality of being intricate or complicated; complex details or features.
-2. Elaborate or detailed patterns, arrangements, or systems.
-    
 **Example:** "He spent years studying the intricacies of quantum mechanics."
 
 **Similar:**

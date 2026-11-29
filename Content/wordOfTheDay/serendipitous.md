@@ -3,10 +3,12 @@ date: 2025-06-03
 word: Serendipitous
 pronunciation: /ˌsɛrənˈdɪpɪtəs/
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/serendipitous"
 ---
 
 **Meaning:** 
-1. Occurring or discovered by chance in a happy or beneficial way.
+1. Happening by chance in an interesting or pleasant way.
 
 **Example:** "a serendipitous encounter"
 

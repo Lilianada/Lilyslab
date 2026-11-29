@@ -35,8 +35,10 @@ import {
   AudioLines,
   Disc3,
   Headphones,
+  Lock,
 } from "lucide-react";
 import { useAuth } from "@/contexts/auth-context";
+import { ADMIN_ONLY_PATHS } from "@/lib/admin-only";
 
 interface NavEntry {
   href: string;
@@ -115,9 +117,21 @@ const NAV_SECTIONS: { title?: string; items: NavEntry[] }[] = [
   },
 ];
 
-const NavItem = ({ href, icon, label, onClick }: NavEntry & { onClick?: () => void }) => {
+const NavItem = ({ href, icon, label, onClick, locked }: NavEntry & { onClick?: () => void; locked?: boolean }) => {
   const pathname = usePathname() || "";
   const isActive = pathname === href || pathname.startsWith(`${href}/`);
+  const base = "nav-link flex items-center gap-3 rounded-md px-3 py-2.5 text-sm relative group transition-all duration-200";
+
+  // Private pages: greyed out with a lock, and not clickable, for everyone but me.
+  if (locked) {
+    return (
+      <span aria-disabled="true" title="Private" className={cn(base, "cursor-not-allowed select-none text-muted-foreground opacity-50")}>
+        <div className="text-accent-foreground">{icon}</div>
+        <span>{label}</span>
+        <Lock size={14} className="ml-auto shrink-0" aria-label="Locked" />
+      </span>
+    );
+  }
 
   return (
     <Link
@@ -125,7 +139,7 @@ const NavItem = ({ href, icon, label, onClick }: NavEntry & { onClick?: () => vo
       onClick={onClick}
       aria-current={isActive ? "page" : undefined}
       className={cn(
-        "nav-link flex items-center gap-3 rounded-md px-3 py-2.5 text-sm relative group transition-all duration-200",
+        base,
         isActive
           ? "bg-accent/70 text-foreground font-medium shadow-sm"
           : "text-muted-foreground hover:text-foreground hover:bg-accent/50"
@@ -174,7 +188,12 @@ export default function Sidebar({ onNavClick }: { onNavClick?: () => void }) {
           <div key={section.title ?? index} className="space-y-1.5 mb-2">
             {section.title && <SectionTitle title={section.title} />}
             {section.items.map((item) => (
-              <NavItem key={item.href} {...item} onClick={onNavClick} />
+              <NavItem
+                key={item.href}
+                {...item}
+                locked={!isAdmin && ADMIN_ONLY_PATHS.has(item.href)}
+                onClick={onNavClick}
+              />
             ))}
           </div>
         ))}

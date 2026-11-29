@@ -18,6 +18,8 @@ interface WordOfTheDay {
   example: string;
   similar: string[];
   context: string;
+  /** Where the meaning comes from (Oxford, Merriam-Webster or Wikipedia). */
+  source?: { name: string; url: string };
 }
 
 export async function GET() {
@@ -82,6 +84,7 @@ export async function GET() {
           example: exampleText,
           similar: similarWords,
           context: contextMatch ? contextMatch[1].trim().replace(/^"|"$/g, '') : '',
+          ...(data.source && data.sourceUrl && { source: { name: data.source, url: data.sourceUrl } }),
         });
       }
     }

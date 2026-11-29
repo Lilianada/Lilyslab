@@ -3,12 +3,13 @@ date: 2025-07-07
 word: Bespectacled  
 pronunciation: /bɪˈspɛktəkəld/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/bespectacled"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Wearing spectacles.
 
-1. Wearing or equipped with eyeglasses.
-    
 **Example:** "The bespectacled professor peered over his glasses at the late-arriving student."
 
 **Similar:**

@@ -3,13 +3,14 @@ date: 2025-06-29
 word: Masochistic  
 pronunciation: /ˌmæsəˈkɪstɪk/  
 partOfSpeech: adjective
+source: "Oxford Learner's Dictionaries"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/masochistic"
 ---
 
-**Meaning:**
+**Meaning:** 
+1. Getting sexual pleasure from being hurt or controlled by somebody else.
+2. (informal) Getting pleasure from something that most people would find unpleasant or painful.
 
-1. Deriving pleasure from one's own pain or humiliation.
-2. Behaving in a way that indicates enjoyment of experiencing pain, suffering, or humiliation.
-    
 **Example:** "There's something masochistic about continuing to check social media when it only makes you feel worse."
 
 **Similar:**
