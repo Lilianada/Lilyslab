@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation"
 import { useAuth } from "@/contexts/auth-context"
 import { markVisitCounted } from "@/components/analytics/VisitorBeacon"
 import { TodayPanel } from "@/components/ctrl-room/TodayPanel"
+import { excludeThisBrowser } from "@/lib/analytics"
 
 const today = () =>
   new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })
@@ -21,7 +22,10 @@ export default function CtrlRoomPage() {
 
   // My own browsers shouldn't count as new visitors.
   useEffect(() => {
-    if (isAdmin) markVisitCounted()
+    if (isAdmin) {
+      markVisitCounted()
+      excludeThisBrowser()
+    }
   }, [isAdmin])
 
   const getToken = useCallback(async () => {
@@ -56,6 +60,12 @@ export default function CtrlRoomPage() {
             className="rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
           >
             Transcriber →
+          </Link>
+          <Link
+            href="/ctrl-room/statistics"
+            className="rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+          >
+            Statistics →
           </Link>
         </nav>
       </header>

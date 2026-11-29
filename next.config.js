@@ -5,13 +5,13 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 
 const contentSecurityPolicy = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com https://accounts.google.com https://*.googleapis.com https://*.gstatic.com https://webmention.io",
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com https://accounts.google.com https://*.googleapis.com https://*.gstatic.com https://webmention.io https://cloud.umami.is",
   "style-src 'self' 'unsafe-inline' https://webmention.io",
   "img-src 'self' data: https: blob:",
   "font-src 'self' data:",
   "connect-src 'self' https: blob:",
   "media-src 'self' https://firebasestorage.googleapis.com https://res.cloudinary.com https://*.cloudinary.com data: blob:",
-  "frame-src 'self' https://*.firebaseapp.com https://*.firebaseio.com https://*.google.com https://accounts.google.com",
+  "frame-src 'self' https://cloud.umami.is https://*.firebaseapp.com https://*.firebaseio.com https://*.google.com https://accounts.google.com",
 ].join('; ') + ';';
 
 // Files in /public keep the same name when they change, so they get a day of
