@@ -314,3 +314,17 @@ type: webroll
 category: personal
 id: personal-022
 ---
+
+---
+publish: true
+title: "shit ezra says"
+url: https://browndroppings.com/
+date: 2026-11-30
+tags:
+  - personal-site
+  - writing
+notes: "Ezra's personal site: a repository of observations and commentary from a life lived slightly out of sync."
+type: webroll
+category: personal
+id: personal-023
+---

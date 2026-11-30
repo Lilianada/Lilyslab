@@ -21,7 +21,26 @@ const publicAssetCache = {
   value: 'public, max-age=86400, stale-while-revalidate=604800',
 };
 
+/**
+ * When a file last changed, from git, worked out at build time (git isn't
+ * there once the site is running). Returns '' if git can't say for sure,
+ * e.g. in a shallow clone, where every file looks as new as the latest commit.
+ */
+function lastEdited(file) {
+  try {
+    const { execFileSync } = require('child_process');
+    const run = (args) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    if (run(['rev-parse', '--is-shallow-repository']) === 'true') return '';
+    return run(['log', '-1', '--format=%cI', '--', file]);
+  } catch {
+    return '';
+  }
+}
+
 const nextConfig = {
+  env: {
+    HOMEPAGE_LAST_EDITED: lastEdited('app/(with-sidebar)/page.tsx'),
+  },
   eslint: {
     ignoreDuringBuilds: true,
   },
