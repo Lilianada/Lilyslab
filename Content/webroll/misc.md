@@ -870,3 +870,17 @@ type: webroll
 category: misc
 id: misc-063
 ---
+
+---
+publish: true
+title: "delphitools"
+url: https://delphi.tools/
+date: 2026-11-30
+tags:
+  - tools
+  - indie-web
+notes: "A digital indie toolkit: small, low-stakes tools with no logins and no data collection. Everything runs locally in your browser."
+type: webroll
+category: misc
+id: misc-064
+---

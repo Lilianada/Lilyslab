@@ -4,11 +4,12 @@ word: Androgynous
 pronunciation: /anˈdrɒdʒɪnəs/
 partOfSpeech: adjective
 source: "Oxford Learner's Dictionaries"
-sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/english/androgynous"
+sourceUrl: "https://www.oxfordlearnersdictionaries.com/definition/american_english/androgynous"
 ---
 
 **Meaning:** 
-1. Looking neither strongly male nor strongly female.
+1. Having both male and female characteristics.
+2. Looking neither strongly male nor strongly female.
 
 **Example:** "a stunningly androgynous dancer"
 

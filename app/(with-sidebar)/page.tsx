@@ -150,9 +150,16 @@ const FeedList = ({ items, empty, external }: { items: FeedItem[]; empty: string
     <p className="py-2 text-sm text-muted-foreground">{empty}</p>
   );
 
+const HOMEPAGE_CREATED = "2025-04-10";
+const HOMEPAGE_LAST_EDITED_FALLBACK = "2026-11-29";
+/** Same day: then "Last updated" would only repeat "Created", so it's left out. */
+const sameDay = (a: string, b: string) => a === b;
+
 export default async function HomePage() {
   const { essays, notes, bookmarks, microBlogs } = await getHomeFeed();
-  const lastUpdated = formatDate(process.env.NEXT_PUBLIC_BUILD_TIME || new Date());
+  // The last time this page's file changed (from git at build time), not the
+  // last deploy. The fallback is for builds where git history isn't available.
+  const lastUpdated = formatDate(process.env.HOMEPAGE_LAST_EDITED || HOMEPAGE_LAST_EDITED_FALLBACK);
 
   return (
     <div className="md:container py-10 max-w-6xl font-mono">
@@ -160,8 +167,8 @@ export default async function HomePage() {
         <div className="w-20 h-20 mb-6">
           <AnimatedLogo />
         </div>
-        <div>Created: April 10, 2025</div>
-        <div>Last updated: {lastUpdated}</div>
+        <div>Created: {formatDate(HOMEPAGE_CREATED)}</div>
+        {!sameDay(lastUpdated, formatDate(HOMEPAGE_CREATED)) && <div>Last updated: {lastUpdated}</div>}
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 font-mono">
