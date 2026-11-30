@@ -27,11 +27,22 @@ export function track(name: string, data?: Record<string, string | number | bool
   }
 }
 
+const EXCLUDE_KEY = "umami.disabled";
+
 /** Umami skips any browser that has this set, so my own visits aren't counted. */
 export function excludeThisBrowser() {
   try {
-    localStorage.setItem("umami.disabled", "1");
+    localStorage.setItem(EXCLUDE_KEY, "1");
   } catch {
     // Storage is blocked, nothing to do.
+  }
+}
+
+/** Whether this browser has been marked as mine. */
+export function isExcluded() {
+  try {
+    return localStorage.getItem(EXCLUDE_KEY) === "1";
+  } catch {
+    return false;
   }
 }
