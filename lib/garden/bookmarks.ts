@@ -27,7 +27,7 @@ const BookmarkMetaSchema = z.object({
   URL: z.string().optional(),
   url: z.string().optional(),
   cover: z.string().optional(),
-  tags: z.array(z.string()).optional(),
+  tags: z.array(z.string()).nullish(),
   type: z.string().optional(),
   publish: z.boolean().optional(),
   Publish: z.boolean().optional(),

@@ -1,7 +1,7 @@
 ---
 title: Writing Better
 createdAt: 2026-11-14
-lastUpdated: 2026-11-18
+lastUpdated: 2026-12-01
 tags:
   - writing
   - self-expression
@@ -30,10 +30,11 @@ To write better, you must be willing to build a good writing habit. Those habits
 9. Use sentences of varying lengths.
 10. Understand the usage of active and passive voice.
 11. Redundancy isn't repetition. Know the difference between using redundant words e.g., 'collaborated together' and using repetition to build rhythm.
-12. Trust that your reader is literate and intelligent. This way you don't need to hold their hands by using transition markers such as "however, therefore, finally" to get them to understand your points.
+12. Trust that your reader is literate and intelligent. This way you don't need to hold their hands by using transition markers such as "however, finally" to get them to understand your points.
 13. Avoid joining two complete sentences with only a comma (comma splice). If both halves could stand alone as sentences, use a period, a semicolon, or a joining word like “and” or “but.”
 14. Understand subject-verb agreement and how to hyphenate two-word descriptions before a noun.
 15.  Learn when to use a semicolon. A semicolon is used to join two connected independent clauses. The connecting sentences must be able to stand alone. 
+16. Essays are conversations, remove ordinal adverbs.
 
 ### My Process
 

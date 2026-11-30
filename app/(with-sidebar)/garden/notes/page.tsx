@@ -37,7 +37,8 @@ const NoteMetaSchema = z.object({
   published: z.boolean().optional(),
   aiEdited: z.boolean().optional(),
   ai: z.string().optional(),
-  tags: z.array(z.string()).optional()
+  // An empty `tags:` line reads as null; treat it as no tags.
+  tags: z.array(z.string()).nullish()
 });
 
 interface NoteMeta {
