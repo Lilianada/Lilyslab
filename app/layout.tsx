@@ -12,6 +12,7 @@ import { DM_Mono } from 'next/font/google';
 const dmMono = DM_Mono({ subsets: ['latin'], weight: ['300', '400', '500'], style: ['normal', 'italic'], variable: '--font-dm-mono', display: 'swap' });
 import { VisitorBeacon } from "@/components/analytics/VisitorBeacon"
 import { Umami } from "@/components/analytics/Umami"
+import { OutboundUtm } from "@/components/analytics/OutboundUtm"
 import { PersonStructuredData, WebsiteStructuredData } from '@/components/structured-data';
 import FloatingMusicPlayer from '@/components/audio/floating-music-player';
 import { FunLayer } from '@/components/fun/FunLayer';
@@ -144,6 +145,7 @@ export default function RootLayout({
               <FunLayer />
               <VisitorBeacon />
               <Umami />
+              <OutboundUtm />
           </AuthProvider>
         </ThemeProvider>
       </body>
