@@ -8,6 +8,8 @@ import StarterKit from "@tiptap/starter-kit";
 import Placeholder from "@tiptap/extension-placeholder";
 import { NoEmptyListItems } from "./no-empty-list-items";
 import {
+  Check,
+  Copy,
   Download,
   Heading,
   Info,
@@ -346,11 +348,47 @@ export default function Write() {
     updateCurrent({ title: "" });
   };
 
+  /**
+   * The note as a Markdown file for the garden: front matter on top (title and
+   * date filled in, the rest for me to fill) and the writing below, ready to
+   * paste into Content/notes or Content/essays.
+   */
+  const asMarkdownFile = (note: Note) => {
+    const title = note.title.trim();
+    // Quote titles YAML would misread (colons, quotes, a leading symbol).
+    const safeTitle = /[:#"'\[\]{}&*!|>%@`]|^[-?,]/.test(title) ? JSON.stringify(title) : title;
+    const created = new Date(note.createdAt);
+    const createdAt = `${created.getFullYear()}-${String(created.getMonth() + 1).padStart(2, "0")}-${String(created.getDate()).padStart(2, "0")}`;
+    const frontMatter = [
+      "---",
+      `title: ${safeTitle}`,
+      `createdAt: ${createdAt}`,
+      "lastUpdated: ",
+      "tags: ",
+      "  - ",
+      "type: ",
+      "published: ",
+      "---",
+    ].join("\n");
+    return `${frontMatter}\n\n${toMarkdown(note.content).trim()}\n`;
+  };
+
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    if (!current) return;
+    try {
+      await navigator.clipboard.writeText(asMarkdownFile(current));
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard blocked (e.g. not a secure page); Download still works.
+    }
+  };
+
   const download = () => {
     if (!current) return;
     const title = current.title.trim();
-    const body = toMarkdown(current.content);
-    const text = title ? `# ${title}\n\n${body}` : body;
+    const text = asMarkdownFile(current);
     const blob = new Blob([text], { type: "text/markdown" });
     const link = document.createElement("a");
     link.href = URL.createObjectURL(blob);
@@ -596,6 +634,15 @@ export default function Write() {
             title="Markdown shortcuts"
           >
             <Info className="h-3.5 w-3.5" />
+          </button>
+          <button
+            type="button"
+            onClick={copy}
+            className={barButton}
+            title={copied ? "Copied" : "Copy as Markdown"}
+            aria-label={copied ? "Copied" : "Copy as Markdown"}
+          >
+            {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
           </button>
           <button
             type="button"
