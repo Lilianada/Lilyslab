@@ -13,6 +13,7 @@ const dmMono = DM_Mono({ subsets: ['latin'], weight: ['300', '400', '500'], styl
 import { VisitorBeacon } from "@/components/analytics/VisitorBeacon"
 import { Umami } from "@/components/analytics/Umami"
 import { OutboundUtm } from "@/components/analytics/OutboundUtm"
+import { VercelAnalytics } from "@/components/analytics/VercelAnalytics"
 import { PersonStructuredData, WebsiteStructuredData } from '@/components/structured-data';
 import FloatingMusicPlayer from '@/components/audio/floating-music-player';
 import { FunLayer } from '@/components/fun/FunLayer';
@@ -66,7 +67,7 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large", "max-video-preview": -1 },
   },
   // Paste the code from Google Search Console (and Bing Webmaster Tools) into
-  // these environment variables on Netlify to prove you own the site.
+  // these environment variables on Vercel to prove you own the site.
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION,
     other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
@@ -146,6 +147,7 @@ export default function RootLayout({
               <VisitorBeacon />
               <Umami />
               <OutboundUtm />
+              <VercelAnalytics />
           </AuthProvider>
         </ThemeProvider>
       </body>

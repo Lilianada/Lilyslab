@@ -37,9 +37,8 @@ export async function POST(request: Request) {
     return new NextResponse(null, { status: 403 });
   }
 
-  // Bots and Netlify previews (deploy-preview-1--site.netlify.app) shouldn't move the real numbers.
-  const isPreview = ownHost.endsWith(".netlify.app") && ownHost.includes("--");
-  if (BOT_PATTERN.test(request.headers.get("user-agent") ?? "") || isPreview) {
+  // Bots and preview deployments shouldn't move the real numbers.
+  if (BOT_PATTERN.test(request.headers.get("user-agent") ?? "") || process.env.VERCEL_ENV === "preview") {
     return new NextResponse(null, { status: 204 });
   }
 
@@ -50,7 +49,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Invalid visit" }, { status: 400 });
   }
 
-  const country = request.headers.get("x-country") ?? "";
+  const country = request.headers.get("x-vercel-ip-country") ?? "";
 
   try {
     const stats = adminDb().collection("visitorStats");
