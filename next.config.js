@@ -21,35 +21,7 @@ const publicAssetCache = {
   value: 'public, max-age=86400, stale-while-revalidate=604800',
 };
 
-/**
- * When a file last changed, from git, worked out at build time (git isn't
- * there once the site is running). Returns '' if git can't say for sure,
- * e.g. in a shallow clone, where every file looks as new as the latest commit.
- */
-function lastEdited(file) {
-  try {
-    const { execFileSync } = require('child_process');
-    const run = (args) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
-    const [hash, date] = run(['log', '-1', '--format=%H %cI', '--', file]).split(' ');
-    if (!hash) return '';
-    // Hosts clone only the last few commits. The oldest one they fetch makes
-    // every file look edited then, so only trust commits newer than that.
-    if (run(['rev-parse', '--is-shallow-repository']) === 'true') {
-      const fs = require('fs');
-      const shallowFile = run(['rev-parse', '--git-path', 'shallow']);
-      const boundary = fs.existsSync(shallowFile) ? fs.readFileSync(shallowFile, 'utf8').split('\n') : [];
-      if (boundary.includes(hash)) return '';
-    }
-    return date;
-  } catch {
-    return '';
-  }
-}
-
 const nextConfig = {
-  env: {
-    HOMEPAGE_LAST_EDITED: lastEdited('app/(with-sidebar)/page.tsx'),
-  },
   eslint: {
     ignoreDuringBuilds: true,
   },

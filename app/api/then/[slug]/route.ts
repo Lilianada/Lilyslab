@@ -55,3 +55,7 @@ export async function GET(
     return NextResponse.json({ error: errorMessage }, { status: 500 });
   }
 }
+
+// The content only changes when the site is deployed, so each entry is
+// served from the CDN after its first visit instead of running a function every time.
+export const dynamic = "force-static";
