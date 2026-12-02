@@ -151,15 +151,19 @@ const FeedList = ({ items, empty, external }: { items: FeedItem[]; empty: string
   );
 
 const HOMEPAGE_CREATED = "2025-04-10";
-const HOMEPAGE_LAST_EDITED_FALLBACK = "2026-11-30";
+/**
+ * The last time the homepage itself changed: its intro, layout or garden beds.
+ * Set by hand from the changelog, because nothing automatic can tell a real
+ * update apart from new posts in Recently Tended or a code tidy-up.
+ * Last real update: Daily Logs locked in the garden beds (changelog 075).
+ */
+const HOMEPAGE_LAST_UPDATED = "2026-11-27";
 /** Same day: then "Last updated" would only repeat "Created", so it's left out. */
 const sameDay = (a: string, b: string) => a === b;
 
 export default async function HomePage() {
   const { essays, notes, bookmarks, microBlogs } = await getHomeFeed();
-  // The last time this page's file changed (from git at build time), not the
-  // last deploy. The fallback is for builds where git history isn't available.
-  const lastUpdated = formatDate(process.env.HOMEPAGE_LAST_EDITED || HOMEPAGE_LAST_EDITED_FALLBACK);
+  const lastUpdated = formatDate(HOMEPAGE_LAST_UPDATED);
 
   return (
     <div className="md:container py-10 max-w-6xl font-mono">
