@@ -151,7 +151,7 @@ const FeedList = ({ items, empty, external }: { items: FeedItem[]; empty: string
   );
 
 const HOMEPAGE_CREATED = "2025-04-10";
-const HOMEPAGE_LAST_EDITED_FALLBACK = "2026-11-29";
+const HOMEPAGE_LAST_EDITED_FALLBACK = "2026-11-30";
 /** Same day: then "Last updated" would only repeat "Created", so it's left out. */
 const sameDay = (a: string, b: string) => a === b;
 

@@ -209,7 +209,7 @@ export default function StatisticsPage() {
               <ol className="list-decimal space-y-1 pl-5 text-xs">
                 <li>In Umami, open the website&apos;s settings and turn on <span className="text-foreground">Share URL</span>.</li>
                 <li>
-                  On Netlify, add it as <span className="font-mono text-foreground">UMAMI_SHARE_URL</span> (Site configuration → Environment
+                  On Vercel, add it as <span className="font-mono text-foreground">UMAMI_SHARE_URL</span> (Settings → Environment
                   variables), then redeploy.
                 </li>
               </ol>

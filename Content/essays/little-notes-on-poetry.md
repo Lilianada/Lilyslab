@@ -81,3 +81,4 @@ Understanding poetry doesn't stop here. I shall continue to learn and get better
 1. https://www.grammarly.com/blog/creative-writing/how-to-write-a-poem/
 2. https://english.stackexchange.com/questions/46017/poems-or-poetry
 3. https://creativeonion.medium.com/how-to-not-suck-at-writing-poetry-1ac60094398f
+4. https://nadiacolburn.com/the-purpose-and-power-of-poetry/

@@ -5,7 +5,7 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 
 const contentSecurityPolicy = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com https://accounts.google.com https://*.googleapis.com https://*.gstatic.com https://webmention.io https://cloud.umami.is",
+  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com https://accounts.google.com https://*.googleapis.com https://*.gstatic.com https://webmention.io https://cloud.umami.is https://va.vercel-scripts.com",
   "style-src 'self' 'unsafe-inline' https://webmention.io",
   "img-src 'self' data: https: blob:",
   "font-src 'self' data:",
@@ -30,8 +30,17 @@ function lastEdited(file) {
   try {
     const { execFileSync } = require('child_process');
     const run = (args) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
-    if (run(['rev-parse', '--is-shallow-repository']) === 'true') return '';
-    return run(['log', '-1', '--format=%cI', '--', file]);
+    const [hash, date] = run(['log', '-1', '--format=%H %cI', '--', file]).split(' ');
+    if (!hash) return '';
+    // Hosts clone only the last few commits. The oldest one they fetch makes
+    // every file look edited then, so only trust commits newer than that.
+    if (run(['rev-parse', '--is-shallow-repository']) === 'true') {
+      const fs = require('fs');
+      const shallowFile = run(['rev-parse', '--git-path', 'shallow']);
+      const boundary = fs.existsSync(shallowFile) ? fs.readFileSync(shallowFile, 'utf8').split('\n') : [];
+      if (boundary.includes(hash)) return '';
+    }
+    return date;
   } catch {
     return '';
   }
@@ -84,9 +93,9 @@ const nextConfig = {
 
   // Content/ holds 70MB of archive photos that are served from /public (see
   // scripts/sync-archive-images.js). Server functions only read the markdown.
-  // Build output and caches never belong in a function: Netlify rejects one that's too big.
+  // Build output and caches never belong in a function: an oversized one fails to deploy.
   outputFileTracingExcludes: {
-    '*': ['Content/**/*.{jpg,jpeg,png,gif,webp}', 'public/archives/**', '.netlify/**', '.next/cache/**'],
+    '*': ['Content/**/*.{jpg,jpeg,png,gif,webp}', 'public/archives/**', '.next/cache/**'],
   },
 
   images: {
