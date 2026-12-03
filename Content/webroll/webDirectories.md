@@ -499,3 +499,17 @@ type: webroll
 category: web-directories
 id: web-directories-035
 ---
+
+---
+publish: true
+title: directoryyy
+url: https://directoryyy.com/
+date: 2026-12-03
+tags:
+  - directory
+  - portfolios
+  - inspiration
+type: webroll
+category: web-directories
+id: web-directories-036
+---
