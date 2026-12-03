@@ -95,7 +95,7 @@
 
 /* Lists styling */
 .markdown-content ul {
-  @apply my-5 pl-6 list-disc text-foreground/90;
+  @apply my-4 pl-6 list-disc text-foreground/90;
 }
 
 .markdown-content ol {
@@ -103,7 +103,7 @@
 }
 
 .markdown-content li {
-  @apply my-2 pl-1 marker:text-muted-foreground;
+  @apply my-0 pl-1 marker:text-muted-foreground;
 }
 
 /* Paragraphs inside list items shouldn't add a second gap. */
