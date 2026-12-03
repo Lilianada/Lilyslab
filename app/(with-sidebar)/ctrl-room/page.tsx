@@ -61,12 +61,6 @@ export default function CtrlRoomPage() {
           >
             Transcriber →
           </Link>
-          <Link
-            href="/ctrl-room/statistics"
-            className="rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-          >
-            Statistics →
-          </Link>
         </nav>
       </header>
 

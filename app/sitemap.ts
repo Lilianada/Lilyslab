@@ -50,6 +50,7 @@ const PAGES = [
   "/100pics",
   "/changelog",
   "/colophon",
+  "/visits",
   "/sitemap",
   "/minispace",
   "/misc",

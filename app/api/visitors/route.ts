@@ -2,9 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { FieldValue } from "firebase-admin/firestore";
 import { adminDb } from "@/lib/firebase/admin";
-
-const BOT_PATTERN =
-  /bot|crawl|spider|slurp|preview|headless|lighthouse|pingdom|monitor|facebookexternalhit|embedly|curl|wget|python|node-fetch/i;
+import { BOT_PATTERN } from "@/lib/bots";
 
 const VisitSchema = z.object({
   path: z.string().regex(/^\/[\w\-./]{0,99}$/),

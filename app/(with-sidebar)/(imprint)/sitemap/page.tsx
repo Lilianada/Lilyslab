@@ -133,6 +133,7 @@ function buildMap(): SiteNode {
         name: "About this site",
         children: [
           { name: "Colophon", href: "/colophon", description: "How this site is made" },
+          { name: "Visits", href: "/visits", description: "Where people visit from, live" },
           { name: "Changelog", href: "/changelog", description: "What's changed lately" },
           { name: "Sitemap", href: "/sitemap", description: "You are here" },
         ],

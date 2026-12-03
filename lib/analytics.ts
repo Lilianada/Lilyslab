@@ -9,7 +9,7 @@ declare global {
   }
 }
 
-/** The custom events the ctrl-room statistics page reports on. */
+/** The custom events sent to Umami. */
 export const EVENTS = {
   welcomeAudioPlay: "welcome_audio_play",
   blogrollClick: "blogroll_click",
