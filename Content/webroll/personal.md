@@ -342,3 +342,17 @@ type: webroll
 category: personal
 id: personal-024
 ---
+
+---
+publish: true
+title: "Charles Broskoski"
+url: https://www.charlesbroskoski.com/
+date: 2026-12-03
+tags:
+  - personal-site
+  - writing
+notes: "Charles Broskoski's homepage: the Are.na co-founder's essays on self-directed learning, business and information systems, plus talks and interviews."
+type: webroll
+category: personal
+id: personal-025
+---
