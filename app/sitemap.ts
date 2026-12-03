@@ -41,6 +41,7 @@ const PAGES = [
   "/logs",
   "/manifesto",
   "/webroll",
+  "/webroll-v1",
   "/webrings",
   "/commonplace-book",
   "/quotes",

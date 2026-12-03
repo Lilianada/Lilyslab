@@ -7,9 +7,9 @@ export const WEBROLL_CATEGORIES = [
   { id: "digital-gardens", label: "Digital Gardens", blurb: "Notes that grow in public", color: "#88BF94" },
   { id: "personal-wikis", label: "Personal Wikis", blurb: "Linked notebooks and second brains", color: "#9EAAFA" },
   { id: "portfolios", label: "Portfolios", blurb: "Designers, developers and makers", color: "#E8ADB1" },
-  { id: "web-directories", label: "Directories", blurb: "More places to find more sites", color: "#FAE680" },
-  { id: "512kb", label: "Tiny Sites", blurb: "Whole websites under 512kb", color: "#CCA7ED" },
-  { id: "misc", label: "Odds & Ends", blurb: "Tools, toys and curiosities", color: "#6C95CF" },
+  { id: "web-directories", label: "Web Directories", blurb: "More places to find more sites", color: "#FAE680" },
+  { id: "512kb", label: "512kb Websites", blurb: "Whole websites under 512kb", color: "#CCA7ED" },
+  { id: "misc", label: "Miscellaneous", blurb: "Tools, toys and curiosities", color: "#6C95CF" },
 ] as const;
 
 export type WebrollCategoryId = (typeof WEBROLL_CATEGORIES)[number]["id"];

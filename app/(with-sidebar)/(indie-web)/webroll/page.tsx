@@ -7,14 +7,12 @@ export const metadata: Metadata = {
   description:
     "A hand-picked directory of the independent web: personal sites, digital gardens, wikis, tiny sites and directories, made by people, not algorithms.",
   alternates: {
-    canonical: "/webroll-v2",
+    canonical: "/webroll",
     types: { "application/rss+xml": [{ url: "/webroll/feed.xml", title: "Lily's Webroll: new sites" }] },
   },
-  // The redesign lives beside the old page for now. Drop this line when it moves to /webroll.
-  robots: { index: false, follow: true },
   openGraph: {
     type: "website",
-    url: "/webroll-v2",
+    url: "/webroll",
     title: "Lily's Webroll · a directory of the independent web",
     description: "Personal sites, digital gardens and small corners of the web, found and checked by hand.",
     siteName: "Lily's Lab",
@@ -22,7 +20,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function WebrollV2Page() {
+export default async function WebrollPage() {
   const { sites, knownAddresses } = await getWebrollDirectory();
   return <WebrollDirectory sites={sites} knownAddresses={knownAddresses} />;
 }

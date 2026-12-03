@@ -17,6 +17,16 @@ function formatBuildTimeUTC(buildTime: string) {
   return `${month} ${day}, ${year} at ${hours}:${minutes} UTC`;
 }
 
+const FOOTER_LINKS = [
+  { href: "/webrings", label: "Webrings" },
+  { href: "/guestbook", label: "Guestbook" },
+  { href: "/colophon", label: "Colophon" },
+  { href: "/sitemap", label: "Sitemap" },
+  { href: "/changelog", label: "Changelog" },
+  { href: "/collab", label: "Collab" },
+  { href: "/support", label: "Support" },
+];
+
 export function Footer() {
   const buildTime = process.env.NEXT_PUBLIC_BUILD_TIME;
 
@@ -24,45 +34,30 @@ export function Footer() {
 
   return (
     <footer className="mt-auto w-full font-nitti">
-      <div className="mt-12 bg-card border-border text-gray-800 dark:text-gray-200 py-6 px-4 sm:px-6">
+      <div className="mt-12 bg-card border-border text-gray-800 dark:text-gray-200 pt-6 pb-24 px-4 sm:pb-6 sm:px-6">
         <div className="sm:container mx-auto text-center">
-          <div className="space-y-2">
-            <div className="text-xs">
-              <Link href="/webrings" className="hover:text-zinc-400 underline">
-                Webrings
-              </Link>{" "}
-              <span className="mr-2">•</span>
-              <Link href="/guestbook" className="hover:text-zinc-400 underline">
-                Guestbook
-              </Link>{" "}
-              <span className="mr-2">•</span>
-              <Link href="/colophon" className="hover:text-zinc-400 underline">
-                Colophon
-              </Link>{" "}
-              <span className="mr-2">•</span>
-              <Link href="/sitemap" className="hover:text-zinc-400 underline">
-                Sitemap
-              </Link>{" "}
-              <span className="mr-2">•</span>
-              <Link href="/changelog" className="hover:text-zinc-400 underline">
-                Changelog
-              </Link>{" "}
-              <span className="mr-2">•</span>
-              <Link href="/collab" className="hover:text-zinc-400 underline">
-                Collab
-              </Link>{" "}
-              <span className="mr-2">•</span>
-              <Link href="/support" className="hover:text-zinc-400 underline">
-                Support
-              </Link>
-            </div>
+          <div className="space-y-3">
+            <nav aria-label="Footer" className="text-xs">
+              <ul className="flex flex-wrap justify-center gap-x-4 gap-y-2 sm:gap-x-0">
+                {FOOTER_LINKS.map(({ href, label }, index) => (
+                  <li key={href} className="flex items-center">
+                    {/* Dots only on wider screens, so a wrapped line never starts with one. */}
+                    {index > 0 && <span className="mx-2 hidden sm:inline" aria-hidden="true">•</span>}
+                    <Link href={href} className="hover:text-zinc-400 underline">
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
 
             <div className="text-xs">
-              <a href="/feed" className="inline-flex items-center gap-1.5 hover:text-zinc-400 underline">
+              <a href="/feed" className="hover:text-zinc-400 underline">
                 Subscribe via RSS
-              </a>{" "}
-              <span className="text-muted-foreground">
-                · get new posts in your reader (
+              </a>
+              <span className="block text-muted-foreground sm:inline">
+                <span className="hidden sm:inline"> · </span>
+                get new posts in your reader (
                 <Link href="/rss" className="hover:text-zinc-400 underline">what&apos;s RSS?</Link>)
               </span>
             </div>

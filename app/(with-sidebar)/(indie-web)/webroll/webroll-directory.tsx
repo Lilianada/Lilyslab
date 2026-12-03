@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
+  ArrowUp,
   ArrowUpRight,
   Dices,
   LayoutGrid,
@@ -67,7 +68,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
   const moreRef = useRef<HTMLDivElement>(null);
   const urlRead = useRef(false);
 
-  // Filters live in the address, so a search can be shared: /webroll-v2?c=digital-gardens&q=notes
+  // Filters live in the address, so a search can be shared: /webroll?c=digital-gardens&q=notes
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     setQuery(params.get("q") ?? "");
@@ -282,9 +283,8 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
         </section>
       )}
 
-      {/* Search and shelves. Stays at the top while you scroll. */}
-      {/* top-16 clears the site's fixed top bar. */}
-      <div className="sticky top-16 z-30 -mx-4 border-b border-dashed bg-background px-4 py-3 sm:mx-0 sm:px-0">
+      {/* Search and shelves */}
+      <div className="border-b border-dashed pb-3">
         <div className="relative">
           <Search size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
           <label htmlFor="webroll-search" className="sr-only">
@@ -363,7 +363,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
       </div>
 
       {/* Results */}
-      <section id="sites" className="mt-8 scroll-mt-52" aria-live="polite">
+      <section id="sites" className="mt-8 scroll-mt-20" aria-live="polite">
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <div>
             <h2 className="text-sm uppercase font-medium text-muted-foreground">
@@ -450,7 +450,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
         ) : view === "cards" ? (
           <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 [&>li]:min-w-0">
             {visible.map((site, index) => (
-              <li key={site.address} id={sort === "az" && letterOf(site.title) !== letterOf(visible[index - 1]?.title ?? "") ? `letter-${letterOf(site.title)}` : undefined} className="scroll-mt-52">
+              <li key={site.address} id={sort === "az" && letterOf(site.title) !== letterOf(visible[index - 1]?.title ?? "") ? `letter-${letterOf(site.title)}` : undefined} className="scroll-mt-20">
                 <SiteCard site={site} onTag={pickTag} />
               </li>
             ))}
@@ -461,7 +461,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
               const letter = letterOf(site.title);
               const startsLetter = sort === "az" && letter !== letterOf(visible[index - 1]?.title ?? "");
               return (
-                <li key={site.address} id={startsLetter ? `letter-${letter}` : undefined} className="scroll-mt-52">
+                <li key={site.address} id={startsLetter ? `letter-${letter}` : undefined} className="scroll-mt-20">
                   {startsLetter && <div className="pb-1 pt-5 text-xs font-semibold text-codeRed">{letter}</div>}
                   <SiteRow site={site} onTag={pickTag} />
                 </li>
@@ -493,6 +493,17 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
         . More ways to wander: <Link href="/webrings" className="text-codeRed hover:italic">webrings</Link> and the{" "}
         <Link href="/manifesto" className="text-codeRed hover:italic">manifesto</Link>.
       </p>
+
+      <div className="mt-12 flex justify-center">
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })}
+          className="inline-flex items-center gap-1 font-mono text-xs text-muted-foreground transition-colors hover:text-foreground"
+        >
+          <ArrowUp size={12} aria-hidden="true" />
+          Back to top
+        </button>
+      </div>
     </div>
   );
 }
