@@ -125,6 +125,7 @@ function buildMap(): SiteNode {
         children: [
           { name: "Manifesto", href: "/manifesto", description: "What I believe about the web" },
           { name: "Webroll", href: "/webroll", description: "Websites I love" },
+          { name: "Webroll (classic)", href: "/webroll-v1", description: "The original webroll" },
           { name: "Webrings", href: "/webrings", description: "Webrings I'm part of" },
         ],
       },

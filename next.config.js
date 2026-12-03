@@ -40,6 +40,8 @@ const nextConfig = {
       { source: '/playground/terminal', destination: '/playground/write', permanent: true },
       { source: '/playground/animation-lab', destination: '/playground/burn-cd', permanent: true },
       { source: '/ctrl-room/transcribe', destination: '/playground/transcribe', permanent: true },
+      // The webroll redesign was previewed here before it became /webroll.
+      { source: '/webroll-v2', destination: '/webroll', permanent: true },
     ];
   },
   async headers() {
