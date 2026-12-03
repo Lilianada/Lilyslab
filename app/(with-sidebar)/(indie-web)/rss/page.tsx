@@ -6,7 +6,8 @@ import { RssIcon, FileJson, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'RSS Feeds',
-  description: 'Subscribe to Lilyslab RSS feeds to stay updated with the latest content',
+  description: "Follow Lily's Lab by RSS: every new essay, note and log in your feed reader, with no algorithm deciding what you see.",
+  alternates: { canonical: '/rss' },
 };
 
 export default function RssPage() {
@@ -17,13 +18,20 @@ export default function RssPage() {
       <header className="mb-6">
         <h1 className="mb-1 text-xl font-medium">RSS Feeds</h1>
         <p className="text-sm text-muted-foreground">
-          Subscribe to stay updated with the latest content from Lilyslab
+          The best way to follow along, with no algorithm in the way.
         </p>
       </header>
 
       <Separator className="my-6" />
 
       <div className="prose dark:prose-invert max-w-none">
+        <p>
+          The independent web is one of the few places where you can follow
+          someone&apos;s work without an algorithm deciding whether you see it.
+          RSS is how. Add the feed below to a feed reader and every new post
+          shows up there, in order, for as long as you want it to. No account,
+          no tracking, and you can unsubscribe any time.
+        </p>
         <p>
           Lilyslab offers RSS feeds to help you stay updated with the latest content. 
           The feeds include writings, notes, daily logs, micro blog posts, word of the day entries, 

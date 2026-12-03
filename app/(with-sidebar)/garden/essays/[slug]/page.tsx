@@ -8,6 +8,8 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import Image from "next/image";
+import Link from "next/link";
+import { Rss } from "lucide-react";
 import { PostConnections } from "@/components/garden/PostConnections";
 import { PrevNext } from "@/components/layout/prev-next";
 import { getNeighbours } from "@/lib/garden/posts";
@@ -120,6 +122,16 @@ export default async function EssaySlugPage({ params }: PageProps) {
           )}
           <EssayMarkdownWrapper content={content} />
         </div>
+
+        {/* Follow along without an algorithm deciding what you see. */}
+        <aside className="mt-12 flex items-start gap-3 rounded-lg border border-border p-4 text-sm">
+          <Rss className="mt-0.5 h-4 w-4 shrink-0 text-peach" aria-hidden="true" />
+          <p className="text-muted-foreground">
+            Liked this? <a href="/feed" className="text-foreground underline hover:text-peach">Follow by RSS</a> and new
+            essays land in your feed reader, with no algorithm in between.{" "}
+            <Link href="/rss" className="underline hover:text-peach">New to RSS?</Link>
+          </p>
+        </aside>
 
         <PrevNext {...getNeighbours(`/garden/essays/${slug}`)} />
         {/* <PostConnections href={`/garden/essays/${slug}`} /> */}

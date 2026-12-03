@@ -33,6 +33,7 @@ function buildMap(): SiteNode {
     description: "Where it all starts",
     children: [
       { name: "Hello", href: "/hello", description: "How to reach me" },
+      { name: "RSS Feed", href: "/rss", description: "Follow along without an algorithm" },
       {
         name: "Me",
         children: [
@@ -68,6 +69,8 @@ function buildMap(): SiteNode {
               },
             ],
           },
+          { name: "Collab", href: "/collab", description: "Make something with me" },
+          { name: "Support", href: "/support", description: "Small ways to help the garden grow" },
         ],
       },
       {

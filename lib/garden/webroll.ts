@@ -14,7 +14,7 @@ export interface WebrollLink {
 
 // Webroll directory and categories
 const WEBROLL_DIR = path.join(process.cwd(), 'Content/webroll');
-const WEBROLL_CATEGORIES = ['digitalGarden', 'personalWikis', 'portfolio', 'webDirectories', '512kb', 'misc'];
+const WEBROLL_CATEGORIES = ['personal', 'digitalGarden', 'personalWikis', 'portfolio', 'webDirectories', '512kb', 'misc'];
 
 export async function getWebrollLinks(): Promise<WebrollLink[]> {
   const allLinks: WebrollLink[] = [];
@@ -53,6 +53,8 @@ export async function getWebrollLinks(): Promise<WebrollLink[]> {
           // Only include if publish is true or not specified
           const published = meta.publish === true || meta.publish !== false;
           if (!published) continue;
+          // A file's own header (createdAt, lastUpdated) isn't a link.
+          if (!meta.title || !meta.url) continue;
           
           allLinks.push({
             id: meta.id || `${category}-unknown`,
@@ -78,6 +80,7 @@ export async function getWebrollLinks(): Promise<WebrollLink[]> {
 // Convert file names to display names
 function getCategoryDisplayName(category: string): string {
   const categoryMap: Record<string, string> = {
+    'personal': 'personal-sites',
     'digitalGarden': 'digital-gardens',
     'personalWikis': 'personal-wikis',
     'portfolio': 'portfolios',

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Github, Instagram, Linkedin, Mail, Rss, Twitter } from "lucide-react";
+import { Github, Instagram, Linkedin, Mail, Twitter } from "lucide-react";
 
 function formatBuildTimeUTC(buildTime: string) {
   const date = new Date(buildTime);
@@ -46,7 +46,25 @@ export function Footer() {
               <span className="mr-2">•</span>
               <Link href="/changelog" className="hover:text-zinc-400 underline">
                 Changelog
+              </Link>{" "}
+              <span className="mr-2">•</span>
+              <Link href="/collab" className="hover:text-zinc-400 underline">
+                Collab
+              </Link>{" "}
+              <span className="mr-2">•</span>
+              <Link href="/support" className="hover:text-zinc-400 underline">
+                Support
               </Link>
+            </div>
+
+            <div className="text-xs">
+              <a href="/feed" className="inline-flex items-center gap-1.5 hover:text-zinc-400 underline">
+                Subscribe via RSS
+              </a>{" "}
+              <span className="text-muted-foreground">
+                · get new posts in your reader (
+                <Link href="/rss" className="hover:text-zinc-400 underline">what&apos;s RSS?</Link>)
+              </span>
             </div>
 
             {formattedDate && (
@@ -66,10 +84,6 @@ export function Footer() {
             </div>
 
             <div className="flex justify-center space-x-4">
-              <a href="/feed" aria-label="RSS feed" className="hover:text-zinc-400">
-                <Rss className="h-3 w-3" />
-              </a>
-
               <a
                 href="mailto:hello.lilysgarden@gmail.com"
                 aria-label="Email"
