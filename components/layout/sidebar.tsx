@@ -39,6 +39,7 @@ import {
   Rss,
   Handshake,
   HandHeart,
+  Globe,
 } from "lucide-react";
 import { useAuth } from "@/contexts/auth-context";
 import { ADMIN_ONLY_PATHS } from "@/lib/admin-only";
@@ -55,6 +56,7 @@ const NAV_SECTIONS: { title?: string; items: NavEntry[] }[] = [
       { href: "/", icon: <Flower size={16} />, label: "Home" },
       { href: "/hello", icon: <Loader size={16} />, label: "Hello" },
       { href: "/rss", icon: <Rss size={16} />, label: "RSS Feed" },
+      { href: "/visits", icon: <Globe size={16} />, label: "Visits" },
     ],
   },
   {
