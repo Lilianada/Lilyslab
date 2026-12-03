@@ -36,6 +36,9 @@ import {
   Disc3,
   Headphones,
   Lock,
+  Rss,
+  Handshake,
+  HandHeart,
 } from "lucide-react";
 import { useAuth } from "@/contexts/auth-context";
 import { ADMIN_ONLY_PATHS } from "@/lib/admin-only";
@@ -51,6 +54,7 @@ const NAV_SECTIONS: { title?: string; items: NavEntry[] }[] = [
     items: [
       { href: "/", icon: <Flower size={16} />, label: "Home" },
       { href: "/hello", icon: <Loader size={16} />, label: "Hello" },
+      { href: "/rss", icon: <Rss size={16} />, label: "RSS Feed" },
     ],
   },
   {
@@ -71,6 +75,8 @@ const NAV_SECTIONS: { title?: string; items: NavEntry[] }[] = [
       { href: "/ask-me-anything", icon: <MessageSquare size={16} />, label: "AMA" },
       { href: "/uses", icon: <Layers size={16} />, label: "Uses" },
       { href: "/resources", icon: <WalletCards size={16} />, label: "Resources" },
+      { href: "/collab", icon: <Handshake size={16} />, label: "Collab" },
+      { href: "/support", icon: <HandHeart size={16} />, label: "Support" },
     ],
   },
   {

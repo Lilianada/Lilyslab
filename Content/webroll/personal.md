@@ -328,3 +328,17 @@ type: webroll
 category: personal
 id: personal-023
 ---
+
+---
+publish: true
+title: "Nikita Galaiko"
+url: https://nikita.galaiko.rocks/
+date: 2026-12-03
+tags:
+  - personal-site
+  - lists
+notes: "Nikita Galaiko's homepage, built as a set of lists: vinyl records, restaurants, cocktails, recipes, movies, a blogroll and more."
+type: webroll
+category: personal
+id: personal-024
+---

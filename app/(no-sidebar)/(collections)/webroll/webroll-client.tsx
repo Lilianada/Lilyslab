@@ -14,6 +14,7 @@ import {
 
 const categories = [
   { value: "all", label: "All" },
+  { value: "personal-sites", label: "Personal Sites" },
   { value: "digital-gardens", label: "Digital Gardens" },
   { value: "personal-wikis", label: "Personal Wikis" },
   { value: "portfolios", label: "Portfolios" },
