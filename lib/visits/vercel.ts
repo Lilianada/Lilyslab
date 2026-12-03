@@ -63,6 +63,26 @@ async function breakdown(by: string, limit: number): Promise<Ranked> {
     .sort((a, b) => b[1] - a[1])
 }
 
+/**
+ * Page views per hour over the whole window. Vercel answers at most 168 hours
+ * per hourly query, so it's asked in six-day pieces, and an hour that two pieces
+ * share (Vercel rounds their edges) is only counted once.
+ */
+async function hourly(): Promise<Row[]> {
+  const CHUNK_DAYS = 6
+  const end = Math.floor(Date.now() / 3_600_000) * 3_600_000
+  const chunks = Array.from({ length: Math.ceil(WINDOW_DAYS / CHUNK_DAYS) }, (_, i) => ({
+    since: new Date(end - (i + 1) * CHUNK_DAYS * 86_400_000).toISOString(),
+    until: new Date(end - i * CHUNK_DAYS * 86_400_000).toISOString(),
+    by: "hour",
+  }))
+  const byHour = new Map<string, Row>()
+  for (const rows of await Promise.all(chunks.map((chunk) => query<Row[]>("aggregate", chunk)))) {
+    for (const row of rows) byHour.set(String(row.timestamp), row)
+  }
+  return [...byHour.values()]
+}
+
 /** Page views since Web Analytics was turned on, optionally from one country. */
 export async function getTotal(country?: string): Promise<number> {
   const params: Record<string, string> = country && /^[A-Z]{2}$/.test(country) ? { filter: `country eq '${country}'` } : {}
@@ -113,7 +133,7 @@ export async function getVisitStats(): Promise<VisitStats> {
   const [total, dayRows, hourRows, countries, referrers, paths, devices, browsers] = await Promise.all([
     getTotal(),
     query<Row[]>("aggregate", { ...window, by: "day" }),
-    query<Row[]>("aggregate", { ...window, by: "hour" }),
+    hourly(),
     breakdown("country", 100),
     breakdown("referrerHostname", 10),
     breakdown("requestPath", 100),
@@ -141,7 +161,11 @@ export async function getVisitStats(): Promise<VisitStats> {
 
   // Pages are counted by the part of the site they're in: every essay counts toward Essays.
   const sections = new Map<string, number>()
-  for (const [path, count] of paths) sections.set(sectionOf(path), (sections.get(sectionOf(path)) ?? 0) + count)
+  for (const [path, count] of paths) {
+    const section = sectionOf(path)
+    if (section === "ctrl-room") continue // my admin pages, not something visitors see
+    sections.set(section, (sections.get(section) ?? 0) + count)
+  }
 
   const deviceTotal = devices.reduce((sum, [, count]) => sum + count, 0)
   const phones = devices.find(([name]) => name.toLowerCase() === "mobile")?.[1] ?? 0
