@@ -34,11 +34,11 @@ export function Footer() {
 
   return (
     <footer className="mt-auto w-full font-nitti">
-      <div className="mt-12 bg-card border-border text-gray-800 dark:text-gray-200 pt-6 pb-24 px-4 sm:pb-6 sm:px-6">
+      <div className="mt-12 bg-card border-border text-gray-800 dark:text-gray-200 pt-6 pb-16 px-2 sm:pb-6 sm:px-6">
         <div className="sm:container mx-auto text-center">
           <div className="space-y-3">
             <nav aria-label="Footer" className="text-xs">
-              <ul className="flex flex-wrap justify-center gap-x-4 gap-y-2 sm:gap-x-0">
+              <ul className="flex flex-wrap justify-center gap-x-3 gap-y-2 sm:gap-x-0">
                 {FOOTER_LINKS.map(({ href, label }, index) => (
                   <li key={href} className="flex items-center">
                     {/* Dots only on wider screens, so a wrapped line never starts with one. */}
