@@ -7,6 +7,10 @@ const SubmissionSchema = z.object({
   title: z.string().trim().min(1).max(200),
   url: z.string().trim().url().regex(/^https?:\/\//i).max(500),
   category: z.string().trim().min(1).max(50),
+  // A line about the site, shown in the CTRL Room inbox.
+  notes: z.string().trim().max(280).optional(),
+  // A hidden field people never see. Bots fill it in.
+  website: z.string().optional(),
 });
 
 // Saved to Firestore because the filesystem is read-only once deployed.
@@ -18,9 +22,14 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Please check the title and link and try again" }, { status: 400 });
   }
 
+  const { website, notes, ...fields } = submission;
+  // Tell bots it worked, and keep nothing.
+  if (website) return NextResponse.json({ message: "Submission saved successfully" });
+
   try {
     await adminDb().collection("webroll-submissions").add({
-      ...submission,
+      ...fields,
+      ...(notes ? { notes } : {}),
       createdAt: FieldValue.serverTimestamp(),
       reviewed: false,
     });
