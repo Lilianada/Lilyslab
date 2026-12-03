@@ -43,6 +43,8 @@ The aim of a digital garden is to help you draw connections between distinct ide
 
 - A digital garden says, "Come as you are." A blog says, "Come clean and perfect, be without sin or iniquity."
 
+
+
 ### How to start a digital garden
 
 To start your own digital garden, you need to have a personal website that you built from scratch or one hosted on platforms like [[Bear blog]], [[Micro blog]], WordPress or [Jekyll](https://indieweb.org/Jekyll). [Maxime](https://maximevaillancourt.com) even wrote a blog post on how to [set up your own digital garden with Jekyll](https://maximevaillancourt.com/blog/setting-up-your-own-digital-garden-with-jekyll). Knowing how to code is not a prerequisite for owning a personal website or starting a digital garden, but it is a good skill to hone. If you're really not interested in having anything to do with code or websites, platforms like Obsidian and Notion are a good alternative. You can still make your work public with either platform.
