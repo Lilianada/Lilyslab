@@ -55,8 +55,8 @@ export function Footer() {
               <a href="/feed" className="hover:text-zinc-400 underline">
                 Subscribe via RSS
               </a>
-              <span className="block text-muted-foreground sm:inline">
-                <span className="hidden sm:inline"> · </span>
+              <span className="hidden text-muted-foreground sm:inline">
+                <span> · </span>
                 get new posts in your reader (
                 <Link href="/rss" className="hover:text-zinc-400 underline">what&apos;s RSS?</Link>)
               </span>
