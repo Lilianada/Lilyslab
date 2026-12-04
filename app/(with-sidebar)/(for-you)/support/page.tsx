@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Rss } from "lucide-react";
+import { HandHeart, Rss } from "lucide-react";
+
+/** Where "Leave a contribution" goes: my Selar "Show Love" page, which takes local and international cards. */
+const CONTRIBUTION_URL = "https://selar.com/showlove/lilysgarden";
 
 export const metadata: Metadata = {
   title: "Support",
-  description: "Small ways to support Lily's Lab: follow by RSS, share a post, link to it from your own site, or say hello.",
+  description:
+    "Ways to support Lily's Lab: leave a contribution towards its upkeep, follow by RSS, share a post, link to it from your own site, or say hello.",
   alternates: { canonical: "/support" },
 };
 
@@ -62,6 +66,31 @@ export default function SupportPage() {
           This garden has no ads and no paywall. If you enjoy it, here are a few small ways to help it grow.
         </p>
       </header>
+
+      <section className="mb-12 rounded-lg border bg-card/60 p-5 sm:p-6" aria-labelledby="support-the-lab">
+        <h2 id="support-the-lab" className="mb-3 flex items-center gap-2 font-medium">
+          <HandHeart className="h-4 w-4 text-peach" aria-hidden="true" />
+          Support the Lab
+        </h2>
+        <div className="space-y-3 text-muted-foreground">
+          <p>
+            Running a personal website takes time, curiosity and a few practical expenses. If you&apos;d like to support the
+            Lab, you can leave a contribution towards its upkeep, hosting, experiments and future projects.
+          </p>
+          <p>
+            There&apos;s no obligation, of course. Reading, sharing a link, leaving a note or simply stopping by again is
+            support in its own way.
+          </p>
+        </div>
+        <a
+          href={CONTRIBUTION_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex items-center gap-2 rounded-md bg-peach px-4 py-2 text-sm font-medium text-neutral-900 transition-opacity hover:opacity-90"
+        >
+          Leave a contribution
+        </a>
+      </section>
 
       <ol className="space-y-6 leading-relaxed">
         {WAYS.map((way, index) => (
