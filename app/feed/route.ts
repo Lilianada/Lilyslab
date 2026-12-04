@@ -4,6 +4,8 @@ import { safeFormatDate } from '@/lib/utils';
 import fs from 'fs/promises';
 import path from 'path';
 import matter from 'gray-matter';
+import { markdownToFeedHtml } from '@/lib/feed-html';
+import { describe } from '@/lib/seo';
 
 // Define the types locally to avoid client-side imports
 export interface Writing {
@@ -131,14 +133,15 @@ export async function GET(request: Request) {
   const writings = await getAllWritings();
   
   writings.forEach((writing: Writing) => {
-    const url = `${siteURL}/writing/${writing.slug}`;
+    // The id is the old address, kept so readers don't see every post as new.
+    const url = `${siteURL}/garden/essays/${writing.slug}`;
     
     feed.addItem({
       title: writing.title,
-      id: url,
+      id: `${siteURL}/writing/${writing.slug}`,
       link: url,
-      description: writing.excerpt || '',
-      content: writing.content,
+      description: writing.excerpt || describe(writing.content),
+      content: markdownToFeedHtml(writing.content, siteURL),
       author: [
         {
           name: "Lilian",
@@ -199,13 +202,13 @@ export async function GET(request: Request) {
   const logs = await getAllLogsData();
   
   logs.forEach((log: LogData) => {
-    const url = `${siteURL}/workshop/logs/${log.slug}`;
-    
+    // Logs share one page; the id stays the old address so readers don't see them as new.
     feed.addItem({
       title: log.frontmatter.title,
-      id: url,
-      link: url,
-      description: log.frontmatter.excerpt || '',
+      id: `${siteURL}/workshop/logs/${log.slug}`,
+      link: `${siteURL}/logs`,
+      description: log.frontmatter.excerpt || describe(log.content),
+      content: markdownToFeedHtml(log.content, siteURL),
       author: [
         {
           name: "Lilian",
@@ -293,14 +296,12 @@ export async function GET(request: Request) {
   const notes = await getAllNotesData();
   
   notes.forEach((note: NoteData) => {
-    const url = `${siteURL}/garden/notes//${note.slug}`;
-    
     feed.addItem({
       title: note.frontmatter.title,
-      id: url,
-      link: url,
-      description: note.content.substring(0, 150) + '...',
-      content: note.content,
+      id: `${siteURL}/garden/notes//${note.slug}`,
+      link: `${siteURL}/garden/notes/${note.slug}`,
+      description: describe(note.content),
+      content: markdownToFeedHtml(note.content, siteURL),
       author: [
         {
           name: "Lilian",
@@ -419,14 +420,12 @@ export async function GET(request: Request) {
   const microBlogs = await getAllMicroBlogData();
   
   microBlogs.forEach((microBlog: LogData) => {
-    const url = `${siteURL}/micro-blog/${microBlog.slug}`;
-    
     feed.addItem({
       title: microBlog.frontmatter.title,
-      id: url,
-      link: url,
-      description: microBlog.content.substring(0, 150) + '...',
-      content: microBlog.content,
+      id: `${siteURL}/micro-blog/${microBlog.slug}`,
+      link: `${siteURL}/garden/micro-blog#${microBlog.slug}`,
+      description: describe(microBlog.content),
+      content: markdownToFeedHtml(microBlog.content, siteURL),
       author: [
         {
           name: "Lilian",
@@ -442,14 +441,12 @@ export async function GET(request: Request) {
   const wordOfTheDay = await getAllWordOfTheDayData();
   
   wordOfTheDay.forEach((word: LogData) => {
-    const url = `${siteURL}/word-of-the-day/${word.slug}`;
-    
     feed.addItem({
       title: word.frontmatter.title,
-      id: url,
-      link: url,
-      description: word.content.substring(0, 150) + '...',
-      content: word.content,
+      id: `${siteURL}/word-of-the-day/${word.slug}`,
+      link: `${siteURL}/garden/word-of-the-day#${word.slug}`,
+      description: describe(word.content),
+      content: markdownToFeedHtml(word.content, siteURL),
       author: [
         {
           name: "Lilian",
