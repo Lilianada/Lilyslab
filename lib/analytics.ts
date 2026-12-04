@@ -38,9 +38,23 @@ export function excludeThisBrowser() {
   }
 }
 
-/** Whether this browser has been marked as mine. */
+/** True when this page was opened from the Vercel dashboard, which only I use to reach the site. */
+export function cameFromVercel() {
+  try {
+    const host = new URL(document.referrer).hostname;
+    return host === "vercel.com" || host.endsWith(".vercel.com");
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Whether this browser has been marked as mine. Opening the site from the
+ * Vercel dashboard marks it too, so testing a deploy doesn't count as a visit.
+ */
 export function isExcluded() {
   try {
+    if (cameFromVercel()) excludeThisBrowser();
     return localStorage.getItem(EXCLUDE_KEY) === "1";
   } catch {
     return false;

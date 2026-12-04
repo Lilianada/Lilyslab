@@ -19,6 +19,9 @@ const shortDate = (day: string) =>
 const hourName = (hour: number) =>
   hour === 0 ? "midnight" : hour === 12 ? "noon" : `${hour % 12}${hour < 12 ? "am" : "pm"}`
 
+/** 24 hour columns; squares shrink on narrow screens and stop at 18px on wide ones. */
+const HOUR_COLUMNS = "repeat(24, minmax(0, 18px))"
+
 const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 const WEEKDAY_NAMES = ["Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays", "Sundays"]
 
@@ -199,16 +202,16 @@ function Heatmap({ hours }: { hours: number[][] }) {
 
   return (
     <div>
-      <div className="grid grid-cols-[2.5rem_1fr] items-center gap-x-2 gap-y-[3px] sm:grid-cols-[3rem_1fr]">
+      <div className="grid grid-cols-[2.5rem_1fr] items-center gap-x-2 gap-y-[3px]">
         {hours.map((row, weekday) => (
           <div key={WEEKDAYS[weekday]} className="contents">
             <span className="text-xs text-muted-foreground sm:text-sm">{WEEKDAYS[weekday]}</span>
-            <div className="grid gap-[2px] sm:gap-[3px]" style={{ gridTemplateColumns: "repeat(24, minmax(0, 1fr))" }}>
+            <div className="grid gap-[2px] sm:gap-[3px]" style={{ gridTemplateColumns: HOUR_COLUMNS }}>
               {row.map((visits, hour) => (
                 <div
                   key={hour}
                   title={`${WEEKDAYS[weekday]} ${hourName(hour)}: ${formatNumber(visits)} ${visits === 1 ? "visit" : "visits"}`}
-                  className="aspect-square rounded-[2px] bg-neutral-900 dark:bg-neutral-100 sm:rounded-[4px]"
+                  className="aspect-square rounded-[2px] bg-neutral-900 dark:bg-neutral-100 sm:rounded-[3px]"
                   style={{ opacity: 0.07 + 0.93 * (visits / max) }}
                 />
               ))}
@@ -216,9 +219,10 @@ function Heatmap({ hours }: { hours: number[][] }) {
           </div>
         ))}
         <span />
-        <div className="relative mt-1 h-8 text-xs leading-tight text-muted-foreground">
+        {/* Same columns as the squares, so each label sits over its hour. */}
+        <div className="mt-1 grid gap-[2px] text-xs leading-tight text-muted-foreground sm:gap-[3px]" style={{ gridTemplateColumns: HOUR_COLUMNS }}>
           {[0, 6, 12, 18].map((hour) => (
-            <span key={hour} className="absolute" style={{ left: `${(hour / 24) * 100}%` }}>
+            <span key={hour} className="whitespace-nowrap" style={{ gridColumn: `${hour + 1} / span 6` }}>
               {hour % 12 || 12}
               <br />
               {hour < 12 ? "am" : "pm"}
@@ -431,7 +435,7 @@ export default function VisitsClient({
   }, [])
 
   return (
-    <div className="mx-auto w-full max-w-3xl animate-fade-in px-4 py-12">
+    <div className="mx-auto w-full max-w-3xl animate-fade-in px-4 py-12 text-[15px]">
       <header>
         <span className="text-2xl animate-spin">✳︎</span>
         <h1 className="mb-2 text-xl font-medium">Visits</h1>

@@ -176,7 +176,8 @@ export async function getVisitStats(): Promise<VisitStats> {
     countries,
     busiestDay: busiest,
     phonePercent: deviceTotal ? Math.round((phones / deviceTotal) * 100) : null,
-    topReferrers: referrers.slice(0, 8),
+    // vercel.com is me opening the site from the dashboard to test it, not a visitor.
+    topReferrers: referrers.filter(([host]) => !/(^|\.)vercel\.com$/.test(host)).slice(0, 8),
     topPages: [...sections.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8),
     devices,
     browsers,

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Script from "next/script";
 import { useAuth } from "@/contexts/auth-context";
-import { EVENTS, excludeThisBrowser, isExcluded, track } from "@/lib/analytics";
+import { EVENTS, cameFromVercel, excludeThisBrowser, isExcluded, track } from "@/lib/analytics";
 
 // Public by design: it appears in every page's source, so it can live here.
 const WEBSITE_ID = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID || "f38bffac-c72c-4028-b7dd-e882afd91561";
@@ -55,7 +55,8 @@ export function Umami() {
   }, [isAdmin]);
 
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).has("notrack")) excludeThisBrowser();
+    // ?notrack, or arriving from the Vercel dashboard while testing a deploy: this browser is mine.
+    if (new URLSearchParams(window.location.search).has("notrack") || cameFromVercel()) excludeThisBrowser();
     setEnabled(
       Boolean(WEBSITE_ID) && LIVE_HOSTS.includes(window.location.hostname) && !navigator.webdriver && !isExcluded()
     );
