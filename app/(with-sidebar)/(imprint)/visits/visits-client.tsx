@@ -434,8 +434,18 @@ export default function VisitsClient({
     <div className="mx-auto w-full max-w-3xl animate-fade-in px-4 py-12">
       <header>
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-1 text-xl font-medium tracking-tight">Visits</h1>
-        <p className="text-sm text-muted-foreground">Where people land on this site from, updated as they happen.</p>
+        <h1 className="mb-2 text-xl font-medium">Visits</h1>
+        <div className="flex flex-col font-mono text-xs text-muted-foreground">
+          <div>Created: December 3, 2026</div>
+          <div>Last updated: December 4, 2026</div>
+          <div>
+            Inspired by:{" "}
+            <a href="https://zaidmukaddam.com/" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
+              Zaid Mukaddam
+            </a>
+          </div>
+        </div>
+        <p className="mt-4 text-sm text-muted-foreground">Where people land on this site from, updated as they happen.</p>
       </header>
 
       <div className="mt-12">
@@ -505,19 +515,6 @@ export default function VisitsClient({
           </p>
         </>
       )}
-
-      <p className="mt-4 text-xs text-muted-foreground">
-        Inspired by{" "}
-        <a
-          href="https://zaidmukaddam.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="underline underline-offset-2 hover:text-foreground"
-        >
-          Zaid Mukaddam&apos;s site
-        </a>
-        .
-      </p>
     </div>
   )
 }
