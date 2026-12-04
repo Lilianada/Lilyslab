@@ -31,12 +31,28 @@ const Section = ({ title, children }: { title: string; children: ReactNode }) =>
 
 /* ---------- The hello line ---------- */
 
-function Hello({ you, fromCountry }: { you: RequestGeo; fromCountry: number | null }) {
+function Hello({
+  you,
+  place,
+  fromCountry,
+  total,
+}: {
+  you: RequestGeo
+  place: string
+  fromCountry: number | null
+  total: number | null
+}) {
+  // Vercel couldn't place this visitor: the same greeting, without a place or a distance.
   if (!you.country) {
-    return <p className="text-muted-foreground"><span className={ink}>Hello there.</span> I&apos;m writing from {HOME.city}.</p>
+    return (
+      <p className="leading-relaxed text-muted-foreground">
+        <span className={ink}>Hello, wherever you are 🌍.</span> I&apos;m in {HOME.city}
+        {total ? `, and you're one of ${formatNumber(total)} visits so far.` : "."}
+      </p>
+    )
   }
   const country = countryName(you.country)
-  const where = you.city ? `${you.city}, ${country}` : country
+  const where = place ? `${place}, ${country}` : country
   const km = you.lat !== null && you.lon !== null ? distanceKm(you.lat, you.lon) : null
 
   return (
@@ -373,7 +389,16 @@ function Ranked({ rows, empty }: { rows: { key: string; icon?: ReactNode; label:
 
 const titleCase = (name: string) => name.charAt(0).toUpperCase() + name.slice(1)
 
-export default function VisitsClient({ you, fromYourCountry }: { you: RequestGeo; fromYourCountry: number | null }) {
+export default function VisitsClient({
+  you,
+  place,
+  fromYourCountry,
+}: {
+  you: RequestGeo
+  /** The visitor's state, e.g. "Lagos" (their city if the state isn't known). */
+  place: string
+  fromYourCountry: number | null
+}) {
   const [stats, setStats] = useState<VisitStats | null>(null)
   const [problem, setProblem] = useState<string | null>(null)
 
@@ -414,7 +439,7 @@ export default function VisitsClient({ you, fromYourCountry }: { you: RequestGeo
       </header>
 
       <div className="mt-12">
-        <Hello you={you} fromCountry={fromYourCountry} />
+        <Hello you={you} place={place} fromCountry={fromYourCountry} total={stats?.total ?? null} />
       </div>
 
       <VisitMap you={you} stats={stats} />
@@ -475,11 +500,24 @@ export default function VisitsClient({ you, fromYourCountry }: { you: RequestGeo
 
           <p className="mt-16 text-xs leading-relaxed text-muted-foreground">
             From Vercel Web Analytics, one count per page view, without cookies. The total counts every visit since I
-            turned it on; everything else covers the last {stats.windowDays} days. Your city only says hello: it&apos;s
+            turned it on; everything else covers the last {stats.windowDays} days. Where you are only says hello: it&apos;s
             read from this request and never kept.
           </p>
         </>
       )}
+
+      <p className="mt-4 text-xs text-muted-foreground">
+        Inspired by{" "}
+        <a
+          href="https://zaidmukaddam.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline underline-offset-2 hover:text-foreground"
+        >
+          Zaid Mukaddam&apos;s site
+        </a>
+        .
+      </p>
     </div>
   )
 }
