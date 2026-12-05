@@ -9,6 +9,7 @@ const contentSecurityPolicy = [
   "style-src 'self' 'unsafe-inline' https://webmention.io",
   "img-src 'self' data: https: blob:",
   "font-src 'self' data:",
+  "worker-src 'self' blob:",
   "connect-src 'self' https: blob:",
   "media-src 'self' https://firebasestorage.googleapis.com https://res.cloudinary.com https://*.cloudinary.com data: blob:",
   "frame-src 'self' https://cloud.umami.is https://*.firebaseapp.com https://*.firebaseio.com https://*.google.com https://accounts.google.com",
@@ -42,6 +43,13 @@ const nextConfig = {
       { source: '/ctrl-room/transcribe', destination: '/playground/transcribe', permanent: true },
       // The webroll redesign was previewed here before it became /webroll.
       { source: '/webroll-v2', destination: '/webroll', permanent: true },
+      // Old addresses. The RSS feed still uses them as item ids (so readers don't
+      // see every post as new), and readers and crawlers follow those ids.
+      { source: '/writing', destination: '/garden/essays', permanent: true },
+      { source: '/writing/:slug', destination: '/garden/essays/:slug', permanent: true },
+      { source: '/micro-blog/:slug', destination: '/garden/micro-blog#:slug', permanent: true },
+      { source: '/word-of-the-day/:slug', destination: '/garden/word-of-the-day#:slug', permanent: true },
+      { source: '/workshop/logs/:slug', destination: '/logs', permanent: true },
     ];
   },
   async headers() {
