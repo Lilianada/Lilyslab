@@ -884,3 +884,18 @@ type: webroll
 category: misc
 id: misc-064
 ---
+
+---
+publish: true
+title: "Straw.Page"
+url: https://straw.page/
+date: 2026-12-05
+tags:
+  - tools
+  - website-builder
+  - indie-web
+notes: "An extremely simple website builder. You make your page from your phone."
+type: webroll
+category: misc
+id: misc-065
+---
