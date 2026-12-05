@@ -513,3 +513,18 @@ type: webroll
 category: web-directories
 id: web-directories-036
 ---
+
+---
+publish: true
+title: wwwtf.site
+url: https://wwwtf.site/
+date: 2026-12-05
+tags:
+  - directory
+  - weird-web
+  - interactive
+notes: "A gallery of the weirdest, wildest and most interactive corners of the web."
+type: webroll
+category: web-directories
+id: web-directories-037
+---

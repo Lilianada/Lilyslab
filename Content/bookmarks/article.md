@@ -2504,3 +2504,37 @@ tags:
 type: article
 id: article-202
 ---
+
+---
+publish: true
+title: "What is a digital garden?"
+url: https://www.thunknotes.com/blog/what-is-a-digital-garden
+createdAt: 2026-12-05
+tags:
+- digital-garden
+type: article
+id: article-203
+---
+
+---
+publish: true
+title: "How to Build Your Own Personal Digital Universe"
+url: https://harleyclaes.substack.com/p/how-to-build-your-own-personal-digital
+createdAt: 2026-12-05
+tags:
+- digital-garden
+- personal-website
+type: article
+id: article-204
+---
+
+---
+publish: true
+title: "Ideas for Cultivating Your Own Digital Garden!"
+url: https://harleyclaes.substack.com/p/ideas-for-cultivating-your-own-digital
+createdAt: 2026-12-05
+tags:
+- digital-garden
+type: article
+id: article-205
+---
