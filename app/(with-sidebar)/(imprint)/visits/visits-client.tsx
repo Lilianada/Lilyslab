@@ -1,10 +1,8 @@
 "use client"
 
-import { useEffect, useMemo, useState, type ReactNode } from "react"
+import { useEffect, useState, type ReactNode } from "react"
 import { HOME, countryName, distanceKm, flag, sectionLabel } from "@/lib/visits/geo"
-import { COUNTRY_CENTRES } from "@/lib/visits/country-centres"
-import { project } from "@/lib/visits/projection.mjs"
-import { WORLD_PATH, WORLD_VIEWBOX } from "@/lib/visits/world-map"
+import VisitMap from "./visit-map"
 import type { RequestGeo } from "@/lib/visits/request-geo"
 import type { VisitStats } from "@/lib/visits/vercel"
 
@@ -72,92 +70,6 @@ function Hello({
         ? `, one of ${formatNumber(fromCountry)} ${fromCountry === 1 ? "visit" : "visits"} from ${country} so far.`
         : "."}
     </p>
-  )
-}
-
-/* ---------- The map ---------- */
-
-/** A curve from a place to me, bowed toward the pole so the lines read as flights. */
-function arc([x1, y1]: number[], [x2, y2]: number[]) {
-  const mx = (x1 + x2) / 2
-  const my = (y1 + y2) / 2
-  const length = Math.hypot(x2 - x1, y2 - y1)
-  let nx = -(y2 - y1) / (length || 1)
-  let ny = (x2 - x1) / (length || 1)
-  if (ny > 0) {
-    nx = -nx
-    ny = -ny
-  }
-  const bow = length * 0.22
-  return `M${x1} ${y1}Q${mx + nx * bow} ${my + ny * bow} ${x2} ${y2}`
-}
-
-function Marker({ at, label, below }: { at: number[]; label: string; below?: boolean }) {
-  return (
-    <g>
-      <circle cx={at[0]} cy={at[1]} r={7} className="fill-white stroke-neutral-950" strokeWidth={3.5} />
-      <text
-        x={at[0]}
-        y={at[1] + (below ? 27 : -15)}
-        textAnchor="middle"
-        className="fill-neutral-900 text-[17px] font-medium dark:fill-white"
-        style={{ paintOrder: "stroke" }}
-        stroke="hsl(var(--background))"
-        strokeWidth={4}
-      >
-        {label}
-      </text>
-    </g>
-  )
-}
-
-function VisitMap({ you, stats }: { you: RequestGeo; stats: VisitStats | null }) {
-  const me = project(HOME.lon, HOME.lat)
-  const youAt = you.lat !== null && you.lon !== null ? project(you.lon, you.lat) : null
-  // One dot per country, at its centre, sized by its share of the busiest country's visits.
-  const points = useMemo(() => {
-    const countries = (stats?.countries ?? []).filter(([code]) => COUNTRY_CENTRES[code])
-    const max = Math.max(1, ...countries.map(([, visits]) => visits))
-    return countries.map(([code, visits]) => {
-      const [lat, lon] = COUNTRY_CENTRES[code]
-      return { code, visits, r: 3.5 + 10 * Math.sqrt(visits / max), at: project(lon, lat) }
-    })
-  }, [stats])
-  const youNearMe = youAt && Math.hypot(youAt[0] - me[0], youAt[1] - me[1]) < 6
-
-  return (
-    <figure className="mt-12">
-      <svg viewBox={WORLD_VIEWBOX} className="h-auto w-full overflow-hidden" role="img" aria-label={`A world map of where visits come from, with lines to me in ${HOME.city}`}>
-        <path d={WORLD_PATH} className="fill-neutral-200 stroke-background dark:fill-neutral-800" strokeWidth={0.6} />
-        <g fill="none" className={ink}>
-          {points.map((point) => (
-            <path key={`arc-${point.code}`} d={arc(point.at, me)} stroke="currentColor" strokeOpacity={0.22} strokeWidth={0.8} />
-          ))}
-        </g>
-        <g className={ink}>
-          {points.map((point) => (
-            <circle
-              key={`dot-${point.code}`}
-              cx={point.at[0]}
-              cy={point.at[1]}
-              r={point.r}
-              fill="currentColor"
-              fillOpacity={0.3}
-              stroke="currentColor"
-              strokeOpacity={0.85}
-              strokeWidth={1.2}
-            >
-              <title>{`${countryName(point.code)}: ${formatNumber(point.visits)} visits`}</title>
-            </circle>
-          ))}
-        </g>
-        {youAt && !youNearMe && <Marker at={youAt} label="You" />}
-        <Marker at={me} label={youNearMe ? "You & me" : "Me"} below />
-      </svg>
-      <figcaption className="mt-4 text-sm text-muted-foreground">
-        Visits by country over the last {stats?.windowDays ?? 30} days
-      </figcaption>
-    </figure>
   )
 }
 

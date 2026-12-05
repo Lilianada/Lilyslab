@@ -385,3 +385,17 @@ category: portfolios
 id: portfolios-028
 ---
 
+
+---
+publish: true
+title: Jordan Watkins
+url: https://www.jordanwatkins.xyz/
+date: 2026-12-05
+tags:
+  - portfolio
+  - animation
+notes: "Hand-drawn animator and creator, with free tools and resources for creators in Jordan's Archives."
+type: webroll
+category: portfolios
+id: portfolios-029
+---
