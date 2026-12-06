@@ -119,7 +119,8 @@ export default function VisitMap({ you, stats }: { you: RequestGeo; stats: Visit
         minZoom: 0.3,
         maxZoom: 7,
         attributionControl: { compact: true },
-        cooperativeGestures: true,
+        // Scrolling over the map zooms it, no key needed, like the map that inspired it.
+        scrollZoom: true,
         dragRotate: false,
         pitchWithRotate: false,
         touchPitch: false,
@@ -202,7 +203,7 @@ export default function VisitMap({ you, stats }: { you: RequestGeo; stats: Visit
         ref={container}
         className="aspect-[2/1] w-full overflow-hidden rounded-lg border border-neutral-200 bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-900"
         role="img"
-        aria-label={`A map of where visits come from, with lines to me in ${HOME.city}. Zoom with the buttons, or hold Ctrl or ⌘ and scroll.`}
+        aria-label={`A map of where visits come from, with lines to me in ${HOME.city}. Scroll over it or use the buttons to zoom, and drag to move around.`}
       />
       <figcaption className="mt-4 text-sm text-muted-foreground">
         Visits by country over the last {stats?.windowDays ?? 30} days
