@@ -15,6 +15,7 @@ I chose to write on this topic after reading a particular article by [Ezra](http
 
 This made me think about conversations I've had with friends and lovers in the past that led to arguments. Maybe the conversation would have ended differently if we had both known how to understand each other enough to disagree. 
 
+· · ─── ꒰ঌ·✦·໒꒱ ─── · ·
 
 **Know yourself and your beliefs**
 
@@ -32,8 +33,10 @@ Every conversation you have with someone should be an avenue for you to learn or
 
 > Curiosity invites empathy. Empathy builds understanding. Understanding strengthens connection.
 > 
+> 
 > — Ananias Foundation
 
+· · ─── ꒰ঌ·✦·໒꒱ ─── · ·
 
 While having a conversation with people you strongly disagree with, arguments might arise. You should be prepared to handle these type of engagements with utmost intelligence and good judgement. Here are a few more points to help in such situations.
 
@@ -56,7 +59,8 @@ Emotions are beautiful but dangerous when having conversations, especially on se
 
 To be fair, this essay drifted from the topic of understanding people you disagree with to conflict prevention. Either way, it helped me **think in depth** about how to approach conversations and arguments with friends in the future. Thank you to Ezra for this topic idea.
 
+· · ─── ꒰ঌ·✦·໒꒱ ─── · ·
 
-***References***  
+**References**  
 1. https://www.ananiasfoundation.org/getting-curious/  
 2. https://browndroppings.com/2025-roundup/

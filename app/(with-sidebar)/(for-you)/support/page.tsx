@@ -104,13 +104,13 @@ export default function SupportPage() {
         ))}
       </ol>
 
-      <a
+      {/* <a
         href="/feed"
         className="mt-10 inline-flex items-center gap-2 rounded-md border px-4 py-2 text-sm hover:bg-accent/50 transition-colors"
       >
         <Rss className="h-4 w-4 text-peach" />
         Subscribe via RSS
-      </a>
+      </a> */}
 
       <p className="mt-10 text-sm text-muted-foreground">Thank you for being here. Truly.</p>
     </div>
