@@ -501,7 +501,7 @@ export default function Write() {
 
       {/* Page */}
       <div
-        className={`mx-auto w-full max-w-2xl flex-1 px-2 pb-24 pt-14 ${fullscreen ? "px-6" : ""}`}
+        className={`mx-auto w-full max-w-2xl flex-1 px-2 pb-24 pt-14 text-justify ${fullscreen ? "px-6" : ""}`}
         style={{ fontSize: `${settings.size}px` }}
       >
         {ready && settings.showTitle && (
@@ -519,7 +519,7 @@ export default function Write() {
             }}
             placeholder="Title"
             rows={1}
-            className="mb-4 w-full resize-none overflow-hidden bg-transparent text-[2em] font-bold leading-tight tracking-tight placeholder:text-muted-foreground/40 focus:outline-none"
+            className="mb-4 w-full resize-none overflow-hidden bg-transparent text-[1.75em] font-semibold leading-tight tracking-tight placeholder:text-muted-foreground/40 focus:outline-none"
             aria-label="Title"
           />
         )}
