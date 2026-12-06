@@ -134,8 +134,10 @@ const config = {
         'html': {
           scrollBehavior: 'smooth',
         },
+        // Paragraphs use the site's font. They used to name PP Mori, which is no longer
+        // loaded, so they fell back to a system font with no semibold: bold text came out heavy.
         'p': {
-          fontFamily: ['PP Mori', 'sans-serif'].join(', '),
+          fontFamily: 'var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif',
         },
         '::selection': {
           backgroundColor: 'hsl(var(--primary) / 0.2)',
