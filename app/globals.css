@@ -498,5 +498,5 @@
 .write-body code { font-family: var(--font-geist-mono), monospace; font-size: 0.9em; background: hsl(var(--muted)); padding: 0.1em 0.3em; border-radius: 0.25em; }
 .write-body pre { background: hsl(var(--muted)); padding: 0.8em 1em; border-radius: 0.4em; overflow-x: auto; }
 .write-body pre code { background: none; padding: 0; }
-.write-body hr { border: none; border-top: 1px solid hsl(var(--border)); margin: 1.5em 0; }
+/* .write-body hr is drawn as an ornament in styles/markdown.css, with the essays' divider. */
 .write-body p.is-editor-empty:first-child::before { content: attr(data-placeholder); float: left; height: 0; pointer-events: none; color: hsl(var(--muted-foreground) / 0.5); }

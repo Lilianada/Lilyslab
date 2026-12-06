@@ -1,7 +1,7 @@
 /* Custom markdown styles */
 .markdown-content {
   @apply text-foreground prose dark:prose-invert max-w-none mt-4 text-[14px] leading-7 sm:text-[14px] sm:leading-[1.8] sm:tracking-wide font-sans;
-  @apply [&_img]:rounded-lg [&_blockquote]:border-l [&_blockquote]:border-muted/50 [&_blockquote]:pl-4;
+  @apply [&_img]:rounded-lg [&_blockquote]:border-l [&_blockquote]:border-muted/50 [&_blockquote]:pl-4 text-justify;
 }
 
 /* Headings: one clear step down per level, more room above than below
@@ -29,7 +29,11 @@
 /* Paragraphs and text */
 /* The site's base styles make every p small; Markdown text uses the reading size instead. */
 .markdown-content p {
-  @apply my-4 text-[length:inherit] leading-[inherit] text-foreground/90;
+  @apply my-3 text-[length:inherit] leading-[inherit] text-foreground/90;
+}
+
+.markdown-content p strong {
+  @apply font-semibold text-foreground;
 }
 
 .markdown-content strong {
@@ -99,7 +103,7 @@
 }
 
 .markdown-content ol {
-  @apply my-5 pl-6 list-decimal text-foreground/90;
+  @apply my-2 pl-6 list-decimal text-foreground/90;
 }
 
 .markdown-content li {
@@ -134,8 +138,16 @@
 }
 
 /* Horizontal rule */
-.markdown-content hr {
-  @apply my-8 border-border;
+/* A drawn ornament in place of a line, shared with the Write page (globals.css). */
+.markdown-content hr,
+.write-body hr {
+  @apply my-8 h-auto overflow-visible border-0 text-center text-muted-foreground;
+}
+
+.markdown-content hr::after,
+.write-body hr::after {
+  content: "· · ─── ꒰ঌ·✦·໒꒱ ─── · ·";
+  @apply whitespace-nowrap text-sm tracking-wide;
 }
 
 /* Dark mode adjustments */
