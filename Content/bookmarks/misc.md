@@ -91,3 +91,39 @@ type: misc
 id: misc-008
 ---
 
+
+---
+publish: true
+title: "The Two Day Rule, by Matt D'Avella"
+url: https://youtu.be/bfLHTLQZ5nc
+createdAt: 2026-12-08
+tags:
+  - habits
+  - productivity
+type: misc
+id: misc-009
+---
+
+---
+publish: true
+title: "Nathan Barry on Ali Abdaal's podcast"
+url: https://aliabdaal.com/podcast/nathan-barry/
+createdAt: 2026-12-08
+tags:
+  - podcast
+  - creator-economy
+type: misc
+id: misc-010
+---
+
+---
+publish: true
+title: "The Organic Web, by Connie Liu"
+url: https://decay.connie.surf/
+createdAt: 2026-12-08
+tags:
+  - indie-web
+  - essay
+type: misc
+id: misc-011
+---

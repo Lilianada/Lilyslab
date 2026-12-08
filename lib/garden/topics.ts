@@ -61,7 +61,7 @@ export const TOPICS: Topic[] = [
   },
   {
     id: "work",
-    title: "Work & Projects",
+    title: "Work & Productivity",
     blurb: "Building things, shipping them, and staying productive.",
     intro: "Demo intro. Notes on projects, products and work: shipping small, planning less, and what jobs have taught me.",
     tags: [

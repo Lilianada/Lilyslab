@@ -2538,3 +2538,16 @@ tags:
 type: article
 id: article-205
 ---
+
+---
+publish: true
+title: "How to make a website for your creative work"
+url: https://thecreativeindependent.com/guides/how-to-make-a-website-for-your-creative-work/
+createdAt: 2026-12-08
+tags:
+- personal-website
+- guides
+- creativity
+type: article
+id: article-206
+---

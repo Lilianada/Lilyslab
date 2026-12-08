@@ -3,6 +3,7 @@ createdAt: 2025-06-16
 lastUpdated: 2025-06-22
 title: Chi
 tags:
+  - book-review
   - cosmotology
   - pyshic
   - spirituality
