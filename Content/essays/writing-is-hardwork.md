@@ -4,8 +4,8 @@ createdAt: 2026-12-08
 lastUpdated: 2026-12-08
 tags: 
   - writing
-type: 
-published: 
+type: evergreen
+published: true
 ---
 
 The job of a writer includes making, fixing, killing, and arranging sentences. All these do not happen in one go. It takes time and effort to get your work completed.

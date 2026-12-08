@@ -11,7 +11,7 @@ type: evergreen
 published: true
 ---
 
-If, like me, you have a goal to someday write a book, or it's still just a goal, here are a few things I now do to help propel me in that direction and make things a bit easier when the time comes.
+There are a lot of essays on what a [[digital garden]] is and how you can [[start a digital garden]] but not what to write for [your own digital garden](/garden/essays/my-digital-garden). If, like me, you enjoy writing or want to [[build a writing habit]], here are a few things you can do to help propel you in that direction and guide you on how best to approach writing for your [personal website](/garden/essays/you-should-own-a-personal-website).
 
 **1. Chase Your Interests**
 
@@ -75,4 +75,7 @@ Your topic becomes based on what you have amassed over time rather than somethin
 
 ---
 
-This essay was guided by "Writing a paper step by step" from How to Take Smart Notes - [Sonke Ahrens](https://www.soenkeahrens.de/).
+**References**
+
+1. This essay was guided by "Writing a paper step by step" from How to Take Smart Notes - [Sonke Ahrens](https://www.soenkeahrens.de/).
+2. Tseng, J., & Poppenk, J. (2020). Brain meta-state transitions demarcate thoughts across task contexts exposing the mental noise of trait neuroticism. Nature Communications.

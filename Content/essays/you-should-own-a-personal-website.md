@@ -3,7 +3,7 @@ title: You Should Own a Personal Website
 createdAt: 2026-11-10
 lastUpdated: 2026-11-15
 tags: 
-  - website
+  - personal-website
   - build-your-own-website
   - lessons
   - web-dev
