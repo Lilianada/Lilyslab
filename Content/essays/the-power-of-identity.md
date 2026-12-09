@@ -11,7 +11,7 @@ published: true
 
 I read Dan Koe's ["How to fix your entire life in 1 day."](https://x.com/thedankoe/status/2010751592346030461?a=r2KgxyVTU4bjDVGQuv8&s=46) and was reminded of a point Jazmrah made about identity in one of her [YouTube videos](https://youtu.be/VbBW_LEQa5E?si=KfRn5oJp9QBRZYN-). So I was inspired to write this essay to share my takeaway from both.
 
-There's this need for change that's always in the air at the end of every year. Most people put off changing their lives until the new year because the new year brings new possibilities, a blank slate and a kind of motivation that only ever lasts a few weeks. Everyone wants to be a new person by the new year, but the truth is, they never become one because real change doesn’t just happen because you set goals “to change”. 
+There's this need for change that's always in the air at the end of every year. Most people put off changing their lives until the new year because it brings new possibilities, a blank slate and a kind of motivation that only ever lasts a few weeks. Everyone wants to be a new person by the new year, but the truth is, they never become one because real change doesn’t just happen because you set goals “to change”. 
 
 One thing that stuck with me after watching Jazmrah's video is that the real way to achieve your goal is to change your identity from who you are now to who you want to become. Willpower alone cannot get you from where you are to where you want to be because it isn't reliable.
 
@@ -71,3 +71,9 @@ In conclusion, to change your life, you must first assume the identity of the pe
 The actions that you deliberately choose to carry-out on a daily basis is how you know whether or not you'll achieve your goals. Also, try to make it a habit to reevaluate your goals. Check, compare, adjust and repeat.
 
 This is neither simple nor easy, but nothing good comes easy. So get to work.
+
+---
+
+**References**
+1. ["How to fix your entire life in 1 day."](https://x.com/thedankoe/status/2010751592346030461?a=r2KgxyVTU4bjDVGQuv8&s=46)
+2. [How to use neuroplasticity to rewire your brain to do hard things](https://youtu.be/VbBW_LEQa5E?si=KfRn5oJp9QBRZYN-)
