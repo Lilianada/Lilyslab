@@ -2551,3 +2551,15 @@ tags:
 type: article
 id: article-206
 ---
+
+---
+publish: true
+title: "How to fix your entire life in 1 day, by Dan Koe"
+url: https://x.com/thedankoe/status/2010751592346030461
+createdAt: 2026-12-09
+tags:
+- personal-growth
+- self-improvement
+type: article
+id: article-207
+---

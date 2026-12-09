@@ -899,3 +899,31 @@ type: webroll
 category: misc
 id: misc-065
 ---
+
+---
+publish: true
+title: "Highlighters"
+url: https://highlighte.rs/
+date: 2026-12-08
+tags:
+  - tools
+  - web-design
+notes: "Realistic, customizable highlighter-pen marks for the web."
+type: webroll
+category: misc
+id: misc-066
+---
+
+---
+publish: true
+title: "Writing Examples"
+url: https://writingexamples.com/
+date: 2026-12-09
+tags:
+  - writing
+  - inspiration
+notes: "Write like the greats: examples of good writing to learn from."
+type: webroll
+category: misc
+id: misc-067
+---

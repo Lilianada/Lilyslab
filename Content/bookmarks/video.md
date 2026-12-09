@@ -19,3 +19,14 @@ tags:
 type: video
 id: video-002
 ---
+---
+publish: true
+title: "How to use neuroplasticity to rewire your brain to do hard things, by jazmrah"
+url: https://youtu.be/VbBW_LEQa5E
+createdAt: 2026-12-09
+tags:
+  - psychology
+  - habits
+type: video
+id: video-003
+---

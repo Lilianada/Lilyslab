@@ -356,3 +356,17 @@ type: webroll
 category: personal
 id: personal-025
 ---
+
+---
+publish: true
+title: "Jarema"
+url: https://jarema.me/
+date: 2026-12-09
+tags:
+  - personal-site
+  - digital-garden
+notes: "Jarema's personal playground and digital garden: blog posts on economics and coding, and the occasional cat."
+type: webroll
+category: personal
+id: personal-026
+---
