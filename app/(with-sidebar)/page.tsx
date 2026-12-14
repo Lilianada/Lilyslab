@@ -172,7 +172,9 @@ export default async function HomePage() {
           <AnimatedLogo />
         </div>
         <div>Created: {formatDate(HOMEPAGE_CREATED)}</div>
-        {!sameDay(lastUpdated, formatDate(HOMEPAGE_CREATED)) && <div>Last updated: {lastUpdated}</div>}
+        {!sameDay(lastUpdated, formatDate(HOMEPAGE_CREATED)) && (
+          <div>Last updated: {lastUpdated}</div>
+        )}
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 font-mono">
@@ -181,15 +183,18 @@ export default async function HomePage() {
           <div className="flex flex-col text-sm text-muted-foreground lg:max-w-xl">
             <div className="mt-3 space-y-2 ">
               <div className="flex items-center">
-                <p className="text-sm mr-2 font-sans">
+                <p className="text-base mr-2 font-sans">
                   {" "}
                   Hi there wanderer, I'm Lily.{" "}
                 </p>{" "}
                 <Smile size={14} className="inline-block" />
               </div>
-              <p className="text-s font-sans">
+              <p className="text-base font-sans">
                 Welcome to my{" "}
-                <Link href="/garden/essays/digital-garden" className="text-codeRed">
+                <Link
+                  href="/garden/essays/digital-garden"
+                  className="text-codeRed"
+                >
                   digital garden
                 </Link>{" "}
                 and{" "}
@@ -201,7 +206,7 @@ export default async function HomePage() {
                 have had you wander into my website. There's literally no limit
                 to what I can do here.
               </p>
-              <p className="text-sm font-sans">
+              <p className="text-base font-sans">
                 I'm currently looking for funding, contract work, or employment.{" "}
                 <Link href="/hello" className="text-codeRed">
                   Reach out
@@ -213,7 +218,7 @@ export default async function HomePage() {
                 </Link>{" "}
                 just to give you an idea of what I'm aiming for.
               </p>
-              <p className="text-sm font-sans">
+              <p className="text-base font-sans">
                 Before you go, you should first learn a little{" "}
                 <Link href="/about" className="text-codeRed">
                   about me
