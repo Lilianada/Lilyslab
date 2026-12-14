@@ -633,8 +633,7 @@ function SiteCard({ site, onTag, compact = false }: { site: DirectorySite; onTag
         {site.isNew && <NewBadge />}
       </div>
       {site.notes && <p className={cn("mt-3 font-sans text-xs text-muted-foreground", compact ? "line-clamp-2" : "line-clamp-3")}>{site.notes}</p>}
-      <div className="mt-auto flex items-end justify-between gap-2 pt-3">
-        <Tags site={site} onTag={onTag} limit={compact ? 2 : 3} />
+      <div className="mt-auto flex items-end justify-end gap-2 pt-3">
         {shelf && (
           <span className="flex shrink-0 items-center gap-1.5 text-[10px] text-muted-foreground">
             <span className="h-1.5 w-1.5 rounded-full" style={{ background: shelf.color }} aria-hidden="true" />
