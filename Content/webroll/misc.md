@@ -927,3 +927,18 @@ type: webroll
 category: misc
 id: misc-067
 ---
+
+---
+publish: true
+title: "PostHearts"
+url: https://posthearts.app/
+date: 2026-12-14
+tags:
+  - letters
+  - writing
+  - fun
+notes: "Write, design and send letters to someone else or to your future self. Made by Ayomidé Daniel."
+type: webroll
+category: misc
+id: misc-068
+---

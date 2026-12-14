@@ -12,7 +12,6 @@ import {
   Rss,
   Search,
   Shuffle,
-  Sparkles,
   X,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -261,27 +260,6 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
           </div>
         </div>
       </header>
-
-      {/* Freshly planted */}
-      {browsing && newest.length > 0 && (
-        <section className="mb-10" aria-labelledby="fresh-heading">
-          <div className="mb-3 flex items-center justify-between text-sm">
-            <h2 id="fresh-heading" className="flex items-center gap-2 uppercase font-medium text-muted-foreground">
-              <Sparkles size={14} className="text-codeRed" /> Freshly planted
-            </h2>
-            <a href="/webroll/feed.xml" className="flex items-center gap-1 text-xs text-codeRed hover:italic">
-              FOLLOW <Rss size={12} />
-            </a>
-          </div>
-          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 [&>li]:min-w-0">
-            {newest.map((site) => (
-              <li key={site.address}>
-                <SiteCard site={site} onTag={pickTag} compact />
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
 
       {/* Search and shelves */}
       <div className="border-b border-dashed pb-3">

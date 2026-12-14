@@ -79,7 +79,7 @@ const Bed = ({ bed }: { bed: (typeof BEDS)[number] }) => (
     <h3 className="mb-1 flex items-center gap-2 text-sm">
       <bed.icon size={14} strokeWidth={1.75} className="text-codeRed" aria-hidden="true" />
       <span className="uppercase font-medium text-muted-foreground">{bed.name}</span>
-      <span className="text-[10px] text-muted-foreground/70">· {bed.blurb}</span>
+      <span className="text-xs text-muted-foreground/70 sm:text-[10px]">· {bed.blurb}</span>
     </h3>
     <ul className="border-l border-dashed border-codeRed/60 pl-4 py-1">
       {bed.items.map((item) => (
@@ -87,12 +87,12 @@ const Bed = ({ bed }: { bed: (typeof BEDS)[number] }) => (
           {ADMIN_ONLY_PATHS.has(item.path) ? (
             <AdminOnlyLink href={item.path} className="group flex items-baseline gap-3 py-1.5">
               <span className="shrink-0 text-xs group-hover:italic group-hover:text-codeRed">{item.title}</span>
-              <span className="min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground">{item.description}</span>
+              <span className="hidden min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground sm:inline">{item.description}</span>
             </AdminOnlyLink>
           ) : (
             <Link href={item.path} className="group flex items-baseline gap-3 py-1.5">
               <span className="shrink-0 text-xs group-hover:italic group-hover:text-codeRed">{item.title}</span>
-              <span className="min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground">{item.description}</span>
+              <span className="hidden min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground sm:inline">{item.description}</span>
             </Link>
           )}
         </li>

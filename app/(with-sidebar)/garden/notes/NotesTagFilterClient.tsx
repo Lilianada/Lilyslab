@@ -50,7 +50,7 @@ export default function NotesTagFilterClient({ grouped, allNotes }: Props) {
     .map(([tag]) => tag);
   
   // Get top tags (tags with at least 2 occurrences or the top 10)
-  const topTags = popularTags.filter(tag => tagCounts[tag] >= 2).slice(0, 12);
+  const topTags = popularTags.filter(tag => tagCounts[tag] >= 2).slice(0, 5);
   
   // All tags sorted alphabetically for expanded view
   const allTags = Object.keys(tagCounts).sort();
@@ -153,17 +153,11 @@ export default function NotesTagFilterClient({ grouped, allNotes }: Props) {
                     #{tag} <span className="opacity-80">({tagCounts[tag]})</span>
                   </button>
                 ))}
-                
-                {!showAllTags && allTags.length > topTags.length && (
-                  <div className="flex items-center">
-                    <span className="text-xs text-muted-foreground px-3 py-1 rounded-full bg-muted border border-border">+{allTags.length - topTags.length} more tags</span>
-                  </div>
-                )}
               </div>
             </div>
           )}
 
-          <div className="mb-3 flex flex-wrap items-center justify-end gap-2">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2 sm:mb-3 sm:justify-end">
             <GardenViewToggle view={view} onChange={setView} />
             <HideLockedButton hide={hideLocked} onToggle={toggleHideLocked} count={lockedCount} />
           </div>

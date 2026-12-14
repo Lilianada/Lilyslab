@@ -33,14 +33,14 @@ const OPTIONS: { value: GardenView; label: string }[] = [
 
 export function GardenViewToggle({ view, onChange }: { view: GardenView; onChange: (view: GardenView) => void }) {
   return (
-    <div role="group" aria-label="Arrange posts" className="inline-flex rounded-full border border-border bg-muted p-0.5 font-mono text-xs">
+    <div role="group" aria-label="Arrange posts" className="inline-flex h-7 items-center rounded-full border border-border bg-muted p-0.5 font-mono text-xs">
       {OPTIONS.map((option) => (
         <button
           key={option.value}
           type="button"
           aria-pressed={view === option.value}
           onClick={() => onChange(option.value)}
-          className={`rounded-full px-2.5 py-0.5 transition-colors ${
+          className={`h-full whitespace-nowrap rounded-full px-2.5 transition-colors ${
             view === option.value ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground"
           }`}
         >

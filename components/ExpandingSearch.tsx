@@ -7,10 +7,15 @@ interface Props {
   onChange: (value: string) => void;
   /** What's being searched, e.g. "Search essays". Used as placeholder and label. */
   label: string;
+  /**
+   * On phones, open over the whole row instead of beside the other buttons. The
+   * row needs `relative`. For crowded rows, like the essays controls.
+   */
+  coverRowOnPhone?: boolean;
 }
 
 /** A search icon that opens into a small search field. Used on Bookmarks and Essays. */
-export function ExpandingSearch({ value, onChange, label }: Props) {
+export function ExpandingSearch({ value, onChange, label, coverRowOnPhone = false }: Props) {
   const [isOpen, setIsOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -26,7 +31,9 @@ export function ExpandingSearch({ value, onChange, label }: Props) {
   return (
     <div
       className={`flex h-7 items-center overflow-hidden rounded-full border border-border bg-muted transition-[width] duration-200 motion-reduce:transition-none ${
-        isOpen ? "w-44 focus-within:border-primary sm:w-56" : "w-7 hover:bg-accent"
+        isOpen
+          ? `${coverRowOnPhone ? "absolute inset-x-0 z-10 sm:static" : "w-44"} focus-within:border-primary sm:w-56`
+          : "w-7 hover:bg-accent"
       }`}
     >
       {isOpen ? (

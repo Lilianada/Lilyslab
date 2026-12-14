@@ -40,7 +40,7 @@ export default function TagFilterClient({ bookmarks }: Props) {
     .map(([tag]) => tag);
   
   // Get top tags (tags with at least 2 occurrences or the top 10, whichever is more)
-  const topTags = popularTags.filter(tag => tagCounts[tag] >= 2).slice(0, 12);
+  const topTags = popularTags.filter(tag => tagCounts[tag] >= 2).slice(0, 5);
   
   // All tags sorted alphabetically for expanded view
   const allTags = Object.keys(tagCounts).sort();
@@ -196,12 +196,6 @@ export default function TagFilterClient({ bookmarks }: Props) {
                     #{tag} <span className="opacity-80">({tagCounts[tag]})</span>
                   </button>
                 ))}
-                
-                {!showAllTags && allTags.length > topTags.length && (
-                  <div className="flex items-center">
-                    <span className="text-xs text-muted-foreground px-3 py-1 rounded-full bg-muted border border-border">+{allTags.length - topTags.length} more tags</span>
-                  </div>
-                )}
               </div>
             </div>
           </div>

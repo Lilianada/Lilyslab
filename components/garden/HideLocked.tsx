@@ -38,11 +38,13 @@ export function HideLockedButton({ hide, onToggle, count }: { hide: boolean; onT
       type="button"
       onClick={onToggle}
       aria-pressed={hide}
-      className="inline-flex items-center gap-1.5 rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+      className="inline-flex h-7 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-muted px-2.5 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground sm:px-3"
       title={hide ? "Show locked drafts again" : "Hide locked drafts"}
+      aria-label={hide ? `Show locked drafts (${count})` : "Hide locked drafts"}
     >
       <Icon size={12} aria-hidden="true" />
-      {hide ? `Show locked (${count})` : "Hide locked"}
+      {/* Phones get just the icon, so the row fits on one line. */}
+      <span className="hidden sm:inline">{hide ? `Show locked (${count})` : "Hide locked"}</span>
     </button>
   );
 }

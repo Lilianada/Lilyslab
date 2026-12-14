@@ -7,19 +7,19 @@
 /* Headings: one clear step down per level, more room above than below
    so each heading sits with the text it introduces. */
 .markdown-content h1 {
-  @apply text-2xl sm:text-3xl leading-tight tracking-tight mt-12 mb-4 font-bold scroll-m-20;
+  @apply text-2xl sm:text-3xl leading-tight tracking-tight mt-12 mb-4 font-bold scroll-m-20 text-lavender;
 }
 
 .markdown-content h2 {
-  @apply text-xl sm:text-2xl leading-tight tracking-tight mt-10 mb-4 font-semibold scroll-m-20;
+  @apply text-xl sm:text-2xl leading-tight tracking-tight mt-10 mb-4 font-semibold scroll-m-20 text-lavender;
 }
 
 .markdown-content h3 {
-  @apply text-lg sm:text-xl leading-snug mt-8 mb-3 font-semibold scroll-m-20;
+  @apply text-lg sm:text-xl leading-snug mt-8 mb-3 font-semibold scroll-m-20 text-lavender;
 }
 
 .markdown-content h4 {
-  @apply text-base sm:text-lg leading-snug mt-6 mb-2 font-semibold scroll-m-20;
+  @apply text-base sm:text-lg leading-snug mt-6 mb-2 font-semibold scroll-m-20 text-lavender;
 }
 
 .markdown-content > :first-child {

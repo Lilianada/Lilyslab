@@ -111,7 +111,7 @@ export default function TagFilterClient({ essays }: { essays: EssayListItem[] })
   const topTags = Object.keys(tagCounts)
     .filter((tag) => tagCounts[tag] >= 2)
     .sort((a, b) => tagCounts[b] - tagCounts[a])
-    .slice(0, 12);
+    .slice(0, 5);
   const allTags = Object.keys(tagCounts).sort();
   // Keep a selected tag visible even when it isn't a popular one
   const shownTags = showAllTags ? allTags : selectedTag && !topTags.includes(selectedTag) ? [...topTags, selectedTag] : topTags;
@@ -157,25 +157,28 @@ export default function TagFilterClient({ essays }: { essays: EssayListItem[] })
       )}
 
       <section className="mt-8">
-        <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-x-2 gap-y-3 sm:mb-2">
           <p className="min-w-0 break-words text-sm text-muted-foreground" aria-live="polite">
             Showing {results.length} of {essays.length} essays
             {selectedTag && ` with tag #${selectedTag}`}
             {query.trim() && ` matching "${query.trim()}"`}
           </p>
-          <div className="ml-auto flex items-center gap-2">
+          {/* Phones: a full row, view on the left and the small buttons on the right. */}
+          <div className="relative flex w-full items-center gap-2 sm:ml-auto sm:w-auto">
             <GardenViewToggle view={view} onChange={setView} />
+            <div className="ml-auto flex items-center gap-2">
             <HideLockedButton hide={hideLocked} onToggle={toggleHideLocked} count={lockedCount} />
-            <ExpandingSearch value={query} onChange={setQuery} label="Search essays" />
+            <ExpandingSearch value={query} onChange={setQuery} label="Search essays" coverRowOnPhone />
             {view === "date" && <button
               type="button"
               onClick={() => setSortOrder(sortOrder === "newest" ? "oldest" : "newest")}
-              className="flex items-center gap-2 rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs transition-all hover:bg-accent"
+              className="flex h-7 items-center gap-2 whitespace-nowrap rounded-full border border-border bg-muted px-3 font-mono text-xs transition-all hover:bg-accent"
               title={`Sort by ${sortOrder === "newest" ? "oldest" : "newest"} first`}
             >
               <ArrowUpDown size={12} />
               {sortOrder === "newest" ? "Newest" : "Oldest"}
             </button>}
+            </div>
           </div>
         </div>
 

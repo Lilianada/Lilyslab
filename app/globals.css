@@ -437,7 +437,10 @@
   84% { background-color: hsl(var(--lilac)); }
 }
 
+/* The solid colour is what shows when the animation is off: phones with Reduce
+   Motion (or Low Power Mode) turn it off, and the button was left see-through. */
 .music-orb {
+  background-color: hsl(var(--peach));
   animation: musicOrbColors 12s ease-in-out infinite;
 }
 
@@ -500,3 +503,23 @@
 .write-body pre code { background: none; padding: 0; }
 /* .write-body hr is drawn as an ornament in styles/markdown.css, with the essays' divider. */
 .write-body p.is-editor-empty:first-child::before { content: attr(data-placeholder); float: left; height: 0; pointer-events: none; color: hsl(var(--muted-foreground) / 0.5); }
+
+/* Phones: users found the small text hard to read, so nothing reads below 14px.
+   Text set at 12–13px goes up to 14px; the tiniest labels (dates, counts, chart
+   ticks at 9–11px) go up to 12px, since they sit in tight rows. sm: and larger
+   keep the original sizes. This sits after @tailwind utilities so it wins. */
+@media (max-width: 639px) {
+  .text-xs,
+  .text-\[12px\],
+  .text-\[13px\] {
+    font-size: 14px;
+  }
+  .text-xs:not([class*="leading-"]) {
+    line-height: 1.25rem;
+  }
+  .text-\[9px\],
+  .text-\[10px\],
+  .text-\[11px\] {
+    font-size: 12px;
+  }
+}
