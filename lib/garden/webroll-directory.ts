@@ -18,8 +18,8 @@ export interface DirectorySite {
   isNew: boolean;
 }
 
-/** Sites added in the last this-many days get a NEW badge. */
-const NEW_FOR_DAYS = 45;
+/** Sites added in the last this-many days get a NEW badge. After a week, a site isn't new. */
+const NEW_FOR_DAYS = 7;
 
 const toDay = (value: unknown) => {
   if (!value) return "";

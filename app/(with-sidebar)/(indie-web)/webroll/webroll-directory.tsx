@@ -344,7 +344,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
       <section id="sites" className="mt-8 scroll-mt-20" aria-live="polite">
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <div>
-            <h2 className="text-sm uppercase font-medium text-muted-foreground">
+            {/* <h2 className="text-sm uppercase font-medium text-muted-foreground">
               {activeShelf ? activeShelf.label : tag ? `#${tag}` : words.length ? "Results" : "Every site"}
             </h2>
             <p className="mt-0.5 text-[11px] text-muted-foreground">
@@ -358,7 +358,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
                   </button>
                 </>
               )}
-            </p>
+            </p> */}
           </div>
 
           <div className="flex items-center gap-2 text-xs">
@@ -577,18 +577,6 @@ function NewBadge() {
   return <span className="rounded-sm bg-codeRed/15 px-1 py-px text-[9px] font-semibold tracking-wider text-codeRed">NEW</span>;
 }
 
-function Tags({ site, onTag, limit = 3 }: { site: DirectorySite; onTag: (tag: string) => void; limit?: number }) {
-  if (!site.tags.length) return null;
-  return (
-    <span className="relative z-10 flex flex-wrap gap-x-2 gap-y-0.5 text-[10px] text-muted-foreground">
-      {site.tags.slice(0, limit).map((name) => (
-        <button key={name} type="button" onClick={() => onTag(name)} className="hover:text-codeRed hover:italic">
-          #{name}
-        </button>
-      ))}
-    </span>
-  );
-}
 
 /** One line in the list. The whole row opens the site; tags filter instead. */
 function SiteRow({ site, onTag }: { site: DirectorySite; onTag: (tag: string) => void }) {
@@ -610,9 +598,6 @@ function SiteRow({ site, onTag }: { site: DirectorySite; onTag: (tag: string) =>
           <span className="truncate text-[11px] text-muted-foreground">{site.address}</span>
         </div>
         {site.notes && <p className="mt-0.5 line-clamp-2 font-sans text-xs text-muted-foreground">{site.notes}</p>}
-        <div className="mt-1">
-          <Tags site={site} onTag={onTag} />
-        </div>
       </div>
       <div className="hidden shrink-0 flex-col items-end gap-1 text-[10px] text-muted-foreground sm:flex">
         {shelf && (

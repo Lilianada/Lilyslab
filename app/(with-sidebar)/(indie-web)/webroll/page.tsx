@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { getWebrollDirectory } from "@/lib/garden/webroll-directory";
 import { WebrollDirectory } from "./webroll-directory";
 
+// "New" depends on today's date, so the page is rebuilt every hour: a NEW badge
+// drops off after a week even when nothing has been deployed.
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: "Webroll",
   description:

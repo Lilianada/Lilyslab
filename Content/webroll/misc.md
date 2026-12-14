@@ -436,6 +436,7 @@ date: 2026-10-07
 tags:
   - sims-game
 type: webroll
+note: "If you love sims, you'll like this one."
 category: misc
 id: misc-032
 ---
@@ -865,7 +866,7 @@ date: 2026-11-25
 tags:
   - web-discovery
   - curiosity
-notes: "Bored.com's list of interactive tools, live trackers, maps and archives worth getting lost in."
+notes: "A list of interactive tools, live trackers, maps and archives."
 type: webroll
 category: misc
 id: misc-063
@@ -879,7 +880,7 @@ date: 2026-11-30
 tags:
   - tools
   - indie-web
-notes: "A digital indie toolkit: small, low-stakes tools with no logins and no data collection. Everything runs locally in your browser."
+notes: "A digital indie toolki, everything runs locally in your browser."
 type: webroll
 category: misc
 id: misc-064
@@ -894,7 +895,7 @@ tags:
   - tools
   - website-builder
   - indie-web
-notes: "An extremely simple website builder. You make your page from your phone."
+notes: "An extremely simple website builder."
 type: webroll
 category: misc
 id: misc-065
@@ -922,7 +923,7 @@ date: 2026-12-09
 tags:
   - writing
   - inspiration
-notes: "Write like the greats: examples of good writing to learn from."
+notes: "Examples of good writing to learn from."
 type: webroll
 category: misc
 id: misc-067
@@ -937,7 +938,7 @@ tags:
   - letters
   - writing
   - fun
-notes: "Write, design and send letters to someone else or to your future self. Made by Ayomidé Daniel."
+notes: "Write, design and send letters to someone else or to your future self."
 type: webroll
 category: misc
 id: misc-068

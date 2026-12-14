@@ -267,7 +267,7 @@ date: 2026-11-19
 tags:
   - personal-site
   - projects
-notes: "Sophia's personal site: odd projects, essays on computers, and a fictional world."
+notes: "Odd projects, essays on computers, and a fictional world."
 type: webroll
 category: personal
 id: personal-019
@@ -281,7 +281,7 @@ date: 2026-11-20
 tags:
   - personal-site
   - creativity
-notes: "Kening's personal site: writing, courses, art, film and a podcast about inner worlds and creative practice."
+notes: "A site for writing, courses, art, film etc about creative practice."
 type: webroll
 category: personal
 id: personal-020
@@ -295,7 +295,7 @@ date: 2026-11-20
 tags:
   - personal-site
   - writing
-notes: "Marie's reflective personal site: rotating contemplations, philosophical archives and writing."
+notes: "A rotating contemplations, philosophical archives and writing."
 type: webroll
 category: personal
 id: personal-021
@@ -309,7 +309,7 @@ date: 2026-11-25
 tags:
   - personal-site
   - design
-notes: "Louie Mantia's personal site: a blog, icons, wallpapers, photos and lots of little corners to explore."
+notes: "A blog, icons, wallpapers, photos and lots of little corners to explore."
 type: webroll
 category: personal
 id: personal-022
@@ -323,7 +323,7 @@ date: 2026-11-30
 tags:
   - personal-site
   - writing
-notes: "Ezra's personal site: a repository of observations and commentary from a life lived slightly out of sync."
+notes: "A repository of observations and commentary."
 type: webroll
 category: personal
 id: personal-023
@@ -337,7 +337,7 @@ date: 2026-12-03
 tags:
   - personal-site
   - lists
-notes: "Nikita Galaiko's homepage, built as a set of lists: vinyl records, restaurants, cocktails, recipes, movies, a blogroll and more."
+notes: "Vinyl records, restaurants, cocktails, recipes, a blogroll and more."
 type: webroll
 category: personal
 id: personal-024
@@ -351,7 +351,7 @@ date: 2026-12-03
 tags:
   - personal-site
   - writing
-notes: "Charles Broskoski's homepage: the Are.na co-founder's essays on self-directed learning, business and information systems, plus talks and interviews."
+notes: The Are.na co-founder's essays, talks and interviews."
 type: webroll
 category: personal
 id: personal-025
@@ -365,7 +365,7 @@ date: 2026-12-09
 tags:
   - personal-site
   - digital-garden
-notes: "Jarema's personal playground and digital garden: blog posts on economics and coding, and the occasional cat."
+notes: "A personal playground and digital garden."
 type: webroll
 category: personal
 id: personal-026

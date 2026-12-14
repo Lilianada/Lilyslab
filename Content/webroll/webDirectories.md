@@ -523,7 +523,7 @@ tags:
   - directory
   - weird-web
   - interactive
-notes: "A gallery of the weirdest, wildest and most interactive corners of the web."
+notes: "A gallery of the weirdest and most interactive corners of the web."
 type: webroll
 category: web-directories
 id: web-directories-037

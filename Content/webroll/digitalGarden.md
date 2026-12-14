@@ -509,7 +509,7 @@ tags:
   - personal-site
   - digital-garden
   - writing
-notes: Love his site organisation, the way the pages are organised is chef kisses and he writes so well.
+notes: Love his site organisation and he writes so well.
 type: webroll
 category: digital-gardens
 id: digital-gardens-039
@@ -524,7 +524,7 @@ tags:
   - personal-site
   - digital-garden
   - writing
-notes: a previous look for the above site. The writings table has my heart, and the themes and sidebar? I'm in love.
+notes: a previous look for the above site. The writings table has my heart.
 type: webroll
 category: digital-gardens
 id: digital-gardens-040
@@ -554,7 +554,7 @@ tags:
   - personal-site
   - digital-garden
   - sitemap
-notes: randomly dialed a site and found this page. Love the sitemap page, just like me, he has a lot of pages for you to explore.
+notes: randomly dialed a site and found this page. Love the sitemap page.
 type: webroll
 category: digital-gardens
 id: digital-gardens-042

@@ -394,7 +394,7 @@ date: 2026-12-05
 tags:
   - portfolio
   - animation
-notes: "Hand-drawn animator and creator, with free tools and resources for creators in Jordan's Archives."
+notes: "Hand-drawn animator and creator, with free tools and resources."
 type: webroll
 category: portfolios
 id: portfolios-029
