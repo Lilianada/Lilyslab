@@ -192,7 +192,7 @@ export default function BurnCd() {
     <div className="mx-auto w-full max-w-4xl pb-16 pt-16 sm:px-4">
       <header className="mb-6">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Burn CD</h1>
+        <h1 className="mb-2 text-2xl font-semibold">Burn CD</h1>
         <p className="text-sm text-muted-foreground">
           Plan a mix CD from a playlist or your own files, check it fits, design the cover, and download a folder that&apos;s
           ready to burn. Everything happens in your browser; your music never gets uploaded.
@@ -291,11 +291,11 @@ function DiscMeter({
       aria-label="CD time"
     >
       <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-xs">
-        <span className="font-mono">
+        <span className="font-sans">
           <span className={over ? "font-medium text-red-500" : "font-medium text-foreground"}>{formatTime(total)}</span>
           <span className="text-muted-foreground"> of 80:00</span>
         </span>
-        <span className={`font-mono ${over ? "text-red-500" : "text-muted-foreground"}`}>
+        <span className={`font-sans ${over ? "text-red-500" : "text-muted-foreground"}`}>
           {tracks.length === 0
             ? "Add tracks to fill the disc"
             : over
@@ -527,7 +527,7 @@ function TracksStep({
       {/* Add music */}
       <div className="grid gap-3 md:grid-cols-2">
         <form onSubmit={importPlaylist} className={card}>
-          <h2 className="mb-1 flex items-center gap-2 text-sm font-medium">
+          <h2 className="mb-1 flex items-center gap-2 text-sm font-semibold">
             <Link2 className="h-4 w-4" /> From a playlist
           </h2>
           <p className="mb-3 text-xs text-muted-foreground">
@@ -569,7 +569,7 @@ function TracksStep({
             addFiles(e.dataTransfer.files);
           }}
         >
-          <h2 className="mb-1 flex items-center gap-2 text-sm font-medium">
+          <h2 className="mb-1 flex items-center gap-2 text-sm font-semibold">
             <FileAudio className="h-4 w-4" /> From your computer
           </h2>
           <p className="mb-3 text-xs text-muted-foreground">
@@ -616,7 +616,7 @@ function TracksStep({
       {/* Tracklist */}
       <section>
         <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-sm font-medium">
+          <h2 className="text-sm font-semibold">
             Tracklist{" "}
             <span className="font-normal text-muted-foreground">
               · {tracks.length} {tracks.length === 1 ? "track" : "tracks"}
@@ -676,7 +676,7 @@ function TracksStep({
                   } ${overIndex === index && dragIndex !== index ? "bg-muted" : ""}`}
                 >
                   <GripVertical className="h-4 w-4 shrink-0 cursor-grab text-muted-foreground/50" aria-hidden />
-                  <span className="w-6 shrink-0 text-right font-mono text-xs text-muted-foreground">{index + 1}</span>
+                  <span className="w-6 shrink-0 text-right font-sans text-xs text-muted-foreground">{index + 1}</span>
 
                   <div className="min-w-0 flex-1">
                     <input
@@ -785,7 +785,7 @@ function TracksStep({
       {unusedFiles.length > 0 && (
         <section>
           <div className="mb-2 flex items-center justify-between">
-            <h2 className="text-sm font-medium">
+            <h2 className="text-sm font-semibold">
               Unused files <span className="font-normal text-muted-foreground">· {unusedFiles.length}</span>
             </h2>
             <button
@@ -809,7 +809,7 @@ function TracksStep({
                   {f.artist ? `${f.artist} — ${f.title}` : f.title}
                   <span className="ml-2 text-muted-foreground">{f.file.name}</span>
                 </span>
-                <span className="font-mono text-muted-foreground">{formatTime(f.duration)}</span>
+                <span className="font-sans text-muted-foreground">{formatTime(f.duration)}</span>
                 <button
                   type="button"
                   onClick={() =>
@@ -933,7 +933,7 @@ function MissingAudio({ tracks, folder }: { tracks: Track[]; folder: string }) {
         <div className="space-y-1.5">
           <p>
             <span className="font-medium text-foreground">2.</span> Paste this into Terminal. The files land in{" "}
-            <span className="font-mono">Downloads/{folder}</span>, and the folder opens when it&apos;s done.
+            <span className="font-sans">Downloads/{folder}</span>, and the folder opens when it&apos;s done.
           </p>
           <CopyBox text={downloadCommand(tracks, folder)} label="Download command" />
         </div>
@@ -944,7 +944,7 @@ function MissingAudio({ tracks, folder }: { tracks: Track[]; folder: string }) {
         <p className="text-[11px]">
           For your own use. YouTube&apos;s audio is compressed, so it&apos;s fine for a mix CD but not CD-perfect; buy the
           songs that matter (Bandcamp, iTunes) for the best sound. If a song is skipped, its YouTube versions were a
-          different length; find it by hand. Keep yt-dlp current with <span className="font-mono">brew upgrade yt-dlp</span>.
+          different length; find it by hand. Keep yt-dlp current with <span className="font-sans">brew upgrade yt-dlp</span>.
         </p>
       </div>
     </details>
@@ -1429,7 +1429,7 @@ The artwork
   return (
     <div className="space-y-6">
       <section>
-        <h2 className="mb-2 text-sm font-medium">Before you burn</h2>
+        <h2 className="mb-2 text-sm font-semibold">Before you burn</h2>
         <ul className="space-y-1.5 text-sm">
           {check(tracks.length > 0, tracks.length ? `${tracks.length} tracks on the list` : "No tracks yet")}
           {tracks.length > 0 &&
@@ -1452,7 +1452,7 @@ The artwork
       </section>
 
       <section>
-        <h2 className="mb-2 text-sm font-medium">Audio format</h2>
+        <h2 className="mb-2 text-sm font-semibold">Audio format</h2>
         <div className="grid gap-2 md:grid-cols-2">
           <label className={option(settings.format === "wav")}>
             <input type="radio" name="format" checked={settings.format === "wav"} onChange={() => setSettings((s) => ({ ...s, format: "wav" }))} className="mt-1" />
@@ -1476,7 +1476,7 @@ The artwork
       </section>
 
       <section>
-        <h2 className="mb-2 text-sm font-medium">Between tracks</h2>
+        <h2 className="mb-2 text-sm font-semibold">Between tracks</h2>
         <div className="flex gap-1.5">
           {(
             [
@@ -1497,7 +1497,7 @@ The artwork
       </section>
 
       <section className="rounded-lg border border-border p-4">
-        <h2 className="mb-1 text-sm font-medium">Your burn folder</h2>
+        <h2 className="mb-1 text-sm font-semibold">Your burn folder</h2>
         <pre className="mb-4 overflow-x-auto font-mono text-[11px] leading-relaxed text-muted-foreground">
           {[
             `${folder}/`,

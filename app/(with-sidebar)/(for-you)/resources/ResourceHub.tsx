@@ -41,7 +41,7 @@ function EntryRow({ entry, position }: { entry: Entry; position: number }) {
       <span className="min-w-0 flex-1 [overflow-wrap:anywhere]">
         <span className="block text-sm font-medium">{entry.title}</span>
         {entry.description && <span className="mt-0.5 line-clamp-2 block text-xs text-muted-foreground">{entry.description}</span>}
-        <span className="mt-1 block font-mono text-xs text-muted-foreground">{where}</span>
+        <span className="mt-1 block font-sans text-xs text-muted-foreground">{where}</span>
       </span>
       <Arrow
         size={14}
@@ -66,7 +66,7 @@ function EntryRow({ entry, position }: { entry: Entry; position: number }) {
 }
 
 const SectionHeading = ({ children }: { children: React.ReactNode }) => (
-  <h2 className="mb-2 font-mono text-xs uppercase tracking-wide text-muted-foreground">{children}</h2>
+  <h2 className="mb-2 font-sans text-xs uppercase tracking-wide text-muted-foreground">{children}</h2>
 );
 
 export function ResourceHub({ items, tracks, courseTitle }: { items: HubItem[]; tracks: HubTrack[]; courseTitle: string }) {
@@ -105,7 +105,7 @@ export function ResourceHub({ items, tracks, courseTitle }: { items: HubItem[]; 
   const activeTrack = tracks.find((track) => track.title === activeTopic);
 
   const pillClass = (isActive: boolean) =>
-    `rounded-full border px-3 py-1 font-mono text-xs transition-colors ${
+    `rounded-full border px-3 py-1 font-sans text-xs transition-colors ${
       isActive ? "border-primary bg-primary text-primary-foreground" : "border-border bg-muted text-muted-foreground hover:bg-accent"
     }`;
 
@@ -177,11 +177,11 @@ export function ResourceHub({ items, tracks, courseTitle }: { items: HubItem[]; 
       ) : (
         <section className="mt-8">
           <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <p className="font-mono text-xs text-muted-foreground" aria-live="polite">
+            <p className="font-sans text-xs text-muted-foreground" aria-live="polite">
               {results.length} {results.length === 1 ? "result" : "results"}
             </p>
             {activeTrack && (
-              <Link href={activeTrack.href} className="font-mono text-xs text-muted-foreground hover:text-foreground">
+              <Link href={activeTrack.href} className="font-sans text-xs text-muted-foreground hover:text-foreground">
                 Open the {activeTrack.title} track →
               </Link>
             )}

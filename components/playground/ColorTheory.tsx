@@ -81,7 +81,7 @@ export function ColorTheory() {
       </section>
 
       <section className="space-y-5">
-        <h2 className="text-sm font-medium">Harmonies</h2>
+        <h2 className="text-sm font-semibold">Harmonies</h2>
         {HARMONIES.map(({ name, offsets, note }) => {
           const swatches = offsets.map((offset) => hslToHex(hsl.h + offset, hsl.s, hsl.l));
           return (
@@ -114,7 +114,7 @@ export function ColorTheory() {
       </section>
 
       <section>
-        <h2 className="text-sm font-medium mb-3">Light to dark</h2>
+        <h2 className="text-sm font-semibold mb-3">Light to dark</h2>
         <div className="flex rounded-md overflow-hidden border">
           {shades.map((shade) => (
             <button
@@ -130,7 +130,7 @@ export function ColorTheory() {
       </section>
 
       <section>
-        <h2 className="text-sm font-medium mb-3">Can people read it?</h2>
+        <h2 className="text-sm font-semibold mb-3">Can people read it?</h2>
         <div className="rounded-md border p-4 mb-3 transition-colors" style={{ backgroundColor: base, color: text }}>
           <p className="text-sm" style={{ color: text }}>
             The quick brown frog hops over the lazy lily pad.

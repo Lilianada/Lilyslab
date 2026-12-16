@@ -54,8 +54,8 @@ export default async function EssayPage() {
       <div className="mx-auto w-full max-w-3xl pb-8 pt-16 sm:px-4">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="text-xl font-medium mb-2">Essays</h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">
+          <h1 className="text-2xl font-semibold mb-2">Essays</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: 2025-04-10</div>
             <div>Last updated: 2025-06-29</div>
             <div>Inspired by: The need to write more.</div>
@@ -65,7 +65,7 @@ export default async function EssayPage() {
 
         {error ? (
           <div className="text-center py-8 border rounded-lg p-8">
-            <h2 className="text-base font-medium mb-2">A weed got in.</h2>
+            <h2 className="text-base font-semibold mb-2">A weed got in.</h2>
             <p className="text-muted-foreground mb-4 text-sm">{error}</p>
           </div>
         ) : posts.length > 0 ? (
@@ -73,7 +73,7 @@ export default async function EssayPage() {
         ) : (
           <div className="text-center py-8 border rounded-lg p-8 grid place-items-center">
             <Annoyed size={16} />
-            <h2 className="mt-2 text-base font-medium mb-2">No Essays Found</h2>
+            <h2 className="mt-2 text-base font-semibold mb-2">No Essays Found</h2>
             <p className="text-muted-foreground mb-4 text-sm">
               There are no essays available yet.
             </p>

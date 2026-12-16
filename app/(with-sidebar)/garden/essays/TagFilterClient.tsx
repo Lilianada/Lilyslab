@@ -40,11 +40,11 @@ function matchesSearch(essay: EssayListItem, query: string) {
 }
 
 const pillClass = (isActive: boolean) =>
-  `rounded-full border px-3 py-1 font-mono text-xs transition-colors ${
+  `rounded-full border px-3 py-1 font-sans text-xs transition-colors ${
     isActive ? "border-primary bg-primary text-primary-foreground" : "border-border bg-muted text-muted-foreground hover:bg-accent"
   }`;
 
-const textButtonClass = "font-mono text-xs text-muted-foreground transition-colors hover:text-foreground";
+const textButtonClass = "font-sans text-xs text-muted-foreground transition-colors hover:text-foreground";
 
 function EssayRow({ essay, position }: { essay: EssayListItem; position: number }) {
   if (essay.locked) {
@@ -54,7 +54,7 @@ function EssayRow({ essay, position }: { essay: EssayListItem; position: number 
           <span className={NUMBER_CLASS}>{number(position)}</span>
           <span className="min-w-0 flex-1 [overflow-wrap:anywhere]">
             <span className="block text-sm font-medium">{essay.title}</span>
-            <span className="mt-1 block font-mono text-xs text-muted-foreground">
+            <span className="mt-1 block font-sans text-xs text-muted-foreground">
               Tended {formatDateForDisplay(essay.lastUpdated)} · Locked
             </span>
           </span>
@@ -74,7 +74,7 @@ function EssayRow({ essay, position }: { essay: EssayListItem; position: number 
             {essay.aiEdited && <AiEditedBadge className="ml-2 align-middle" />}
           </span>
           {essay.excerpt && <span className="mt-0.5 line-clamp-2 block text-xs text-muted-foreground">{essay.excerpt}</span>}
-          <span className="mt-1 block font-mono text-xs text-muted-foreground">
+          <span className="mt-1 block font-sans text-xs text-muted-foreground">
             Tended {formatDateForDisplay(essay.lastUpdated)} · {essay.readingTime} min read · {essay.wordCount.toLocaleString("en-US")}{" "}
             {essay.wordCount === 1 ? "word" : "words"}
           </span>
@@ -130,7 +130,7 @@ export default function TagFilterClient({ essays }: { essays: EssayListItem[] })
       {allTags.length > 0 && (
         <section className="mt-2">
           <div className="mb-2 flex items-baseline justify-between gap-4">
-            <h2 className="font-mono text-xs uppercase tracking-wide text-muted-foreground">Tags</h2>
+            <h2 className="font-sans text-xs uppercase tracking-wide text-muted-foreground">Tags</h2>
             {allTags.length > topTags.length && (
               <button type="button" onClick={() => setShowAllTags(!showAllTags)} className={textButtonClass}>
                 {showAllTags ? "Show popular tags" : `View all tags (${allTags.length})`}
@@ -172,7 +172,7 @@ export default function TagFilterClient({ essays }: { essays: EssayListItem[] })
             {view === "date" && <button
               type="button"
               onClick={() => setSortOrder(sortOrder === "newest" ? "oldest" : "newest")}
-              className="flex h-7 items-center gap-2 whitespace-nowrap rounded-full border border-border bg-muted px-3 font-mono text-xs transition-all hover:bg-accent"
+              className="flex h-7 items-center gap-2 whitespace-nowrap rounded-full border border-border bg-muted px-3 font-sans text-xs transition-all hover:bg-accent"
               title={`Sort by ${sortOrder === "newest" ? "oldest" : "newest"} first`}
             >
               <ArrowUpDown size={12} />
@@ -187,12 +187,12 @@ export default function TagFilterClient({ essays }: { essays: EssayListItem[] })
             {groups.map(({ topic, essays: group }) => (
               <section key={topic.id} aria-labelledby={`topic-${topic.id}`}>
                 <div className="mb-1 flex items-baseline justify-between gap-4 border-b border-border pb-1">
-                  <h3 id={`topic-${topic.id}`} className="text-sm font-medium">
+                  <h3 id={`topic-${topic.id}`} className="text-sm font-semibold">
                     <Link href={`/garden/topics/${topic.id}`} className="hover:text-primary hover:underline hover:underline-offset-4">
                       {topic.title}
                     </Link>
                   </h3>
-                  <span className="font-mono text-xs text-muted-foreground">{group.length}</span>
+                  <span className="font-sans text-xs text-muted-foreground">{group.length}</span>
                 </div>
                 <ol className={LIST_CLASS}>
                   {group.map((essay, index) => (
@@ -217,7 +217,7 @@ export default function TagFilterClient({ essays }: { essays: EssayListItem[] })
             <button
               type="button"
               onClick={() => setShowAllEssays(true)}
-              className="rounded-full border border-border bg-muted px-4 py-1.5 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+              className="rounded-full border border-border bg-muted px-4 py-1.5 font-sans text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
             >
               View all {results.length} essays
             </button>

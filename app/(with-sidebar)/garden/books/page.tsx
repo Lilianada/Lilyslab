@@ -68,7 +68,7 @@ export default function BookshelfPage() {
       <div className="container max-w-3xl mx-auto p-0 sm:px-4 pt-16 pb-8">
         <header className="flex items-center justify-between mb-8">
           <div className="flex flex-col">
-            <h1 className="mb-1 text-xl font-medium">Bookshelf</h1>
+            <h1 className="mb-1 text-2xl font-semibold">Bookshelf</h1>
             <p className="text-sm text-muted-foreground">
               A collection of books I've read, am reading, or plan to read.
             </p>
@@ -79,7 +79,7 @@ export default function BookshelfPage() {
           {tabLabels.map((tab) => (
             <button
               key={tab.key}
-              className={`px-3 py-1 rounded-full font-mono text-xs border transition-all ${selectedTab === tab.key
+              className={`px-3 py-1 rounded-full font-sans text-xs border transition-all ${selectedTab === tab.key
                 ? "bg-primary text-primary-foreground border-primary"
                 : "bg-muted border-border text-muted-foreground hover:bg-accent"
               }`}

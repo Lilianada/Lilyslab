@@ -159,7 +159,7 @@
   :root {
     /* Light mode */
     --background: 0 0% 100%; /* #ffffff */
-    --foreground:#151414; /* #0a0a0a */
+    --foreground: 0 4% 8%; /* #151414 */
     --card: 210 1% 98%; /* #ebedef - light zinc */
     --card-foreground: 0 0% 8%; /* #101010 */
     --popover: 0 0% 100%; /* #ffffff */
@@ -244,7 +244,7 @@
   }
 
   body {
-    @apply bg-background text-foreground transition-colors duration-300;
+    @apply bg-background text-foreground font-sans antialiased transition-colors duration-300;
     font-feature-settings:
       "rlig" 1,
       "calt" 1;
@@ -253,6 +253,11 @@
   a,
   button {
     @apply transition-colors duration-200;
+  }
+
+  /* Inter at medium weight barely reads as a heading, so headings are semibold unless a class says otherwise. */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
   }
 
   p {
@@ -487,7 +492,7 @@
 /* Write (playground): the editor's text. Sizes are in em so the font-size button scales everything. */
 .write-body { line-height: 1.8; }
 /* The site makes every <p> small and sets its own font; in Write they follow the chosen font and size. */
-.write-body p, .write-body li { font-family: var(--font-geist-sans); font-size: inherit; line-height: inherit; word-spacing: normal; letter-spacing: 0.5px; }
+.write-body p, .write-body li { font-family: var(--font-inter); font-size: inherit; line-height: inherit; word-spacing: normal; letter-spacing: 0.5px; }
 .write-body > * + * { margin-top: 0.9em; }
 .write-body h1 { font-size: 2em; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
 .write-body h2 { font-size: 1.5em; font-weight: 600; line-height: 1.3; }
@@ -521,5 +526,19 @@
   .text-\[10px\],
   .text-\[11px\] {
     font-size: 12px;
+  }
+}
+
+/* The small details at the top of a page (Created, Last planted, Kept by...) are set in Geist Mono.
+   On phones they stay at 12px on a 1rem line, overriding the 14px phone floor above. */
+.page-meta,
+.page-meta * {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+}
+@media (max-width: 639px) {
+  .page-meta,
+  .page-meta * {
+    font-size: 12px;
+    line-height: 1rem;
   }
 }

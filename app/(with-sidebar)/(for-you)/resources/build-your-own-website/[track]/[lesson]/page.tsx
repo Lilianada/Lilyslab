@@ -40,12 +40,12 @@ export default async function LessonPage({ params }: Props) {
         <header className="mb-8">
           <Link
             href={track.href}
-            className="font-mono text-xs text-muted-foreground hover:text-foreground"
+            className="font-sans text-xs text-muted-foreground hover:text-foreground"
           >
             ← Back
           </Link>
-          <h1 className="mb-2 mt-3 text-xl font-semibold">{lesson.title}</h1>
-          <div className="flex flex-col font-mono text-xs text-muted-foreground">
+          <h1 className="mb-2 mt-3 text-2xl font-semibold">{lesson.title}</h1>
+          <div className="flex flex-col font-sans text-xs text-muted-foreground">
             <div>{track.title} </div>
             <div>
               Lesson {lesson.number} of {track.lessons.length}
@@ -59,7 +59,7 @@ export default async function LessonPage({ params }: Props) {
         <LessonMarkdown content={lesson.content} />
 
         <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-dashed border-border pt-6">
-          <span className="font-mono text-xs text-muted-foreground">
+          <span className="font-sans text-xs text-muted-foreground">
             Download this lesson:
           </span>
           {(["md", "txt"] as const).map((format) => (
@@ -67,7 +67,7 @@ export default async function LessonPage({ params }: Props) {
               key={format}
               href={download(format)}
               download
-              className="inline-flex items-center gap-1.5 rounded-full border border-primary/60 px-3 py-1 font-mono text-xs transition-colors hover:bg-primary/20"
+              className="inline-flex items-center gap-1.5 rounded-full border border-primary/60 px-3 py-1 font-sans text-xs transition-colors hover:bg-primary/20"
             >
               <Download size={12} aria-hidden="true" />.{format}
             </a>

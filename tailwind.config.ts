@@ -27,7 +27,7 @@ const config = {
         // ppmori: ["PP Mori", "sans-serif"],
         heart: ["Rainy Hearts", "cursive"],
         poem: ["Sorts Mill Goudy", "serif"],
-        sans: ["var(--font-geist-sans)", ...defaultTheme.fontFamily.sans],
+        sans: ["var(--font-inter)", ...defaultTheme.fontFamily.sans],
         mono: ["var(--font-geist-mono)", ...defaultTheme.fontFamily.mono],
       },
       colors: {
@@ -134,10 +134,10 @@ const config = {
         'html': {
           scrollBehavior: 'smooth',
         },
-        // Paragraphs use the site's font. They used to name PP Mori, which is no longer
+        // Paragraphs use the site's body font (Inter). They used to name PP Mori, which is no longer
         // loaded, so they fell back to a system font with no semibold: bold text came out heavy.
         'p': {
-          fontFamily: 'var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif',
+          fontFamily: 'var(--font-inter), ui-sans-serif, system-ui, sans-serif',
         },
         '::selection': {
           backgroundColor: 'hsl(var(--primary) / 0.2)',

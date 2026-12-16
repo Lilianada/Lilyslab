@@ -105,14 +105,14 @@ export default function NotesTagFilterClient({ grouped, allNotes }: Props) {
           {allTags.length > 0 && (
             <div className="mb-8">
               <div className="flex items-center justify-between mb-3">
-                <h3 className="text-sm font-medium flex items-center gap-2">
+                <h3 className="text-sm font-semibold flex items-center gap-2">
                   Filter by tags
                   <span className="text-xs text-muted-foreground font-normal">(click to filter)</span>
                 </h3>
                 {allTags.length > topTags.length && (
                   <button 
                     onClick={() => setShowAllTags(!showAllTags)} 
-                    className="text-xs flex items-center gap-1 text-primary hover:opacity-80 transition-all font-mono"
+                    className="text-xs flex items-center gap-1 text-primary hover:opacity-80 transition-all font-sans"
                   >
                     {showAllTags ? (
                       <>
@@ -130,7 +130,7 @@ export default function NotesTagFilterClient({ grouped, allNotes }: Props) {
               </div>
               <div className="flex flex-wrap gap-2 transition-all duration-300">
                 <button
-                  className={`px-3 py-1 rounded-full font-mono text-xs border transition-all ${selectedTag === null
+                  className={`px-3 py-1 rounded-full font-sans text-xs border transition-all ${selectedTag === null
                       ? "bg-primary text-primary-foreground border-primary"
                       : "bg-muted border-border text-muted-foreground hover:bg-accent"
                     }`}
@@ -143,7 +143,7 @@ export default function NotesTagFilterClient({ grouped, allNotes }: Props) {
                 {(showAllTags ? allTags : topTags).map((tag) => (
                   <button
                     key={tag}
-                    className={`px-3 py-1 rounded-full font-mono text-xs border transition-all ${
+                    className={`px-3 py-1 rounded-full font-sans text-xs border transition-all ${
                       selectedTag === tag
                         ? "bg-primary text-primary-foreground border-primary"
                         : "bg-muted border-border text-muted-foreground hover:bg-accent"
@@ -171,13 +171,13 @@ export default function NotesTagFilterClient({ grouped, allNotes }: Props) {
                 return (
                   <div key={topic.id} className="space-y-4">
                     <div className="flex items-center gap-4">
-                      <h2 className="text-lg font-medium text-foreground">
+                      <h2 className="text-lg font-semibold text-foreground">
                         <a href={`/garden/topics/${topic.id}`} className="hover:text-primary hover:underline hover:underline-offset-4">
                           {topic.title}
                         </a>
                       </h2>
                       <div className="flex-1 h-px bg-gradient-to-r from-border to-transparent"></div>
-                      <span className="text-xs text-muted-foreground font-mono">
+                      <span className="text-xs text-muted-foreground font-sans">
                         {topicNotes.length} {topicNotes.length === 1 ? "note" : "notes"}
                       </span>
                     </div>
@@ -204,9 +204,9 @@ export default function NotesTagFilterClient({ grouped, allNotes }: Props) {
                 return (
                   <div key={year} className="space-y-6">
                     <div className="flex items-center gap-4">
-                      <h2 className="text-lg font-medium text-foreground">{year}</h2>
+                      <h2 className="text-lg font-semibold text-foreground">{year}</h2>
                       <div className="flex-1 h-px bg-gradient-to-r from-border to-transparent"></div>
-                      <span className="text-xs text-muted-foreground font-mono">
+                      <span className="text-xs text-muted-foreground font-sans">
                         {yearNotes.length} notes
                       </span>
                     </div>

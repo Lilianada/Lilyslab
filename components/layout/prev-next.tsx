@@ -25,7 +25,7 @@ export function PrevNext({ prev, next }: { prev?: PrevNextLink; next?: PrevNextL
   if (!prev && !next) return null;
 
   return (
-    <nav aria-label="Previous and next pages" className="mt-12 grid grid-cols-2 gap-4 border-t border-dashed pt-4 font-mono">
+    <nav aria-label="Previous and next pages" className="mt-12 grid grid-cols-2 gap-4 border-t border-dashed pt-4 font-sans">
       {prev ? <PagerLink link={prev} direction="prev" /> : <span />}
       {next && <PagerLink link={next} direction="next" />}
     </nav>

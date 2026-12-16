@@ -84,13 +84,13 @@ export function BookmarkItem({ bookmark }: Props) {
             <div className={`h-2 w-2 rounded-full ${colorMap[bookmark.type]}`} />
             <p className="mr-2 truncate text-sm">{bookmark.title}</p>
             {websiteName && (
-              <span className="shrink-0 rounded-full bg-muted px-2 py-0.5 font-mono text-xs text-muted-foreground">
+              <span className="shrink-0 rounded-full bg-muted px-2 py-0.5 font-sans text-xs text-muted-foreground">
                 {websiteName}
               </span>
             )}
           </div>
           <div className="hidden h-[1px] w-full grow bg-border md:block"></div>
-          <p className="shrink-0 text-right font-mono text-xs text-muted-foreground group-hover:hidden transition-all duration-300 opacity-100 group-hover:opacity-0">
+          <p className="shrink-0 text-right font-sans text-xs text-muted-foreground group-hover:hidden transition-all duration-300 opacity-100 group-hover:opacity-0">
             {formattedDate}
           </p>
           <div className="hidden shrink-0 items-center gap-2 group-hover:flex transition-all duration-300 ease-in-out transform group-hover:translate-x-1 group-hover:opacity-100 opacity-0">
@@ -113,14 +113,14 @@ export function BookmarkItem({ bookmark }: Props) {
           <div className="flex items-center justify-between gap-1">
             <div className="flex shrink items-center gap-2 overflow-x-auto">
               <div className={`h-2 w-2 shrink-0 rounded-full ${colorMap[bookmark.type]}`} />
-              <p className="mr-2 truncate font-mono text-xs md:text-sm">{bookmark.title}</p>
+              <p className="mr-2 truncate font-sans text-xs md:text-sm">{bookmark.title}</p>
               {/* {websiteName && (
-                <span className="shrink-0 rounded-full bg-muted px-2 py-0.5 font-mono text-xs text-muted-foreground">
+                <span className="shrink-0 rounded-full bg-muted px-2 py-0.5 font-sans text-xs text-muted-foreground">
                   {websiteName}
                 </span>
               )} */}
             </div>
-            <p className="shrink-0 text-right font-mono text-xs text-neutral-500">
+            <p className="shrink-0 text-right font-sans text-xs text-neutral-500">
               {formatShortDate(bookmark.created)}
             </p>
           </div>

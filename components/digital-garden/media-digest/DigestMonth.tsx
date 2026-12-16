@@ -38,7 +38,7 @@ function Entry({ item }: { item: DigestItem }) {
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="grid grid-cols-[5rem_minmax(0,1fr)] gap-4 py-3 sm:grid-cols-[6rem_minmax(0,1fr)]">
-      <h3 className="pt-0.5 font-mono text-xs text-muted-foreground">{label}</h3>
+      <h3 className="pt-0.5 font-sans text-xs text-muted-foreground">{label}</h3>
       {children}
     </div>
   );
@@ -60,7 +60,7 @@ export function DigestMonth({ digest }: { digest: Digest }) {
 
   return (
     <section id={digest.month} className="scroll-mt-20">
-      <h2 className="mb-1 font-mono text-xs uppercase tracking-wide text-muted-foreground">
+      <h2 className="mb-1 font-sans text-xs uppercase tracking-wide text-muted-foreground">
         <a href={`#${digest.month}`} className="hover:text-foreground">
           {digest.label}
         </a>

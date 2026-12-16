@@ -117,8 +117,8 @@ const WordOfTheDayPage: React.FC = () => {
         <div className="container max-w-2xl mx-auto px-0 sm:px-4 pt-16 pb-8">
           <header className="mb-8">
             <span className="text-2xl animate-spin">✳︎</span>
-            <h1 className="mb-2 text-xl font-medium">Word of the Day</h1>
-            <div className="flex flex-col text-xs text-muted-foreground font-mono">
+            <h1 className="mb-2 text-2xl font-semibold">Word of the Day</h1>
+            <div className="flex flex-col text-xs text-muted-foreground page-meta">
               <div>Created: 2025-06-03</div>
               <div>Last updated: 2025-06-21</div>
               <div>Total words: {words.length}</div>
@@ -155,18 +155,18 @@ const WordOfTheDayPage: React.FC = () => {
                       <div className="flex flex-wrap items-baseline gap-x-3 mb-1">
                         <h2 className="text-base font-semibold">{word.word}</h2>
                         {word.pronunciation && (
-                          <span className="text-xs text-muted-foreground font-mono">
+                          <span className="text-xs text-muted-foreground font-sans">
                             {word.pronunciation}
                           </span>
                         )}
                         {word.partOfSpeech && (
-                          <span className="text-xs text-muted-foreground font-mono">
+                          <span className="text-xs text-muted-foreground font-sans">
                             ({word.partOfSpeech})
                           </span>
                         )}
                       </div>
                     </div>
-                    <div className="flex flex-shrink-0 items-center gap-3 text-xs text-muted-foreground font-mono">
+                    <div className="flex flex-shrink-0 items-center gap-3 text-xs text-muted-foreground font-sans">
                       <span>{formatDate(word.date)}</span>
                     </div>
                   </div>
@@ -175,14 +175,14 @@ const WordOfTheDayPage: React.FC = () => {
                   <div className="space-y-4">
                     {word.meanings.length > 0 ? (
                       <div>
-                        <h3 className="text-xs font-medium text-muted-foreground mb-2">
+                        <h3 className="text-xs font-semibold text-muted-foreground mb-2">
                           {word.meanings.length > 1 ? "Meanings" : "Meaning"}
                         </h3>
                         <div className="space-y-2">
                           {word.meanings.map((meaning, idx) => (
                             <div key={idx} className="flex gap-3">
                               {word.meanings.length > 1 && (
-                                <span className="text-sm text-muted-foreground font-mono mt-0.5 flex-shrink-0">
+                                <span className="text-sm text-muted-foreground font-sans mt-0.5 flex-shrink-0">
                                   {idx + 1}.
                                 </span>
                               )}
@@ -211,7 +211,7 @@ const WordOfTheDayPage: React.FC = () => {
                     {/* Example */}
                     {(word.example || word.context) && (
                       <div>
-                        <h3 className="text-xs font-medium text-muted-foreground mb-2">
+                        <h3 className="text-xs font-semibold text-muted-foreground mb-2">
                           Example
                         </h3>
                         <p className="text-sm text-muted-foreground italic border-l-2 border-accent/20 pl-3">
@@ -223,7 +223,7 @@ const WordOfTheDayPage: React.FC = () => {
                     {/* Similar words */}
                     {word.similar.length > 0 && (
                       <div>
-                        <h3 className="text-sm font-medium text-muted-foreground mb-2">
+                        <h3 className="text-sm font-semibold text-muted-foreground mb-2">
                           Similar words
                         </h3>
                         <div className="flex flex-wrap gap-1">

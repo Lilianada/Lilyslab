@@ -23,7 +23,7 @@ export function ToolCard({ name, description, logo, platforms, url }: ToolCardPr
                 <img src={logo} alt={name} className="h-full w-full object-cover" />
               </div>
             )}
-            <h3 className="text-sm font-medium truncate">{name}</h3>
+            <h3 className="text-sm font-semibold truncate">{name}</h3>
           </div>
         </div>
         <p className="text-xs text-muted-foreground line-clamp-2">{description}</p>

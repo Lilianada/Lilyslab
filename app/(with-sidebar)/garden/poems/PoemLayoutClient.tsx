@@ -66,7 +66,7 @@ export default function PoemLayoutClient({ poems }: { poems: Poem[] }) {
       <div ref={pageTop} className="scroll-mt-20" />
 
       <article key={poem.slug} className="animate-fade-in">
-        <div className="mb-3 flex items-baseline justify-between gap-4 font-mono text-xs text-muted-foreground">
+        <div className="mb-3 flex items-baseline justify-between gap-4 font-sans text-xs text-muted-foreground">
           <span>{formatMonth(poem.createdAt)}</span>
           <button type="button" onClick={() => setIsContentsOpen(true)} className="flex items-center gap-1.5 hover:text-primary">
             <List size={12} aria-hidden="true" />
@@ -88,7 +88,7 @@ export default function PoemLayoutClient({ poems }: { poems: Poem[] }) {
           type="button"
           onClick={() => setIsContentsOpen(true)}
           aria-label={`Poem ${current + 1} of ${poems.length}. Open contents`}
-          className="rounded-md px-2 py-1 font-mono text-xs text-muted-foreground transition-colors hover:text-primary"
+          className="rounded-md px-2 py-1 font-sans text-xs text-muted-foreground transition-colors hover:text-primary"
         >
           {current + 1} of {poems.length}
         </button>
@@ -113,7 +113,7 @@ export default function PoemLayoutClient({ poems }: { poems: Poem[] }) {
         <SheetContent className="w-[85%] overflow-y-auto sm:max-w-sm">
           <SheetHeader className="mb-4 text-left">
             <SheetTitle className="font-poem text-2xl font-normal italic">Contents</SheetTitle>
-            <SheetDescription className="font-mono text-xs">{poems.length} poems, newest first</SheetDescription>
+            <SheetDescription className="font-sans text-xs">{poems.length} poems, newest first</SheetDescription>
           </SheetHeader>
           <ol>
             {poems.map((item, index) => (
@@ -132,7 +132,7 @@ export default function PoemLayoutClient({ poems }: { poems: Poem[] }) {
                 >
                   <span className="min-w-0 [overflow-wrap:anywhere]">{item.title}</span>
                   <span className="min-w-4 flex-1 translate-y-[-0.2em] border-b border-dotted border-muted-foreground/50" aria-hidden="true" />
-                  <span className="shrink-0 font-mono text-xs text-muted-foreground">{formatMonth(item.createdAt)}</span>
+                  <span className="shrink-0 font-sans text-xs text-muted-foreground">{formatMonth(item.createdAt)}</span>
                 </a>
               </li>
             ))}

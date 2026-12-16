@@ -18,14 +18,13 @@ export const metadata: Metadata = {
  * Everything beyond the essays, notes and bookmarks on the right, planted in beds.
  * Kept in step with the sidebar.
  */
-const BEDS: { name: string; icon: LucideIcon; blurb: string; items: { title: string; description: string; path: string }[] }[] = [
+const BEDS: { name: string; icon: LucideIcon; items: { title: string; description: string; path: string }[] }[] = [
   {
     name: "Reading",
     icon: BookOpen,
-    blurb: "What I take in",
     items: [
-      { title: "Bookshelf", description: "Books I've read, am reading, or plan to", path: "/garden/bookshelf" },
-      { title: "Media digest", description: "What I watched, heard and read each month", path: "/garden/media-digest" },
+      { title: "Bookshelf", description: "My reading list", path: "/garden/bookshelf" },
+      { title: "Media digest", description: "My monthly media roundup", path: "/garden/media-digest" },
       { title: "Quotes", description: "Lines worth keeping", path: "/quotes" },
       { title: "Word of the day", description: "New words, one at a time", path: "/garden/word-of-the-day" },
     ],
@@ -33,10 +32,9 @@ const BEDS: { name: string; icon: LucideIcon; blurb: string; items: { title: str
   {
     name: "Writing",
     icon: Sprout,
-    blurb: "What I put out",
     items: [
       { title: "Poems", description: "Poems I've written", path: "/garden/poems" },
-      { title: "Commonplace book", description: "Clippings, fragments and notes", path: "/commonplace-book" },
+      { title: "Commonplace book", description: "Bits I've copied from elsewhere", path: "/commonplace-book" },
       { title: "Daily logs", description: "Small entries from ordinary days", path: "/daily-logs" },
       { title: "Archives", description: "Old writing from earlier blogs", path: "/archives" },
     ],
@@ -44,9 +42,8 @@ const BEDS: { name: string; icon: LucideIcon; blurb: string; items: { title: str
   {
     name: "Making",
     icon: Hammer,
-    blurb: "What I build",
     items: [
-      { title: "Projects", description: "Things I've built and am building", path: "/projects" },
+      { title: "Projects", description: "Things I've made", path: "/projects" },
       { title: "Tools", description: "Tools I use to make things", path: "/tools" },
       { title: "Write Online", description: "A quiet place to write", path: "/playground/write" },
       { title: "Burn CD", description: "Plan and burn a mix CD", path: "/playground/burn-cd" },
@@ -55,12 +52,11 @@ const BEDS: { name: string; icon: LucideIcon; blurb: string; items: { title: str
   {
     name: "Wandering",
     icon: Flower2,
-    blurb: "Where I go on the web",
     items: [
       { title: "Webroll", description: "Personal websites I love", path: "/webroll" },
       { title: "Webrings", description: "Rings this site belongs to", path: "/webrings" },
       { title: "Manifesto", description: "What I believe about the web", path: "/manifesto" },
-      { title: "Uses", description: "My setup, apps and gear", path: "/uses" },
+      { title: "Uses", description: "The hardware and software I use", path: "/uses" },
     ],
   },
 ];
@@ -78,8 +74,7 @@ const Bed = ({ bed }: { bed: (typeof BEDS)[number] }) => (
   <section aria-label={bed.name}>
     <h3 className="mb-1 flex items-center gap-2 text-sm">
       <bed.icon size={14} strokeWidth={1.75} className="text-codeRed" aria-hidden="true" />
-      <span className="uppercase font-medium text-muted-foreground">{bed.name}</span>
-      <span className="text-xs text-muted-foreground/70 sm:text-[10px]">· {bed.blurb}</span>
+      <span className="uppercase font-medium text-foreground">{bed.name}</span>
     </h3>
     <ul className="border-l border-dashed border-codeRed/60 pl-4 py-1">
       {bed.items.map((item) => (
@@ -87,12 +82,12 @@ const Bed = ({ bed }: { bed: (typeof BEDS)[number] }) => (
           {ADMIN_ONLY_PATHS.has(item.path) ? (
             <AdminOnlyLink href={item.path} className="group flex items-baseline gap-3 py-1.5">
               <span className="shrink-0 text-xs group-hover:italic group-hover:text-codeRed">{item.title}</span>
-              <span className="hidden min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground sm:inline">{item.description}</span>
+              <span className="hidden min-w-0 flex-1 truncate text-right text-[10px] text-foreground sm:inline">{item.description}</span>
             </AdminOnlyLink>
           ) : (
             <Link href={item.path} className="group flex items-baseline gap-3 py-1.5">
               <span className="shrink-0 text-xs group-hover:italic group-hover:text-codeRed">{item.title}</span>
-              <span className="hidden min-w-0 flex-1 truncate text-right text-[10px] text-muted-foreground sm:inline">{item.description}</span>
+              <span className="hidden min-w-0 flex-1 truncate text-right text-[10px] text-foreground sm:inline">{item.description}</span>
             </Link>
           )}
         </li>
@@ -102,7 +97,7 @@ const Bed = ({ bed }: { bed: (typeof BEDS)[number] }) => (
 );
 
 const FeedDate = ({ date }: { date: string }) => (
-  <span className="text-[10px] text-muted-foreground whitespace-nowrap">
+  <span className="text-[10px] text-foreground whitespace-nowrap">
     <span className="inline sm:hidden">{formatShortDate(date)}</span>
     <span className="hidden sm:inline">{formatDate(date)}</span>
   </span>
@@ -119,7 +114,7 @@ const FeedSection = ({
 }) => (
   <div className="mb-8">
     <div className="flex justify-between text-sm items-center">
-      <h3 className="uppercase font-medium text-muted-foreground mb-2">{heading}</h3>
+      <h3 className="uppercase font-semibold text-foreground mb-2">{heading}</h3>
       <Link href={href} className="flex items-center hover:italic text-codeRed">
         ALL <ArrowRight size={14} className="ml-1" />
       </Link>
@@ -147,7 +142,7 @@ const FeedList = ({ items, empty, external }: { items: FeedItem[]; empty: string
       ))}
     </>
   ) : (
-    <p className="py-2 text-sm text-muted-foreground">{empty}</p>
+    <p className="py-2 text-sm text-foreground">{empty}</p>
   );
 
 const HOMEPAGE_CREATED = "2025-04-10";
@@ -166,8 +161,8 @@ export default async function HomePage() {
   const lastUpdated = formatDate(HOMEPAGE_LAST_UPDATED);
 
   return (
-    <div className="md:container py-10 max-w-6xl font-mono">
-      <div className="flex flex-col text-xs text-muted-foreground font-mono max-w-xl mb-6">
+    <div className="md:container py-10 max-w-6xl font-sans">
+      <div className="flex flex-col text-xs text-foreground max-w-xl mb-6 page-meta">
         <div className="w-20 h-20 mb-6">
           <AnimatedLogo />
         </div>
@@ -177,10 +172,10 @@ export default async function HomePage() {
         )}
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 font-mono">
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 font-sans">
         <div className="md:col-span-2">
-          <h1 className="font-medium">Lily's Garden</h1>
-          <div className="flex flex-col text-sm text-muted-foreground lg:max-w-xl">
+          <h1 className="text-2xl font-semibold">Lily's Garden</h1>
+          <div className="flex flex-col text-sm text-foreground lg:max-w-xl">
             <div className="mt-3 space-y-2 ">
               <div className="flex items-center">
                 <p className="text-base mr-2 font-sans">
@@ -249,8 +244,8 @@ export default async function HomePage() {
 
           {/* Four beds of four pages: sized to end about level with "Recently Tended" beside it. */}
           <div className="mt-8">
-            <h2 className="font-medium mb-1">Collections & Pages</h2>
-            <p className="text-sm text-muted-foreground mb-6 font-sans">
+            <h2 className="mb-1 text-xl font-semibold">Collections & Pages</h2>
+            <p className="text-sm text-foreground mb-6 font-sans">
               The rest of the garden, planted in beds.
             </p>
             <div className="space-y-8 lg:space-y-10">
@@ -262,7 +257,7 @@ export default async function HomePage() {
         </div>
 
         <div className="md:col-span-2">
-          <h2 className="font-medium mb-6">Recently Tended</h2>
+          <h2 className="mb-6 text-xl font-semibold">Recently Tended</h2>
           <HomeSearch />
 
           <FeedSection heading="Essays" href="/garden/essays">
@@ -286,7 +281,7 @@ export default async function HomePage() {
                 </div>
               ))
             ) : (
-              <p className="py-2 text-sm text-muted-foreground">
+              <p className="py-2 text-sm text-foreground">
                 No microblogs found
               </p>
             )}

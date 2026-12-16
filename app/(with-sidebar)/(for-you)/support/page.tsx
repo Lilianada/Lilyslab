@@ -61,14 +61,14 @@ export default function SupportPage() {
     <div className="max-w-2xl mx-auto sm:px-4 pt-16 pb-8">
       <header className="mb-8">
         <span className="text-2xl">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Support</h1>
+        <h1 className="mb-2 text-2xl font-semibold">Support</h1>
         <p className="text-sm text-muted-foreground">
           This garden has no ads and no paywall. If you enjoy it, here are a few small ways to help it grow.
         </p>
       </header>
 
       <section className="mb-12 rounded-lg border bg-card/60 p-5 sm:p-6" aria-labelledby="support-the-lab">
-        <h2 id="support-the-lab" className="mb-3 flex items-center gap-2 font-medium">
+        <h2 id="support-the-lab" className="mb-3 flex items-center gap-2 font-semibold">
           <HandHeart className="h-4 w-4 text-peach" aria-hidden="true" />
           Support the Lab
         </h2>
@@ -95,9 +95,9 @@ export default function SupportPage() {
       <ol className="space-y-6 leading-relaxed">
         {WAYS.map((way, index) => (
           <li key={way.title} className="flex gap-4">
-            <span className="font-mono text-xs text-muted-foreground pt-1 w-5 shrink-0">0{index + 1}</span>
+            <span className="font-sans text-xs text-muted-foreground pt-1 w-5 shrink-0">0{index + 1}</span>
             <div>
-              <h2 className="font-medium">{way.title}</h2>
+              <h2 className="font-semibold">{way.title}</h2>
               <p className="text-muted-foreground">{way.body}</p>
             </div>
           </li>

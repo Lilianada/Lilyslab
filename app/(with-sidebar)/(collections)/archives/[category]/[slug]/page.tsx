@@ -106,8 +106,8 @@ export default function ArchiveItemPage() {
           <>
             <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-              <h1 className="text-xl font-medium mb-3">{itemData.frontmatter.title || "Untitled"}</h1>
-              <div className="flex flex-col text-xs text-muted-foreground ">
+              <h1 className="text-2xl font-semibold mb-3">{itemData.frontmatter.title || "Untitled"}</h1>
+              <div className="flex flex-col text-xs text-muted-foreground page-meta">
                 {(itemData.frontmatter.createdAt || itemData.frontmatter.date) && (
                   <span>Created: {formatDate(itemData.frontmatter.createdAt || itemData.frontmatter.date)}</span>
                 )}

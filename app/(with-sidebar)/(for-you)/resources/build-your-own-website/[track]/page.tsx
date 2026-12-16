@@ -43,11 +43,11 @@ export default async function TrackPage({ params }: Props) {
   return (
     <div className="mx-auto w-full max-w-2xl animate-fade-in pb-8 pt-16">
       <header className="mb-8">
-        <Link href="/resources" className="font-mono text-xs text-muted-foreground hover:text-foreground">
+        <Link href="/resources" className="font-sans text-xs text-muted-foreground hover:text-foreground">
           ← Resources
         </Link>
-        <h1 className="mb-2 mt-3 text-xl font-medium">{track.title}</h1>
-        <div className="flex flex-col font-mono text-xs text-muted-foreground">
+        <h1 className="mb-2 mt-3 text-2xl font-semibold">{track.title}</h1>
+        <div className="flex flex-col font-sans text-xs text-muted-foreground">
           <div>
             Track {position + 1} of {tracks.length}
           </div>
@@ -77,7 +77,7 @@ export default async function TrackPage({ params }: Props) {
           {groupBySection(track.lessons).map((group, index) => (
             <section key={`${group.section ?? ""}-${index}`}>
               {group.section && (
-                <h2 className="mb-1 font-mono text-xs uppercase tracking-wide text-muted-foreground">{group.section}</h2>
+                <h2 className="mb-1 font-sans text-xs uppercase tracking-wide text-muted-foreground">{group.section}</h2>
               )}
               <ol start={group.lessons[0].number} className={LIST_CLASS}>
                 {group.lessons.map((lesson) => (

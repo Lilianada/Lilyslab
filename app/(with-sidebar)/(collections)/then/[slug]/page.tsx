@@ -79,8 +79,8 @@ export default function ThenEntryPage() {
             </div>
           ) : entryData ? (
             <>
-              <h1 className="text-xl font-medium mb-2">{entryData.frontmatter.title || "Untitled Entry"}</h1>
-              <div className="text-sm text-muted-foreground space-y-1">
+              <h1 className="text-2xl font-semibold mb-2">{entryData.frontmatter.title || "Untitled Entry"}</h1>
+              <div className="text-xs text-muted-foreground space-y-1 page-meta">
                 <div>Created: {entryData.frontmatter.createdAt ? formatDate(entryData.frontmatter.createdAt) : "Unknown date"}</div>
                 {entryData.frontmatter.inspiredBy && (
                   <div>Inspired by: {entryData.frontmatter.inspiredBy}</div>

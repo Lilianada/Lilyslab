@@ -102,7 +102,7 @@ export default function AMAForm({
     <Form {...form}>
       <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
         <div className="flex justify-between items-center mb-2">
-          <h3 className="text-sm font-medium">Submit your question</h3>
+          <h3 className="text-sm font-semibold">Submit your question</h3>
           <Button 
             type="button" 
             variant="ghost" 

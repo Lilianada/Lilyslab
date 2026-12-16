@@ -34,7 +34,7 @@ export default function AMAEntries({ questions, isLoading, onAdminReply }: AMAEn
 
   return (
     <section>
-      <h2 className="mb-4 text-sm font-medium">Previous Questions</h2>
+      <h2 className="mb-4 text-sm font-semibold">Previous Questions</h2>
       {isLoading ? (
         <div className="space-y-4 animate-pulse">
           <div className="h-24 bg-muted rounded-lg"></div>
@@ -44,7 +44,7 @@ export default function AMAEntries({ questions, isLoading, onAdminReply }: AMAEn
         <div className="space-y-4">
           {questions.map((q, id) => (
             <div key={id} className="p-4 border rounded-lg space-y-2 animate-in fade-in slide-in-from-bottom-3 duration-300" data-question-id={q.id} id={q.id}>
-              <div className="flex justify-between items-start font-mono">
+              <div className="flex justify-between items-start font-sans">
                 <div className="flex items-center space-x-2">
                   
                   <span className="text-xs font-medium text-peach">{q.name}</span>
@@ -81,7 +81,7 @@ export default function AMAEntries({ questions, isLoading, onAdminReply }: AMAEn
               {q.response && q.response.trim() !== "" ? (
                 <div className="mt-2 pt-2 border-t">
                   <div className="p-3 bg-card rounded-lg animate-in fade-in slide-in-from-bottom-3 duration-300">
-                    <div className="flex items-center mb-1 font-mono">
+                    <div className="flex items-center mb-1 font-sans">
                       <Crown size={12} className="mr-1 text-peach" />
                       <span className="text-xs font-medium text-peach">Lily's response</span>
                     </div>

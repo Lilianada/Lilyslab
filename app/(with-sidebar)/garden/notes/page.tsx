@@ -173,8 +173,8 @@ export default function NotesPage() {
       <div className="container max-w-3xl mx-auto px-0 sm:px-4 pt-16 pb-8">
         <header className="mb-12">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Notes</h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">
+          <h1 className="mb-2 text-2xl font-semibold">Notes</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: 2025-04-20</div>
             <div>Last updated: 2025-06-13</div>
             <div>Inspired by: Digital gardens</div>
@@ -190,7 +190,7 @@ export default function NotesPage() {
         {/* Topics List Section */}
         <div className="mt-16 pt-8 border-t border-border/50">
           <div className="mb-6">
-            <h3 className="text-sm font-medium mb-2">Future Topics</h3>
+            <h3 className="text-sm font-semibold mb-2">Future Topics</h3>
             <p className="text-xs text-muted-foreground">
               Topics I'm planning to explore and write about.
             </p>

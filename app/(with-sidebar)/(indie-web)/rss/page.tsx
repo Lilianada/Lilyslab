@@ -16,7 +16,7 @@ export default function RssPage() {
   return (
     <div className="max-w-3xl mx-auto animate-fade-in sm:px-6 py-12">
       <header className="mb-6">
-        <h1 className="mb-1 text-xl font-medium">RSS Feeds</h1>
+        <h1 className="mb-1 text-2xl font-semibold">RSS Feeds</h1>
         <p className="text-sm text-muted-foreground">
           The best way to follow along, with no algorithm in the way.
         </p>
@@ -38,7 +38,7 @@ export default function RssPage() {
           and logs from the digital garden and workshop.
         </p>
 
-        <h2 className="text-lg font-medium mt-8">Available Feed Formats</h2>
+        <h2 className="text-lg font-semibold mt-8">Available Feed Formats</h2>
         
         <div className="grid gap-4 mt-4">
           <div className="flex items-start gap-3 p-4 rounded-lg border">
@@ -46,7 +46,7 @@ export default function RssPage() {
               <RssIcon className="h-5 w-5" />
             </div>
             <div>
-              <h3 className="text-base font-medium">RSS Feed</h3>
+              <h3 className="text-base font-semibold">RSS Feed</h3>
               <p className="text-sm text-muted-foreground mb-2">
                 Standard RSS 2.0 format, compatible with most feed readers.
               </p>
@@ -69,7 +69,7 @@ export default function RssPage() {
               <RssIcon className="h-5 w-5" />
             </div>
             <div>
-              <h3 className="text-base font-medium">Atom Feed</h3>
+              <h3 className="text-base font-semibold">Atom Feed</h3>
               <p className="text-sm text-muted-foreground mb-2">
                 Atom format, an alternative to RSS with some additional features.
               </p>
@@ -90,7 +90,7 @@ export default function RssPage() {
               <FileJson className="h-5 w-5" />
             </div>
             <div>
-              <h3 className="text-base font-medium">JSON Feed</h3>
+              <h3 className="text-base font-semibold">JSON Feed</h3>
               <p className="text-sm text-muted-foreground mb-2">
                 Modern JSON format for feeds, easier to parse for developers.
               </p>
@@ -107,7 +107,7 @@ export default function RssPage() {
           </div>
         </div>
 
-        <h2 className="text-lg font-medium mt-8">How to Use</h2>
+        <h2 className="text-lg font-semibold mt-8">How to Use</h2>
         <p>
           To subscribe to these feeds, you can use any RSS reader such as:
         </p>

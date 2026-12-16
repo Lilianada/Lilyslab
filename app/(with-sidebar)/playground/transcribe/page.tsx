@@ -19,7 +19,7 @@ const STATUS_TEXT: Record<string, string> = {
 };
 
 const BUTTON =
-  "inline-flex items-center gap-1.5 rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground disabled:opacity-50";
+  "inline-flex items-center gap-1.5 rounded-full border border-border bg-muted px-3 py-1 font-sans text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground disabled:opacity-50";
 
 function formatDuration(seconds: number) {
   const m = Math.floor(seconds / 60);
@@ -189,7 +189,7 @@ export default function TranscribePage() {
       <div className="mx-auto w-full max-w-3xl animate-fade-in pb-8 pt-16 sm:px-4">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Transcriber</h1>
+          <h1 className="mb-2 text-2xl font-semibold">Transcriber</h1>
           <p className="text-sm text-muted-foreground">
             Paste a YouTube, Instagram, TikTok, Pinterest or X video link and
             get its words back as text.
@@ -212,9 +212,9 @@ export default function TranscribePage() {
     <div className="mx-auto w-full max-w-3xl animate-fade-in pb-8 pt-16 sm:px-4">
       <header className="mb-8">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Transcriber</h1>
+        <h1 className="mb-2 text-2xl font-semibold">Transcriber</h1>
         {account && (
-          <div className="flex flex-col font-mono text-xs text-muted-foreground">
+          <div className="flex flex-col font-sans text-xs text-muted-foreground">
             <div>
               Minutes left:{" "}
               <span
@@ -279,7 +279,7 @@ export default function TranscribePage() {
           </button>
         </div>
         <p
-          className="min-h-[1rem] font-mono text-xs text-muted-foreground"
+          className="min-h-[1rem] font-sans text-xs text-muted-foreground"
           aria-live="polite"
         >
           {linkCheck &&
@@ -304,7 +304,7 @@ export default function TranscribePage() {
           <div className="min-w-0">
             <h2
               id="transcript-heading"
-              className="font-mono text-xs uppercase tracking-wide text-muted-foreground"
+              className="font-sans text-xs uppercase tracking-wide text-muted-foreground"
             >
               Transcript
             </h2>
@@ -315,7 +315,7 @@ export default function TranscribePage() {
                     {job.title}
                   </p>
                 )}
-                <p className="font-mono text-xs text-muted-foreground">
+                <p className="font-sans text-xs text-muted-foreground">
                   {[
                     platform && PLATFORM_LABELS[platform],
                     job.author,

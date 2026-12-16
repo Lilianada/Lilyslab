@@ -14,7 +14,7 @@ function ConnectionList({ title, hint, posts, empty }: { title: string; hint: st
 
   return (
     <section className="min-w-0">
-      <h2 className="mb-1 font-mono text-xs uppercase tracking-wide text-muted-foreground" title={hint}>
+      <h2 className="mb-1 font-sans text-xs uppercase tracking-wide text-muted-foreground" title={hint}>
         {title}
         {posts.length > 0 && <span className="ml-1.5 opacity-70">{posts.length}</span>}
       </h2>
@@ -25,7 +25,7 @@ function ConnectionList({ title, hint, posts, empty }: { title: string; hint: st
           <ul>{rows(posts.slice(0, SHOWN))}</ul>
           {posts.length > SHOWN && (
             <details className="group/more">
-              <summary className="cursor-pointer list-none py-1 font-mono text-xs text-muted-foreground hover:text-foreground [&::-webkit-details-marker]:hidden">
+              <summary className="cursor-pointer list-none py-1 font-sans text-xs text-muted-foreground hover:text-foreground [&::-webkit-details-marker]:hidden">
                 <span className="group-open/more:hidden">{posts.length - SHOWN} more</span>
                 <span className="hidden group-open/more:inline">Show fewer</span>
               </summary>

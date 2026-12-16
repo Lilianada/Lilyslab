@@ -175,8 +175,8 @@ export default function AMAPage() {
     <div className="container max-w-2xl mx-auto py-8 px-4">
       <header className="mb-8">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Ask Me Anything</h1>
-        <div className="flex flex-col text-xs text-muted-foreground font-mono">
+        <h1 className="mb-2 text-2xl font-semibold">Ask Me Anything</h1>
+        <div className="flex flex-col text-xs text-muted-foreground font-sans">
           <div>Curious about something? </div>
           <div>Feel free to ask me any question, </div>
           <div>I'll do my best to answer it.</div>
@@ -184,7 +184,7 @@ export default function AMAPage() {
         <Button 
           variant="link"
           size="sm"
-          className="p-0 text-xs font-mono text-peach hover:underline"
+          className="p-0 text-xs font-sans text-peach hover:underline"
           onClick={() => setShowForm(true)}
           disabled={isSubmitting}
         >
@@ -194,7 +194,7 @@ export default function AMAPage() {
           <Button
             variant="link"
             size="sm"
-            className="p-0 ml-4 text-xs font-mono text-muted-foreground hover:underline"
+            className="p-0 ml-4 text-xs font-sans text-muted-foreground hover:underline"
             onClick={handleNotifyBacklog}
             disabled={isSubmitting}
           >

@@ -48,8 +48,8 @@ export default function CtrlRoomPage() {
     <div className="mx-auto w-full max-w-4xl animate-fade-in pb-8 pt-16 sm:px-4">
       <header className="mb-8">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">CTRL Room</h1>
-        <div className="flex flex-col font-mono text-xs text-muted-foreground">
+        <h1 className="mb-2 text-2xl font-semibold">CTRL Room</h1>
+        <div className="flex flex-col font-sans text-xs text-muted-foreground">
           <div>Today: {today()}</div>
           <div>Signed in as: {user?.email}</div>
         </div>
@@ -57,7 +57,7 @@ export default function CtrlRoomPage() {
         <nav className="mt-3 flex flex-wrap gap-2" aria-label="Tools">
           <Link
             href="/playground/transcribe"
-            className="rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+            className="rounded-full border border-border bg-muted px-3 py-1 font-sans text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
           >
             Transcriber →
           </Link>

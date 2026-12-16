@@ -68,7 +68,7 @@ export default function ThenPage() {
       <div className="container max-w-2xl mx-auto px-4 py-8">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="text-xl font-medium mb-2">Then</h1>
+          <h1 className="text-2xl font-semibold mb-2">Then</h1>
           <p className="text-sm text-muted-foreground">
             An archive of previous "Now" pages, capturing snapshots of what I was focused on at different points in time.
           </p>

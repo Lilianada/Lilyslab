@@ -14,8 +14,8 @@ export default function MediaDigestPage() {
     <div className="mx-auto w-full max-w-2xl animate-fade-in pb-8 pt-16">
       <header className="mb-10">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Media Digest</h1>
-        <div className="flex flex-col font-mono text-xs text-muted-foreground">
+        <h1 className="mb-2 text-2xl font-semibold">Media Digest</h1>
+        <div className="flex flex-col text-xs text-muted-foreground page-meta">
           <div>Created: 2026-11-06</div>
           {digests[0] && <div>Latest month: {digests[0].label}</div>}
           <div>Months logged: {digests.length}</div>

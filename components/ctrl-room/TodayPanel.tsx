@@ -49,7 +49,7 @@ function useLoad<T>(load: () => Promise<T>) {
 function Panel({ title, error, loaded, children }: { title: string; error: string | null; loaded: boolean; children: ReactNode }) {
   return (
     <section className="rounded-lg border bg-card/60 p-5">
-      <h2 className="mb-4 font-mono text-xs uppercase tracking-wide text-muted-foreground">{title}</h2>
+      <h2 className="mb-4 font-sans text-xs uppercase tracking-wide text-muted-foreground">{title}</h2>
       {error ? (
         <p className="text-xs text-codeRed">{error}</p>
       ) : loaded ? (
@@ -70,7 +70,7 @@ const Stat = ({ label, value }: { label: string; value: number }) => (
 
 const RankedList = ({ title, items }: { title: string; items: Ranked }) => (
   <div className="min-w-0">
-    <h3 className="mb-1 text-xs font-medium">{title}</h3>
+    <h3 className="mb-1 text-xs font-semibold">{title}</h3>
     {items.length === 0 ? (
       <p className="text-xs text-muted-foreground">Nothing yet</p>
     ) : (
@@ -242,7 +242,7 @@ function HealthPanel({ getToken }: { getToken: () => Promise<string> }) {
       {data && (
         <div className="space-y-4 text-xs">
           <div>
-            <h3 className="mb-1 font-medium">Last planted</h3>
+            <h3 className="mb-1 font-semibold">Last planted</h3>
             <ul className="space-y-0.5">
               {data.latest.map(({ label, date }) => (
                 <li key={label} className="flex justify-between gap-2 text-muted-foreground">
@@ -253,7 +253,7 @@ function HealthPanel({ getToken }: { getToken: () => Promise<string> }) {
             </ul>
           </div>
           <div>
-            <h3 className="mb-1 font-medium">Published with no text ({data.empty.length})</h3>
+            <h3 className="mb-1 font-semibold">Published with no text ({data.empty.length})</h3>
             {data.empty.length === 0 ? (
               <p className="text-muted-foreground">None. Nice.</p>
             ) : (
@@ -267,7 +267,7 @@ function HealthPanel({ getToken }: { getToken: () => Promise<string> }) {
             )}
           </div>
           <div>
-            <h3 className="mb-1 font-medium">Drafts ({data.drafts.length})</h3>
+            <h3 className="mb-1 font-semibold">Drafts ({data.drafts.length})</h3>
             {data.drafts.length === 0 ? (
               <p className="text-muted-foreground">None.</p>
             ) : (

@@ -144,8 +144,8 @@ export default function BucketListPage() {
       <div className="container max-w-2xl mx-auto p-0 sm:px-4 pt-16 pb-8">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Career Bucket List</h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">
+          <h1 className="mb-2 text-2xl font-semibold">Career Bucket List</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: April 20, 2025</div>
             <div>Last updated: June 12, 2025</div>
             <div>Inspired by: ✳︎✳︎✳︎</div>
@@ -154,15 +154,15 @@ export default function BucketListPage() {
 
         <section className="mb-16">
           <span className="text-xl mb-2">✳︎</span>
-          <h2 className="text-base font-medium tracking-tight mb-2 pb-3 text-foreground">
+          <h2 className="text-base font-semibold tracking-tight mb-2 pb-3 text-foreground">
             What I&apos;m Looking For
           </h2>
           <ol className="space-y-6 list-none pl-0">
             {lookingForItems.map((item, index) => (
               <li key={index} className="flex items-start gap-4">
-                <span className="text-sm font-mono">{index + 1}.</span>
+                <span className="text-sm font-sans">{index + 1}.</span>
                 <div>
-                  <h3 className="font-medium text-sm mb-1.5 text-foreground flex gap-2">
+                  <h3 className="font-semibold text-sm mb-1.5 text-foreground flex gap-2">
                     {item.title} {item.icon}
                   </h3>
                   <p className="text-muted-foreground text-xs leading-relaxed prose prose-sm dark:prose-invert max-w-none">
@@ -176,7 +176,7 @@ export default function BucketListPage() {
 
         <section className="mb-16">
           <span className="text-xl mb-2">✳︎</span>
-          <h2 className="text-base font-medium tracking-tight mb-2 pb-3 text-foreground">
+          <h2 className="text-base font-semibold tracking-tight mb-2 pb-3 text-foreground">
             Target Companies
           </h2>
           {isLoading ? (
@@ -202,7 +202,7 @@ export default function BucketListPage() {
                       key={item.id}
                       className="hover:bg-muted/50 transition-colors"
                     >
-                      <td className="px-3 py-2 font-mono text-muted-foreground text-xs border-r border-border">
+                      <td className="px-3 py-2 font-sans text-muted-foreground text-xs border-r border-border">
                         {String(index + 1).padStart(2, "0")}
                       </td>
                       <td
@@ -220,7 +220,7 @@ export default function BucketListPage() {
 
         <section className="mb-16">
           <span className="text-xl mb-2">✳︎</span>
-          <h2 className="text-base font-medium tracking-tight mb-2 pb-3 text-foreground">
+          <h2 className="text-base font-semibold tracking-tight mb-2 pb-3 text-foreground">
             Specifications
           </h2>
           <div className="overflow-x-auto rounded-lg border bg-card">
@@ -242,7 +242,7 @@ export default function BucketListPage() {
                       key={spec.category}
                       className="hover:bg-muted/50 transition-colors"
                     >
-                      <td className="px-3 py-2 font-mono text-muted-foreground text-xs border-r border-border">
+                      <td className="px-3 py-2 font-sans text-muted-foreground text-xs border-r border-border">
                         {spec.category}
                       </td>
                       <td
@@ -259,7 +259,7 @@ export default function BucketListPage() {
 
         <section className="mb-16">
          <span className="text-xl mb-2">✳︎</span>
-          <h2 className="text-base font-medium tracking-tight mb-2 text-foreground">
+          <h2 className="text-base font-semibold tracking-tight mb-2 text-foreground">
             Referrals Appreciated!
           </h2>
           <p className="text-muted-foreground text-sm mb-4 leading-relaxed">

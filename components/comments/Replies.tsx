@@ -19,7 +19,7 @@ const formatDate = (date: string) =>
   new Date(`${date}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 const Label = ({ htmlFor, children }: { htmlFor: string; children: React.ReactNode }) => (
-  <label htmlFor={htmlFor} className="mb-1 block font-mono text-xs text-muted-foreground">
+  <label htmlFor={htmlFor} className="mb-1 block font-sans text-xs text-muted-foreground">
     {children}
   </label>
 );
@@ -75,7 +75,7 @@ export function Replies({ page, title }: { page: string; title: string }) {
 
   return (
     <section aria-labelledby="replies-heading" className="mt-12 border-t border-dashed pt-6">
-      <h2 id="replies-heading" className="mb-4 font-mono text-xs uppercase tracking-wide text-muted-foreground">
+      <h2 id="replies-heading" className="mb-4 font-sans text-xs uppercase tracking-wide text-muted-foreground">
         {count > 0 ? `Replies (${count})` : "Replies"}
       </h2>
 

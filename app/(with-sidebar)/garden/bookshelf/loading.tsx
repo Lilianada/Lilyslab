@@ -8,7 +8,7 @@ export default function BookshelfLoading() {
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
           <div className="h-7 w-32 bg-muted animate-pulse rounded mb-2" />
-          <div className="flex flex-col gap-1 text-xs font-mono">
+          <div className="flex flex-col gap-1 text-xs font-sans">
             <div className="h-3 w-24 bg-muted animate-pulse rounded" />
             <div className="h-3 w-28 bg-muted animate-pulse rounded" />
             <div className="h-3 w-32 bg-muted animate-pulse rounded" />
@@ -20,7 +20,7 @@ export default function BookshelfLoading() {
         <section className="mb-8">
           <div className="flex items-center gap-2 mb-3">
             <BookOpen className="h-4 w-4 text-primary" />
-            <h2 className="text-base font-medium">Currently Reading</h2>
+            <h2 className="text-base font-semibold">Currently Reading</h2>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
             {Array.from({ length: 3 }).map((_, index) => (
@@ -33,7 +33,7 @@ export default function BookshelfLoading() {
         <section className="mb-8">
           <div className="flex items-center gap-2 mb-3">
             <Star className="h-4 w-4 text-primary" />
-            <h2 className="text-base font-medium">Read</h2>
+            <h2 className="text-base font-semibold">Read</h2>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
             {Array.from({ length: 8 }).map((_, index) => (

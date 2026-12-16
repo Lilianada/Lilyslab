@@ -72,7 +72,7 @@ export default function GardenPage() {
     <div className="mx-auto max-w-3xl animate-fade-in pb-8 pt-16 sm:px-4">
       <header className="mb-10">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">The Garden</h1>
+        <h1 className="mb-2 text-2xl font-semibold">The Garden</h1>
         <p className="max-w-prose text-sm text-muted-foreground">
           A growing collection of thoughts and ideas, arranged by topic rather than by date. Some are finished, most are still
           growing. Pick a topic and wander; every post links to its neighbours.{" "}
@@ -88,7 +88,7 @@ export default function GardenPage() {
       <section aria-labelledby="recent" className="mb-12">
         <h2
           id="recent"
-          className="mb-2 font-mono text-xs uppercase tracking-wide text-muted-foreground"
+          className="mb-2 font-sans text-xs uppercase tracking-wide text-muted-foreground"
         >
           Recently tended
         </h2>
@@ -102,7 +102,7 @@ export default function GardenPage() {
       <section aria-labelledby="topics" className="mb-12">
         <h2
           id="topics"
-          className="mb-4 font-mono text-xs uppercase tracking-wide text-muted-foreground"
+          className="mb-4 font-sans text-xs uppercase tracking-wide text-muted-foreground"
         >
           Topics
         </h2>
@@ -114,7 +114,7 @@ export default function GardenPage() {
                 key={topic.id}
                 className="flex flex-col rounded-lg border border-dashed border-border p-4"
               >
-                <h3 className="text-base font-medium">
+                <h3 className="text-base font-semibold">
                   <Link
                     href={`/garden/topics/${topic.id}`}
                     className="hover:text-primary hover:underline hover:underline-offset-4"
@@ -141,7 +141,7 @@ export default function GardenPage() {
                 </ul>
                 <Link
                   href={`/garden/topics/${topic.id}`}
-                  className="mt-3 inline-flex items-center gap-1 self-start font-mono text-xs text-muted-foreground hover:text-foreground"
+                  className="mt-3 inline-flex items-center gap-1 self-start font-sans text-xs text-muted-foreground hover:text-foreground"
                 >
                   {bed.length > PREVIEW
                     ? `${bed.length - PREVIEW} more in ${topic.title}`
@@ -157,7 +157,7 @@ export default function GardenPage() {
       <section aria-labelledby="elsewhere">
         <h2
           id="elsewhere"
-          className="mb-2 font-mono text-xs uppercase tracking-wide text-muted-foreground"
+          className="mb-2 font-sans text-xs uppercase tracking-wide text-muted-foreground"
         >
           Elsewhere in the garden
         </h2>

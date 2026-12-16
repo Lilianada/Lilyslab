@@ -157,7 +157,7 @@ const BRANCH =
 function Label({ node }: { node: SiteNode }) {
   if (!node.href) {
     return (
-      <span className="inline-block rounded-md border border-primary/60 bg-primary/10 px-2 py-0.5 font-mono text-xs uppercase tracking-wide">
+      <span className="inline-block rounded-md border border-primary/60 bg-primary/10 px-2 py-0.5 font-sans text-xs uppercase tracking-wide">
         {node.name}
       </span>
     );
@@ -219,8 +219,8 @@ export default function SitemapPage() {
       <div className="mx-auto w-full max-w-2xl animate-fade-in pb-8 pt-16">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Sitemap</h1>
-          <div className="flex flex-col font-mono text-xs text-muted-foreground">
+          <h1 className="mb-2 text-2xl font-semibold">Sitemap</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: June 10, 2025</div>
             <div>Last updated: November 10, 2026</div>
             <div>Pages on the map: {countPages(map)}</div>

@@ -13,7 +13,7 @@ export function BookCardSkeleton() {
         <div className="scallop right2" />
         <div className="scallop right3" />
         <div className="relative p-2 bg-muted"> 
-          <div className="flex flex-col justify-between h-full w-full px-6 py-4 font-mono border border-border rounded-md bg-card/50 paper-texture animate-pulse">
+          <div className="flex flex-col justify-between h-full w-full px-6 py-4 font-sans border border-border rounded-md bg-card/50 paper-texture animate-pulse">
             <div>
               {/* Category Placeholder */}
               <div className="h-4 w-1/4 bg-muted-foreground/30 rounded-full mb-2"></div>

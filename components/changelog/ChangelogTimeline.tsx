@@ -41,7 +41,7 @@ export default function ChangelogTimeline({ entries }: { entries: ChangelogEntry
       type="button"
       onClick={() => setFilter(value)}
       aria-pressed={filter === value}
-      className={`flex items-center gap-1.5 rounded-md border border-dashed px-2 py-1 font-mono text-xs capitalize transition-colors ${
+      className={`flex items-center gap-1.5 rounded-md border border-dashed px-2 py-1 font-sans text-xs capitalize transition-colors ${
         filter === value ? "border-codeRed text-codeRed" : "text-muted-foreground hover:text-foreground"
       }`}
     >
@@ -63,7 +63,7 @@ export default function ChangelogTimeline({ entries }: { entries: ChangelogEntry
       <div className="space-y-10">
         {years.map((year) => (
           <section key={year}>
-            <h2 className="mb-2 font-mono text-xs uppercase tracking-wide text-muted-foreground">{year}</h2>
+            <h2 className="mb-2 font-sans text-xs uppercase tracking-wide text-muted-foreground">{year}</h2>
             <ol className="divide-y divide-dashed">
               {visible
                 .filter((entry) => entry.year === year)
@@ -71,17 +71,17 @@ export default function ChangelogTimeline({ entries }: { entries: ChangelogEntry
                   <li key={entry.id}>
                     <details className="group py-4" open={entry.id === latestId}>
                       <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                        <div className="flex flex-wrap items-center gap-x-2 font-mono text-xs text-muted-foreground">
+                        <div className="flex flex-wrap items-center gap-x-2 font-sans text-xs text-muted-foreground">
                           <Dot kind={entry.kind} />
                           <span>{entry.displayDate}</span>
                           {entry.version && <span>· v{entry.version}</span>}
                           {entry.id === latestId && <span className="text-codeRed">· latest</span>}
                         </div>
                         <div className="mt-1 flex items-start justify-between gap-3">
-                          <h3 className="text-sm font-medium group-hover:text-codeRed">{entry.title}</h3>
+                          <h3 className="text-sm font-semibold group-hover:text-codeRed">{entry.title}</h3>
                           <span
                             aria-hidden="true"
-                            className="font-mono text-sm text-muted-foreground transition-transform duration-200 group-open:rotate-45"
+                            className="font-sans text-sm text-muted-foreground transition-transform duration-200 group-open:rotate-45"
                           >
                             +
                           </span>

@@ -73,10 +73,10 @@ export default function GuestbookEntries({ entries, isLoading }: GuestbookEntrie
             {label && (
               <>
                 {/* Sticks out past the list on wide screens, and sits by the name on phones. */}
-                <span className="absolute inset-y-0 left-0 hidden w-10 items-center justify-center border-r border-primary/30 font-mono text-xs uppercase tracking-wider [writing-mode:vertical-rl] rotate-180 lg:flex">
+                <span className="absolute inset-y-0 left-0 hidden w-10 items-center justify-center border-r border-primary/30 font-sans text-xs uppercase tracking-wider [writing-mode:vertical-rl] rotate-180 lg:flex">
                   {label}
                 </span>
-                <span className="mb-1.5 inline-block rounded border border-primary/50 px-1.5 font-mono text-xs uppercase tracking-wider lg:hidden">
+                <span className="mb-1.5 inline-block rounded border border-primary/50 px-1.5 font-sans text-xs uppercase tracking-wider lg:hidden">
                   {label}
                 </span>
               </>
@@ -97,7 +97,7 @@ export default function GuestbookEntries({ entries, isLoading }: GuestbookEntrie
                   entry.name
                 )}
               </h3>
-              {date && <div className="shrink-0 font-mono text-xs text-muted-foreground">{date}</div>}
+              {date && <div className="shrink-0 font-sans text-xs text-muted-foreground">{date}</div>}
             </div>
 
             <div className="mt-1 text-sm [overflow-wrap:anywhere]">

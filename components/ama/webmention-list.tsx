@@ -76,7 +76,7 @@ export function WebmentionList({ isLoading }: { isLoading: boolean }) {
 
   return (
     <section>
-      <h2 className="mb-4 text-sm font-medium">Recent Mentions</h2>
+      <h2 className="mb-4 text-sm font-semibold">Recent Mentions</h2>
       <div className="space-y-4">
         {mentions.map((mention) => (
           <Card
@@ -95,7 +95,7 @@ export function WebmentionList({ isLoading }: { isLoading: boolean }) {
                 <div>
                   <a
                     href={mention.author.url}
-                    className="text-xs font-mono hover:text-primary"
+                    className="text-xs font-sans hover:text-primary"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -119,7 +119,7 @@ export function WebmentionList({ isLoading }: { isLoading: boolean }) {
               </div>
             )}
 
-            <div className="text-xs text-muted-foreground font-mono pt-2">
+            <div className="text-xs text-muted-foreground font-sans pt-2">
               via{' '}
               <a
                 href={mention.url}

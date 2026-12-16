@@ -36,7 +36,7 @@ export default function Days365Page() {
 
   return (
     <div className="w-screen h-screen bg-neutral-100 flex flex-col items-center justify-center">
-      <h1 className="mb-4 font-bold text-2xl text-neutral-600">365 Days Challenge</h1>
+      <h1 className="mb-4 font-semibold text-3xl text-neutral-600">365 Days Challenge</h1>
       <div className="w-full h-full flex-1 flex items-center justify-center">
         <div
           className="grid w-full h-full"
@@ -52,7 +52,7 @@ export default function Days365Page() {
           {days.map((day, idx) => (
             <div
               key={day}
-              className="bg-white rounded shadow-sm border border-neutral-200 flex items-center justify-center text-xs font-mono cursor-pointer hover:bg-siteYellow-100 hover:border-siteYellow-400 transition group"
+              className="bg-white rounded shadow-sm border border-neutral-200 flex items-center justify-center text-xs font-sans cursor-pointer hover:bg-siteYellow-100 hover:border-siteYellow-400 transition group"
               title={`Day ${day}: ${getSuggestion(day - 1)}`}
             >
               <span className="text-neutral-400 group-hover:text-siteYellow-700 select-none">{day}</span>

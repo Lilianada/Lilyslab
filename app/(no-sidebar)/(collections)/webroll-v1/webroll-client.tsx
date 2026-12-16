@@ -96,7 +96,7 @@ export default function WebrollClient({ initialLinks }: WebrollClientProps) {
           >
             <ArrowLeft size={20} />
           </Link>
-          <h2 className="text-white text-xl font-bold tracking-wider underline decoration-[#fe3902] decoration-[6px] underline-offset-[-5px]">
+          <h2 className="text-white text-xl font-semibold tracking-wider underline decoration-[#fe3902] decoration-[6px] underline-offset-[-5px]">
             Webroll
           </h2>
         </div>
@@ -273,7 +273,7 @@ export default function WebrollClient({ initialLinks }: WebrollClientProps) {
                 <tbody className="border border-[#69a4ff] border-t-white">
                   {filteredLinks.map((link, index) => (
                     <tr key={link.id} className="border-b border-[#69a4ff] transition-colors hover:bg-[#fe3902] hover:text-white group">
-                      <td className="p-2 font-mono">{String(index + 1).padStart(3, '0')}</td>
+                      <td className="p-2 font-sans">{String(index + 1).padStart(3, '0')}</td>
                       <td className="p-2">
                         {link.title} {link.notes && <span className="text-[#fe3902] group-hover:text-white">{link.notes}</span>}
                       </td>
@@ -305,7 +305,7 @@ export default function WebrollClient({ initialLinks }: WebrollClientProps) {
               {filteredLinks.map((link, index) => (
                 <div key={link.id} className="border border-[#69a4ff] rounded bg-[#f5f5f5] p-3 transition-colors hover:bg-[#fe3902] hover:text-white group">
                   <div className="flex items-start justify-between gap-2 mb-2">
-                    <span className="font-mono text-xs text-[#0f02d0] group-hover:text-white">
+                    <span className="font-sans text-xs text-[#0f02d0] group-hover:text-white">
                       {String(index + 1).padStart(3, '0')}
                     </span>
                     <a

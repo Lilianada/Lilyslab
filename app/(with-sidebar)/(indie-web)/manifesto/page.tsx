@@ -53,8 +53,8 @@ export default async function WebManifestoPage() {
       <div className="space-y-8">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">{manifesto.title}</h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">
+          <h1 className="mb-2 text-2xl font-semibold">{manifesto.title}</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: {formatDate(manifesto.createdAt)}</div>
             <div>Last updated: {formatDate(manifesto.lastUpdated)}</div>
             <div>Inspired by: IndieWeb principles</div>

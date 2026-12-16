@@ -102,7 +102,7 @@ const BookCard: React.FC<BookCardProps> = ({
     // Update content structure to use book properties
     const content = (
         <div
-            className="flex flex-col justify-between h-full w-full px-6 py-4 font-mono text-black border border-black rounded-md bg-white/80 relative paper-texture"
+            className="flex flex-col justify-between h-full w-full px-6 py-4 font-sans text-black border border-black rounded-md bg-white/80 relative paper-texture"
             style={{
                 backgroundImage: 'url("/images/noise.svg")',
                 backgroundRepeat: 'repeat',
@@ -124,7 +124,7 @@ const BookCard: React.FC<BookCardProps> = ({
                     )}
                 </ul>
                 {/* Use book.genre */}
-                <h3 className="text-base font-medium text-left mb-1 truncate">{book.genre}</h3>
+                <h3 className="text-base font-semibold text-left mb-1 truncate">{book.genre}</h3>
             </div>
             {/* Dashed separator line */}
             <div className="w-full border-t-2 border-dashed border-black my-2" />

@@ -102,8 +102,8 @@ export default function GuestbookPage() {
       <div className="min-w-0">
         <header className="mb-6">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Guestbook</h1>
-          <div className="flex flex-col font-mono text-xs text-muted-foreground">
+          <h1 className="mb-2 text-2xl font-semibold">Guestbook</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: April 10, 2025</div>
             <div>Last updated: November 5, 2026</div>
             {!isLoading && entries.length > 0 && <div>Signatures: {entries.length}</div>}
@@ -172,14 +172,14 @@ export default function GuestbookPage() {
       <div className="min-w-0">
         {isSigning && (
           <div ref={formRef} className="mb-8 scroll-mt-20 rounded-xl border border-primary/40 bg-card p-4 sm:p-6">
-            <h2 className="mb-4 text-base font-medium">Sign the guestbook</h2>
+            <h2 className="mb-4 text-base font-semibold">Sign the guestbook</h2>
             <Suspense fallback={<div className="h-96 animate-pulse rounded bg-muted" />}>
               <GuestbookForm onEntryAdded={handleEntryAdded} />
             </Suspense>
           </div>
         )}
 
-        <h2 className="mb-4 text-base font-medium">
+        <h2 className="mb-4 text-base font-semibold">
          Guests
         </h2>
         <Suspense fallback={null}>

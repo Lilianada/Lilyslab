@@ -5,10 +5,10 @@ import { WanderButton } from "@/components/fun/WanderButton"
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen flex items-center justify-center px-4 py-12 font-mono animate-fade-in">
+    <div className="min-h-screen flex items-center justify-center px-4 py-12 font-sans animate-fade-in">
       <div className="max-w-md w-full">
         <p className="text-xs text-muted-foreground mb-2">404 ✳︎ bed not found</p>
-        <h1 className="text-2xl font-medium tracking-tight mb-3">Nothing's planted here.</h1>
+        <h1 className="text-3xl font-semibold tracking-tight mb-3">Nothing's planted here.</h1>
         <p className="text-sm text-muted-foreground mb-6">
           This corner of the garden is just soil. Maybe the page moved, or maybe it never grew at all. You could plant
           something while you're here.

@@ -56,7 +56,7 @@ export default function CollabPage() {
     <div className="max-w-2xl mx-auto sm:px-4 pt-16 pb-8">
       <header className="mb-8">
         <span className="text-2xl">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Collab</h1>
+        <h1 className="mb-2 text-2xl font-semibold">Collab</h1>
         <p className="text-sm text-muted-foreground">
           I like making things with other people. Here&apos;s what I&apos;m open to, and how to start.
         </p>
@@ -67,7 +67,7 @@ export default function CollabPage() {
         <ul className="space-y-5">
           {OPEN_TO.map((item) => (
             <li key={item.title}>
-              <h3 className="font-medium">{item.title}</h3>
+              <h3 className="font-semibold">{item.title}</h3>
               <p className="text-muted-foreground">{item.body}</p>
             </li>
           ))}

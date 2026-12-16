@@ -4,7 +4,7 @@ import type { Track } from "@/lib/learn";
 /** Shared look for the numbered lists on Resources and the track pages. */
 export const LIST_CLASS = "divide-y divide-dashed";
 export const ROW_CLASS = "group flex items-start gap-4 py-3 transition-colors hover:bg-muted/50";
-export const NUMBER_CLASS = "w-6 shrink-0 pt-0.5 font-mono text-xs text-muted-foreground";
+export const NUMBER_CLASS = "w-6 shrink-0 pt-0.5 font-sans text-xs text-muted-foreground";
 export const number = (position: number) => String(position).padStart(2, "0");
 
 const plural = (count: number) => `${count} ${count === 1 ? "lesson" : "lessons"}`;

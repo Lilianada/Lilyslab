@@ -57,8 +57,8 @@ export default function Page() {
         <div className="container max-w-3xl mx-auto px-0 sm:px-4 pt-16 pb-8">
           <header className="mb-8">
             <span className="text-2xl">✳︎</span>
-            <h1 className="mb-2 text-xl font-medium">My Bookshelf</h1>
-            <div className="flex flex-col text-xs text-muted-foreground font-mono">
+            <h1 className="mb-2 text-2xl font-semibold">My Bookshelf</h1>
+            <div className="flex flex-col text-xs text-muted-foreground page-meta">
               <div>Created: 2025-04-20</div>
               <div>Last updated: 2025-06-15</div>
               <div>Inspired by: Digital Gardens</div>
@@ -72,7 +72,7 @@ export default function Page() {
             <section className="mb-8">
               <div className="flex items-center gap-2 mb-3">
                 <Star className="h-4 w-4 text-primary" />
-                <h2 className="text-base font-medium">Currently Reading</h2>
+                <h2 className="text-base font-semibold">Currently Reading</h2>
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
                 {readingBooks.map((book) => (
@@ -86,7 +86,7 @@ export default function Page() {
             <section className="mb-8">
               <div className="flex items-center gap-2 mb-3">
                 <Star className="h-4 w-4 text-primary" />
-                <h2 className="text-base font-medium">Read</h2>
+                <h2 className="text-base font-semibold">Read</h2>
               </div>
               <div className="space-y-6">
                 {readByYear.map(({ year, books: yearBooks }) => (
@@ -111,7 +111,7 @@ export default function Page() {
             <section className="mb-8">
               <div className="flex items-center gap-2 mb-3">
                 <Star className="h-4 w-4 text-primary" />
-                <h2 className="text-base font-medium">TBR List</h2>
+                <h2 className="text-base font-semibold">TBR List</h2>
               </div>
               <div className="overflow-x-auto rounded-lg border border-border/60 bg-card/50">
                 <table className="min-w-full text-sm">
@@ -189,7 +189,7 @@ function BookCard({ book }: { book: Book }) {
 
       {/* Book Details */}
       <div className="p-2 flex-1 flex flex-col">
-        <h3 className="text-xs font-medium leading-tight mb-1" title={title}>
+        <h3 className="text-xs font-semibold leading-tight mb-1" title={title}>
           {title.length > 20 ? `${title.substring(0, 18)}...` : title}
         </h3>
         <p className="text-[10px] text-muted-foreground mb-1">{author}</p>

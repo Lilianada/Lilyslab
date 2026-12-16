@@ -15,7 +15,6 @@ interface EssayMarkdownWrapperProps {
 
 export function EssayMarkdownWrapper({ content }: EssayMarkdownWrapperProps) {
   return (
-    // Essay text is set in DM Mono for now, to try it out. Remove "font-dmmono essay-dm-mono" to go back.
     <div className="font-sans">
       <Suspense fallback={<MarkdownSkeleton />}>
         <MarkdownRenderer content={content} />

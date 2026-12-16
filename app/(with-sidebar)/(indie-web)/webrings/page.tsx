@@ -174,8 +174,8 @@ export default function WebringsPage() {
       >
         <header className="mb-12">
           <div className="flex flex-col mb-4">
-            <h1 className="mb-1 text-xl font-medium">Webrings</h1>
-            <p className="text-xs font-mono text-muted-foreground">
+            <h1 className="mb-1 text-2xl font-semibold">Webrings</h1>
+            <p className="text-xs font-sans text-muted-foreground">
               Collections of like-minded websites connected in a virtual circle.
             </p>
           </div>
@@ -220,7 +220,7 @@ export default function WebringsPage() {
               >
                 <div className="absolute top-0 right-0 w-20 h-20 opacity-10 rounded-full bg-gradient-to-br from-transparent to-current" />
                 
-                <h2 className="text-xl font-medium mb-3 flex items-center relative">
+                <h2 className="text-xl font-semibold mb-3 flex items-center relative">
                   <a
                     href={ring.url}
                     className="text-gray-800 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 inline-flex items-center gap-1 group/link"

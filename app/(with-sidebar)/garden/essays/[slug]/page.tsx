@@ -81,7 +81,7 @@ export default async function EssaySlugPage({ params }: PageProps) {
         <div>
           <header className="mt-4">
             <div className="flex flex-col gap-2 mb-8">
-              <div className="block font-mono text-xs text-muted-foreground">
+              <div className="block text-xs text-muted-foreground page-meta">
                 <div>
                   Created: {data.createdAt ? formatDate(data.createdAt) : "N/A"}
                 </div>
@@ -103,7 +103,7 @@ export default async function EssaySlugPage({ params }: PageProps) {
                 {isAiEdited(data) && <AiEditedBadge className="mt-2" />}
               </div>
             </div>
-            <h1 className="text-2xl font-semibold">{data.title}</h1>
+            <h1 className="text-3xl font-semibold">{data.title}</h1>
           </header>
 
           {data.coverImage && (

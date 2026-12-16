@@ -311,7 +311,7 @@ useEffect(() => {
             
             {/* Section Title */}
             <div className="mb-8">
-              <h1 className="text-2xl font-medium text-foreground mb-1">
+              <h1 className="text-3xl font-semibold text-foreground mb-1">
                 {selectedCategory}
               </h1>
             </div>
@@ -335,7 +335,7 @@ useEffect(() => {
                   }}
                 >
                   <header className="mb-3">
-                    <h2 className="text-sm font-medium text-foreground mb-1 leading-tight">
+                    <h2 className="text-sm font-semibold text-foreground mb-1 leading-tight">
                       {item.url ? (
                         <>
                           {item.url.startsWith('/') ? (

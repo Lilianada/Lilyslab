@@ -13,7 +13,7 @@ export default function PoemsPage() {
       <div className="mx-auto w-full max-w-xl pb-8 pt-16 sm:px-4">
         <header className="mb-12">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="text-xl font-medium">Poems</h1>
+          <h1 className="text-2xl font-semibold">Poems</h1>
         </header>
 
         <PoemLayoutClient poems={getAllPoems()} />

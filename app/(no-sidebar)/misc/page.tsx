@@ -37,7 +37,7 @@ export default function StuffPage() {
             <div className="flex">
               {/* Visitor Counter */}
               {[1, 3, 0, 8, 4].map((digit, i) => (
-                <div key={i} className="w-12 h-16 mr-1 border border-accent/30 rounded flex items-center justify-center bg-accent/5 text-2xl font-mono">
+                <div key={i} className="w-12 h-16 mr-1 border border-accent/30 rounded flex items-center justify-center bg-accent/5 text-2xl font-sans">
                   {digit}
                 </div>
               ))}

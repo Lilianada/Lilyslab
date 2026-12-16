@@ -90,11 +90,11 @@ export default function TagFilterClient({ bookmarks }: Props) {
           <div className="my-8">
             {/* Category filter */}
             <div className="mb-4">
-              <h3 className="mb-2 text-sm font-medium flex items-center gap-2">
+              <h3 className="mb-2 text-sm font-semibold flex items-center gap-2">
                 Categories
                 <span className="text-xs text-muted-foreground font-normal">(click to filter)</span>
               </h3>
-              <div className="flex flex-wrap gap-4 font-mono text-xs">
+              <div className="flex flex-wrap gap-4 font-sans text-xs">
                 <button
                   className={`flex items-center hover:opacity-80 hover:translate-x-0.5 transition-all cursor-pointer ${
                     selectedCategory === null ? "font-medium text-primary" : ""
@@ -150,13 +150,13 @@ export default function TagFilterClient({ bookmarks }: Props) {
             {/* Tag filter */}
             <div className="mt-6">
               <div className="flex items-center justify-between mb-2">
-                <h3 className="text-sm font-medium flex items-center gap-2">
+                <h3 className="text-sm font-semibold flex items-center gap-2">
                   Tags
                   <span className="text-xs text-muted-foreground font-normal">(click to filter)</span>
                 </h3>
                 <button 
                   onClick={() => setShowAllTags(!showAllTags)} 
-                  className="text-xs flex items-center gap-1 text-primary hover:opacity-80 transition-all font-mono"
+                  className="text-xs flex items-center gap-1 text-primary hover:opacity-80 transition-all font-sans"
                 >
                   {showAllTags ? (
                     <>
@@ -173,7 +173,7 @@ export default function TagFilterClient({ bookmarks }: Props) {
               </div>
               <div className="flex flex-wrap gap-2 transition-all duration-300">
                 <button
-                  className={`px-3 py-1 rounded-full font-mono text-xs border transition-all ${selectedTag === null
+                  className={`px-3 py-1 rounded-full font-sans text-xs border transition-all ${selectedTag === null
                       ? "bg-primary text-primary-foreground border-primary"
                       : "bg-muted border-border text-muted-foreground hover:bg-accent"
                     }`}
@@ -186,7 +186,7 @@ export default function TagFilterClient({ bookmarks }: Props) {
                 {(showAllTags ? allTags : topTags).map((tag) => (
                   <button
                     key={tag}
-                    className={`px-3 py-1 rounded-full font-mono text-xs border transition-all ${
+                    className={`px-3 py-1 rounded-full font-sans text-xs border transition-all ${
                       selectedTag === tag
                         ? "bg-primary text-primary-foreground border-primary"
                         : "bg-muted border-border text-muted-foreground hover:bg-accent"
@@ -212,7 +212,7 @@ export default function TagFilterClient({ bookmarks }: Props) {
               <ExpandingSearch value={searchQuery} onChange={setSearchQuery} label="Search bookmarks" />
               <button
                 onClick={() => setSortOrder(sortOrder === 'newest' ? 'oldest' : 'newest')}
-                className="flex items-center gap-2 px-3 py-1 text-xs font-mono bg-muted border border-border rounded-full hover:bg-accent transition-all"
+                className="flex items-center gap-2 px-3 py-1 text-xs font-sans bg-muted border border-border rounded-full hover:bg-accent transition-all"
                 title={`Sort by ${sortOrder === 'newest' ? 'oldest' : 'newest'} first`}
               >
                 <ArrowUpDown size={12} />

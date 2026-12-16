@@ -199,13 +199,13 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
   const activeShelf = categoryInfo(category);
 
   return (
-    <div className="mx-auto w-full max-w-5xl pb-8 pt-16 sm:px-4 font-mono animate-fade-in">
+    <div className="mx-auto w-full max-w-5xl pb-8 pt-16 sm:px-4 font-sans animate-fade-in">
       {/* Header */}
       <header className="mb-10 grid gap-8 lg:grid-cols-[1fr_280px] lg:items-end">
         <div>
           <span className="text-2xl animate-spin inline-block">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Webroll</h1>
-          <div className="flex flex-col text-xs text-muted-foreground">
+          <h1 className="mb-2 text-2xl font-semibold">Webroll</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: {formatDay(CREATED)}</div>
             {lastAdded && <div>Last planted: {formatDay(lastAdded)}</div>}
             <div>Kept by: Lily, by hand</div>
@@ -344,7 +344,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
       <section id="sites" className="mt-8 scroll-mt-20" aria-live="polite">
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <div>
-            {/* <h2 className="text-sm uppercase font-medium text-muted-foreground">
+            {/* <h2 className="text-sm uppercase font-semibold text-muted-foreground">
               {activeShelf ? activeShelf.label : tag ? `#${tag}` : words.length ? "Results" : "Every site"}
             </h2>
             <p className="mt-0.5 text-[11px] text-muted-foreground">
@@ -476,7 +476,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })}
-          className="inline-flex items-center gap-1 font-mono text-xs text-muted-foreground transition-colors hover:text-foreground"
+          className="inline-flex items-center gap-1 font-sans text-xs text-muted-foreground transition-colors hover:text-foreground"
         >
           <ArrowUp size={12} aria-hidden="true" />
           Back to top
@@ -686,7 +686,7 @@ function SubmitSite({ knownAddresses }: { knownAddresses: string[] }) {
     <section id="submit" className="mt-16 scroll-mt-24 rounded-xl border border-dashed p-5 sm:p-8" aria-labelledby="submit-heading">
       <div className="grid gap-8 lg:grid-cols-[1fr_1.2fr]">
         <div>
-          <h2 id="submit-heading" className="flex items-center gap-2 font-medium">
+          <h2 id="submit-heading" className="flex items-center gap-2 font-semibold">
             <span className="text-codeRed">✳︎</span> Plant a site
           </h2>
           <p className="mt-3 font-sans text-sm leading-relaxed text-muted-foreground">

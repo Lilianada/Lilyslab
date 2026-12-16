@@ -15,8 +15,8 @@ export default function HelloPage() {
       <div className="max-w-2xl mx-auto sm:px-4 pt-16 pb-8 ">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Hello</h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">
+          <h1 className="mb-2 text-2xl font-semibold">Hello</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: June 16, 2025</div>
             <div>Last updated: November 8, 2026</div>
             <div>Inspired by: Alastair Johnston</div>

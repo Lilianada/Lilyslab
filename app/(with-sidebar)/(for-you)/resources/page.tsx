@@ -22,8 +22,8 @@ export default function ResourcesPage() {
     <div className="mx-auto w-full max-w-3xl animate-fade-in pb-8 pt-16 sm:px-4">
       <header className="mb-8">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Resources</h1>
-        <div className="flex flex-col font-mono text-xs text-muted-foreground">
+        <h1 className="mb-2 text-2xl font-semibold">Resources</h1>
+        <div className="flex flex-col text-xs text-muted-foreground page-meta">
           <div>Created: May 1, 2025</div>
           <div>Last updated: November 10, 2026</div>
         </div>

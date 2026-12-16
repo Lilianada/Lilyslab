@@ -46,8 +46,8 @@ const QuotesPage: React.FC = () => {
       >
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Quotes</h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">
+          <h1 className="mb-2 text-2xl font-semibold">Quotes</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: 2025-04-20</div>
             <div>Last updated: 2025-06-21</div>
             <div>Inspired by: ✳︎✳︎✳︎</div>
@@ -67,7 +67,7 @@ const QuotesPage: React.FC = () => {
               <div key={quote.id} className="flex flex-col gap-2 sm:flex-row sm:gap-8">
                 {/* Author name on the left, or above the quote on phones */}
                 <div className="sm:w-32 sm:flex-shrink-0">
-                  <h3 className="text-sm font-medium">
+                  <h3 className="text-sm font-semibold">
                     {quote.author}
                   </h3>
                   {quote.source && (

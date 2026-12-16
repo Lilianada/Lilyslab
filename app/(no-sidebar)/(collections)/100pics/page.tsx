@@ -169,7 +169,7 @@ function ImageModal({
           <div className="flex items-start justify-between">
             <div className="flex-1">
               <h3 className="font-semibold text-gray-900 dark:text-white mb-1">{image.title}</h3>
-              <p className="text-sm text-gray-600 dark:text-gray-400 font-mono">
+              <p className="text-sm text-gray-600 dark:text-gray-400 font-sans">
                 Day {image.dayNumber} • {image.dateTaken}
               </p>
             </div>
@@ -280,7 +280,7 @@ export default function HundredPicsPage() {
           >
             <ArrowLeft className="w-4 h-4 text-gray-600 dark:text-gray-400" />
           </Link>
-          <h1 className="text-sm font-medium">100 pics in 100 days</h1>
+          <h1 className="text-sm font-semibold">100 pics in 100 days</h1>
         </div>
       </div>
       {/* Grid */}
@@ -331,7 +331,7 @@ export default function HundredPicsPage() {
                     backgroundSize: '8px 8px'
                   }}></div>
                 </div>
-                <span className="relative text-gray-400 dark:text-gray-600 font-mono font-medium text-xs hover:text-gray-500 dark:hover:text-gray-500 transition-colors duration-200">
+                <span className="relative text-gray-400 dark:text-gray-600 font-sans font-medium text-xs hover:text-gray-500 dark:hover:text-gray-500 transition-colors duration-200">
                   {day.dayNumber}
                 </span>
               </div>

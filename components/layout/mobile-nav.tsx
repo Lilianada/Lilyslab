@@ -18,7 +18,7 @@ export default function MobileNav() {
     <div className="flex items-center justify-between nav_bar p-4 w-full">
       <div className="flex items-center gap-2 min-w-0">
         <Link href="/" className="flex items-center gap-2 flex-shrink-0">
-          <h1 className="text-sm font-medium">Lily's Garden</h1>
+          <h1 className="text-sm font-semibold">Lily's Garden</h1>
         </Link>
         <Breadcrumbs />
       </div>

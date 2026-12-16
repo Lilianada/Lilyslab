@@ -107,8 +107,8 @@ export default function UsesPage() {
     <div className={`max-w-2xl w-full mx-auto sm:px-4 pt-16 pb-8 ${isLoaded ? "animate-fade-in" : "opacity-0"}`}>
       <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Uses</h1>
-        <div className="flex flex-col text-xs text-muted-foreground font-mono">
+        <h1 className="mb-2 text-2xl font-semibold">Uses</h1>
+        <div className="flex flex-col text-xs text-muted-foreground page-meta">
           <div>Created: 2025-04-15</div>
           <div>Last updated: 2025-06-20</div>
           <div>Inspired by: uses.tech</div>
@@ -138,7 +138,7 @@ export default function UsesPage() {
           {categories.map((category) => (
             <motion.section key={category.name} variants={itemVariants} // Apply item variants to each section
             >
-              <h2 className="mb-4 text-base font-medium">{category.name}</h2>
+              <h2 className="mb-4 text-base font-semibold">{category.name}</h2>
               <div className="space-y-4">
                 {category.items.map((item) => (
                   <a
@@ -149,7 +149,7 @@ export default function UsesPage() {
                     className="group block rounded-lg border p-4 transition-colors duration-200 hover:border-peach/50 hover:bg-card" // Adjusted hover bg/border
                   >
                     <div className="flex items-center justify-between">
-                      <h3 className="font-medium group-hover:text-peach text-sm transition-colors duration-200">{item.name}</h3>
+                      <h3 className="font-semibold group-hover:text-peach text-sm transition-colors duration-200">{item.name}</h3>
                       {/* Updated ExternalLink styling */}
                       <ExternalLink
                         size={16}

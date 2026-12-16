@@ -77,7 +77,7 @@ export default function ChangelogPage() {
     <div className="max-w-2xl w-full mx-auto pt-16 pb-8 animate-fade-in">
       <header className="mb-8">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-1 text-xl font-medium">Changelog</h1>
+        <h1 className="mb-1 text-2xl font-semibold">Changelog</h1>
         <p className="text-muted-foreground text-sm">
           Log of all notable changes and updates made to this website.
         </p>

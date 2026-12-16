@@ -87,8 +87,8 @@ export default function DailyLogPage() {
         {/* Main Heading - Using theme colors */}
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-2 text-xl font-medium">Project Logs</h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">          <div>Created: 2025-04-05</div>
+          <h1 className="mb-2 text-2xl font-semibold">Project Logs</h1>
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">          <div>Created: 2025-04-05</div>
           <div>Last updated: 2025-06-13</div>
           <div>Inspired by: ✳︎✳︎✳︎</div>
           </div>

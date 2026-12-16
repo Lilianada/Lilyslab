@@ -117,8 +117,8 @@ export default function BookshelfDetailPage() {
           }}
         >
           <div className="pb-4">
-            <h1 className="text-2xl font-semibold tracking-tight mb-1 text-black" style={{ letterSpacing: '-1px' }}>{book.title}</h1>
-            <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm mt-2 font-mono text-black/80">
+            <h1 className="text-3xl font-semibold tracking-tight mb-1 text-black" style={{ letterSpacing: '-1px' }}>{book.title}</h1>
+            <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm mt-2 font-sans text-black/80">
               <span>Status: {book.status.replace('-', ' ')}</span>
               {book.rating !== undefined && <span>Rating: {book.rating}/5</span>}
             </div>
@@ -130,7 +130,7 @@ export default function BookshelfDetailPage() {
             </ReactMarkdown>
           </div>
           <div className="w-full mt-8 border-t-2 border-black border-dashed mb-6" />
-          <span className="text-sm text-black/80 flex justify-end font-mono font-medium w-full">Date added: {formattedDate}</span>
+          <span className="text-sm text-black/80 flex justify-end font-sans font-medium w-full">Date added: {formattedDate}</span>
         </div>
       </div>
     </div>

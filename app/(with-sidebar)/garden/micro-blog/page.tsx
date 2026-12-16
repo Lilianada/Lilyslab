@@ -29,8 +29,8 @@ export default function MicroBlogPage() {
     <div className="max-w-2xl w-full mx-auto pt-16 pb-8 animate-fade-in">
       <header className="mb-10">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Micro-blog</h1>
-        <div className="flex flex-col text-xs text-muted-foreground font-mono">
+        <h1 className="mb-2 text-2xl font-semibold">Micro-blog</h1>
+        <div className="flex flex-col text-xs text-muted-foreground page-meta">
           <div>Created: 2025-04-15</div>
           {posts[0] && <div>Last thought: {posts[0].date.slice(0, 10)}</div>}
           <div>Thoughts so far: {posts.length}</div>
@@ -53,7 +53,7 @@ export default function MicroBlogPage() {
         <div className="space-y-10">
           {groupByMonth(posts).map(([month, monthPosts]) => (
             <section key={month}>
-              <h2 className="mb-1 font-mono text-xs uppercase tracking-wide text-muted-foreground">{month}</h2>
+              <h2 className="mb-1 font-sans text-xs uppercase tracking-wide text-muted-foreground">{month}</h2>
               <div className="divide-y divide-dashed">
                 {monthPosts.map((post) => (
                   <article

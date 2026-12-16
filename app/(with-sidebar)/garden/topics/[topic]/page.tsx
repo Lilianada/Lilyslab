@@ -31,8 +31,8 @@ export default async function TopicPage({ params }: Props) {
     <div className="mx-auto max-w-2xl animate-fade-in pb-8 pt-16 sm:px-4">
       <header className="mb-10">
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">{topic.title}</h1>
-        <p className="font-mono text-xs text-muted-foreground">
+        <h1 className="mb-2 text-2xl font-semibold">{topic.title}</h1>
+        <p className="font-sans text-xs text-muted-foreground">
           {posts.length} {posts.length === 1 ? "post" : "posts"} · newest growth first
         </p>
         <p className="mt-4 max-w-prose text-sm leading-relaxed text-muted-foreground">{topic.intro}</p>
@@ -43,7 +43,7 @@ export default async function TopicPage({ params }: Props) {
         if (group.length === 0) return null;
         return (
           <section key={stage} className="mb-10" aria-labelledby={`stage-${stage}`}>
-            <h2 id={`stage-${stage}`} className="mb-1 flex items-center gap-2 font-mono text-xs uppercase tracking-wide text-muted-foreground">
+            <h2 id={`stage-${stage}`} className="mb-1 flex items-center gap-2 font-sans text-xs uppercase tracking-wide text-muted-foreground">
               <StageIcon stage={stage} size={12} />
               {STAGES[stage].label}
               <span className="normal-case tracking-normal opacity-70">· {STAGES[stage].description.toLowerCase()}</span>
@@ -60,13 +60,13 @@ export default async function TopicPage({ params }: Props) {
       {posts.length === 0 && <p className="text-sm text-muted-foreground">Nothing planted here yet.</p>}
 
       <nav aria-label="Other topics" className="mt-16 border-t border-border pt-6">
-        <h2 className="mb-2 font-mono text-xs uppercase tracking-wide text-muted-foreground">Other topics</h2>
+        <h2 className="mb-2 font-sans text-xs uppercase tracking-wide text-muted-foreground">Other topics</h2>
         <ul className="flex flex-wrap gap-2">
           {others.map((t) => (
             <li key={t.id}>
               <Link
                 href={`/garden/topics/${t.id}`}
-                className="inline-block rounded-full border border-border bg-muted px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                className="inline-block rounded-full border border-border bg-muted px-3 py-1 font-sans text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
               >
                 {t.title}
               </Link>

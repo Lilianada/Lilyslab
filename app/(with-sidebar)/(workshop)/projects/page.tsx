@@ -58,8 +58,8 @@ export default function WorkshopLogPage() {
     <div className="max-w-2xl w-full mx-auto px-4 py-16">
       <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Projects</h1>
-        <div className="flex flex-col text-xs text-muted-foreground font-mono">
+        <h1 className="mb-2 text-2xl font-semibold">Projects</h1>
+        <div className="flex flex-col text-xs text-muted-foreground page-meta">
           <div>Created: 2025-04-01</div>
           <div>Last updated: 2025-06-14</div>
           <div>Inspired by: ✳︎✳︎✳︎</div>
@@ -81,7 +81,7 @@ export default function WorkshopLogPage() {
               >
                 {/* Number + Title */}
                 <div className="col-span-4 flex items-center gap-2">
-                  <span className="w-10 text-xs font-mono text-muted-foreground flex-shrink-0 text-left select-none">
+                  <span className="w-10 text-xs font-sans text-muted-foreground flex-shrink-0 text-left select-none">
                     {item.number}
                   </span>
                   <span className="font-medium flex items-center text-foreground" style={{ minWidth: '120px' }}>
@@ -101,7 +101,7 @@ export default function WorkshopLogPage() {
 
                 {/* Category + Icon */}
                 <div className="col-span-2 flex items-center justify-end gap-4">
-                  <span className="text-xs font-mono tracking-tight text-muted-foreground min-w-[80px] text-right">
+                  <span className="text-xs font-sans tracking-tight text-muted-foreground min-w-[80px] text-right">
                     {item.category}
                   </span>
                   {isConfidential ? (
@@ -147,7 +147,7 @@ export default function WorkshopLogPage() {
                 >
                   <div className="w-full flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-mono text-muted-foreground select-none">{item.number}</span>
+                      <span className="text-xs font-sans text-muted-foreground select-none">{item.number}</span>
                       <span className="font-medium text-foreground text-sm">{item.title}</span>
                       {item.new && (
                         <span className="ml-2 px-2 py-0.5 bg-orange-500/10 text-peach text-[10px] rounded font-bold tracking-wider">NEW</span>

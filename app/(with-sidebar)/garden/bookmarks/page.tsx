@@ -13,8 +13,8 @@ export default async function BookmarkPage() {
       <div className="container max-w-3xl mx-auto p-0 sm:px-4 pt-16 pb-8">
         <header className="mb-8">
                   <span className="text-2xl animate-spin">✳︎</span>
-                  <h1 className="mb-2 text-xl font-medium">Bookmarks</h1>
-                  <div className="flex flex-col text-xs text-muted-foreground font-mono">
+                  <h1 className="mb-2 text-2xl font-semibold">Bookmarks</h1>
+                  <div className="flex flex-col text-xs text-muted-foreground page-meta">
                     <div>Created: April 24, 2025</div>
                     <div>Last updated: May 12, 2026</div>
                     <div>Inspired by: ✳︎✳︎✳︎</div>

@@ -87,8 +87,8 @@ export default function ArchivesPage() {
       
       <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Archives</h1>
-        <div className="flex flex-col text-xs text-muted-foreground font-mono">
+        <h1 className="mb-2 text-2xl font-semibold">Archives</h1>
+        <div className="flex flex-col text-xs text-muted-foreground page-meta">
           <div>Created: June 13, 2025</div>
           <div>Last updated: ✳︎✳︎✳︎</div>
           <div>Inspired by: ✳︎✳︎✳︎</div>
@@ -104,7 +104,7 @@ export default function ArchivesPage() {
             size="sm"
             variant={filter === "all" ? "default" : "outline"}
             onClick={() => setFilter("all")}
-            className="text-xs font-mono h-8"
+            className="text-xs font-sans h-8"
           >
             All
           </Button>
@@ -112,7 +112,7 @@ export default function ArchivesPage() {
             size="sm"
             variant={filter === "writings" ? "default" : "outline"}
             onClick={() => setFilter("writings")}
-            className="text-xs font-mono h-8"
+            className="text-xs font-sans h-8"
           >
             Writings
           </Button>
@@ -120,7 +120,7 @@ export default function ArchivesPage() {
             size="sm"
             variant={filter === "notes" ? "default" : "outline"}
             onClick={() => setFilter("notes")}
-            className="text-xs font-mono h-8"
+            className="text-xs font-sans h-8"
           >
             Notes
           </Button>
@@ -128,7 +128,7 @@ export default function ArchivesPage() {
             size="sm"
             variant={filter === "wordpress-posts" ? "default" : "outline"}
             onClick={() => setFilter("wordpress-posts")}
-            className="text-xs font-mono h-8"
+            className="text-xs font-sans h-8"
           >
             WordPress
           </Button>
@@ -145,7 +145,7 @@ export default function ArchivesPage() {
         </div>
       ) : (
         <div className="overflow-x-auto rounded-lg border">
-          <table className="w-full text-sm font-mono">
+          <table className="w-full text-sm font-sans">
             <thead className="bg-muted/50">
               <tr>
                 <th className="px-3 py-2 text-left font-medium text-muted-foreground w-16 border-r border-border">

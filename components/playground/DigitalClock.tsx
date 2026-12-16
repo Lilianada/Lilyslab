@@ -198,7 +198,7 @@ const DigitalClock: React.FC = () => {
       <div className="w-full text-center pb-8 pt-8 mb-8 relative">
         <h1 
           className={cn(
-            "font-mono font-bold text-9xl md:text-[17rem] lg:text-[15rem] tracking-tight transition-colors",
+            "font-sans font-bold text-9xl md:text-[17rem] lg:text-[15rem] tracking-tight transition-colors",
             getThemeText()
           )}
         >

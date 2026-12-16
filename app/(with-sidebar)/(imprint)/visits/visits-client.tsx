@@ -350,8 +350,8 @@ export default function VisitsClient({
     <div className="mx-auto w-full max-w-3xl animate-fade-in px-4 py-12 text-[15px]">
       <header>
         <span className="text-2xl animate-spin">✳︎</span>
-        <h1 className="mb-2 text-xl font-medium">Visits</h1>
-        <div className="flex flex-col font-mono text-xs text-muted-foreground">
+        <h1 className="mb-2 text-2xl font-semibold">Visits</h1>
+        <div className="flex flex-col text-xs text-muted-foreground page-meta">
           <div>Created: December 3, 2026</div>
           <div>Last updated: December 4, 2026</div>
           <div>

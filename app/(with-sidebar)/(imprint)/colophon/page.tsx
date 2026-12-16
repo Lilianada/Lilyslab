@@ -18,7 +18,7 @@ export default function Colophon() {
       <div className="max-w-3xl mx-auto py-12 px-4 animate-fade-in">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="mb-1 text-xl font-medium tracking-tight">Colophon</h1>
+          <h1 className="mb-1 text-2xl font-semibold tracking-tight">Colophon</h1>
           <p className="text-sm text-muted-foreground mb-6">
             The tools, technologies, and inspirations behind this website.
           </p>
@@ -26,7 +26,7 @@ export default function Colophon() {
         <section className="mb-10">
           <div className="flex items-center gap-2 mb-2">
             <Code2 size={16} className="text-muted-foreground" />
-            <h2 className="font-mono text-base font-semibold">Technology</h2>
+            <h2 className="font-sans text-base font-semibold">Technology</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {[
@@ -104,7 +104,7 @@ export default function Colophon() {
         <section className="mb-10">
           <div className="flex items-center gap-2 mb-2">
             <Globe size={16} className="text-muted-foreground" />
-            <h2 className="font-mono text-base font-semibold">Inspiration</h2>
+            <h2 className="font-sans text-base font-semibold">Inspiration</h2>
           </div>
           <div className="text-sm mb-2 text-muted-foreground">
             Got design inspiration from these amazing creators:
@@ -171,7 +171,7 @@ export default function Colophon() {
         <section className="mb-10">
           <div className="flex items-center gap-2 mb-2">
             <Paintbrush size={16} className="text-muted-foreground" />
-            <h2 className="font-mono text-base font-semibold">
+            <h2 className="font-sans text-base font-semibold">
               Design Details
             </h2>
           </div>
@@ -197,7 +197,7 @@ export default function Colophon() {
         <section className="mb-10">
           <div className="flex items-center gap-2 mb-2">
             <BookOpen size={16} className="text-muted-foreground" />
-            <h2 className="font-mono text-base font-semibold">Color Palette</h2>
+            <h2 className="font-sans text-base font-semibold">Color Palette</h2>
           </div>
           <div className="flex flex-wrap gap-4 items-end mb-2">
             {/* Site palette */}
@@ -252,7 +252,7 @@ export default function Colophon() {
         <section className="mb-10">
           <div className="flex items-center gap-2 mb-2">
             <BookOpen size={16} className="text-muted-foreground" />
-            <h2 className="font-mono text-base font-semibold">Typography</h2>
+            <h2 className="font-sans text-base font-semibold">Typography</h2>
           </div>
           <div className="grid gap-3 border rounded bg-background p-4">
             <div className="">
@@ -287,7 +287,7 @@ export default function Colophon() {
         <section className="mb-10">
           <div className="flex items-center gap-2 mb-2">
             <Github size={16} className="text-muted-foreground" />
-            <h2 className="font-mono text-base font-semibold">
+            <h2 className="font-sans text-base font-semibold">
               Personal Space
             </h2>
           </div>
@@ -301,7 +301,7 @@ export default function Colophon() {
         <section className="mb-10">
           <div className="flex items-center gap-2 mb-2">
             <TriangleAlert size={16} className="text-muted-foreground" />
-            <h2 className="font-mono text-base font-semibold">Deployment</h2>
+            <h2 className="font-sans text-base font-semibold">Deployment</h2>
             <span className="ml-2 px-2 py-0.5 rounded bg-muted text-xs">
               Vercel
             </span>

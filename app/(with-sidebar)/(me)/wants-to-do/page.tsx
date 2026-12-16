@@ -56,10 +56,10 @@ export default function WantsPage() {
       <div className="container max-w-3xl mx-auto py-12 px-4 animate-fade-in">
         <header className="mb-8">
           <span className="text-2xl animate-spin">✳︎</span>
-          <h1 className="text-2xl font-medium tracking-tight mb-3">
+          <h1 className="text-3xl font-semibold tracking-tight mb-3">
             100 Things I Want To Do (or have done)
           </h1>
-          <div className="flex flex-col text-xs text-muted-foreground font-mono">
+          <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: April 11, 2026</div>
             <div>Last updated: May 25, 2026</div>
           </div>

@@ -54,7 +54,7 @@ export function ExpandingSearch({ value, onChange, label, coverRowOnPhone = fals
             placeholder={label}
             aria-label={label}
             enterKeyHint="search"
-            className="h-full min-w-0 flex-1 bg-transparent px-2 font-mono text-base outline-none placeholder:text-muted-foreground sm:text-xs [&::-webkit-search-cancel-button]:hidden"
+            className="h-full min-w-0 flex-1 bg-transparent px-2 font-sans text-base outline-none placeholder:text-muted-foreground sm:text-xs [&::-webkit-search-cancel-button]:hidden"
           />
           <button
             type="button"
