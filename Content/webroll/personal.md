@@ -351,7 +351,7 @@ date: 2026-12-03
 tags:
   - personal-site
   - writing
-notes: The Are.na co-founder's essays, talks and interviews."
+notes: "The Are.na co-founder's essays, talks and interviews."
 type: webroll
 category: personal
 id: personal-025
@@ -369,4 +369,18 @@ notes: "A personal playground and digital garden."
 type: webroll
 category: personal
 id: personal-026
+---
+
+---
+publish: true
+title: "Ben Kuhn"
+url: https://www.benkuhn.net/
+date: 2026-12-18
+tags:
+  - personal-site
+  - blog
+notes: "Essays on work, management and writing."
+type: webroll
+category: personal
+id: personal-027
 ---

@@ -84,11 +84,11 @@ export function HomeSearch() {
   }, [query, index]);
 
   return (
-    <div className="mb-6 max-w-xl" onFocus={loadIndex}>
+    <div className="mb-6" onFocus={loadIndex}>
       <SearchBar
         placeholder="Search essays, notes, poems, bookmarks, archives..."
         onSearch={setQuery}
-        className="max-w-xl"
+        className="w-full"
       />
 
       {query && (

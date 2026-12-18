@@ -208,7 +208,7 @@ export function WebrollDirectory({ sites, knownAddresses }: { sites: DirectorySi
           <div className="flex flex-col text-xs text-muted-foreground page-meta">
             <div>Created: {formatDay(CREATED)}</div>
             {lastAdded && <div>Last planted: {formatDay(lastAdded)}</div>}
-            <div>Kept by: Lily, by hand</div>
+            <div>Curated by: Lily</div>
           </div>
           <p className="mt-5 max-w-xl font-sans text-sm leading-relaxed text-muted-foreground">
             A directory of the independent web: personal sites, digital gardens, wikis, tiny sites and other corners made by
@@ -595,11 +595,11 @@ function SiteRow({ site, onTag }: { site: DirectorySite; onTag: (tag: string) =>
             {site.title}
           </a>
           {site.isNew && <NewBadge />}
-          <span className="truncate text-[11px] text-muted-foreground">{site.address}</span>
+          <span className="truncate text-xs text-muted-foreground">{site.address}</span>
         </div>
         {site.notes && <p className="mt-0.5 line-clamp-2 font-sans text-xs text-muted-foreground">{site.notes}</p>}
       </div>
-      <div className="hidden shrink-0 flex-col items-end gap-1 text-[10px] text-muted-foreground sm:flex">
+      <div className="hidden shrink-0 flex-col items-end gap-1 text-xs text-muted-foreground sm:flex">
         {shelf && (
           <span className="flex items-center gap-1.5">
             <span className="h-1.5 w-1.5 rounded-full" style={{ background: shelf.color }} aria-hidden="true" />
