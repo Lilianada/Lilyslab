@@ -1,5 +1,5 @@
 ---
-title: "Software: from infrastructure to entertainment."
+title: "Software: From Infrastructure to Entertainment."
 createdAt: 2026-12-06
 lastUpdated: 2026-12-13
 tags: 
