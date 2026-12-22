@@ -1,5 +1,5 @@
 ---
-title: Understanding how writing works
+title: Understanding How Writing Works
 createdAt: 2026-12-08
 lastUpdated: 2026-12-08
 tags: 

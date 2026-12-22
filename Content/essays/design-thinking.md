@@ -10,7 +10,7 @@ type: evergreen
 published: true
 ---
 
-Simply put, design thinkng is the ability to build software applications without working closely with a designer starts with understanding the subject.
+Design thinkng is the ability to build software applications without working closely with a designer starts with understanding the subject.
 
 It refers to a user-centric approach to solving problems creatively and iteratively. The basic idea behind design thinking is that you apply the approaches and methods of designers to the development of (web solutions, tools, and software) products (this is what the word design stands for) while also engaging in a systematic, fact-based analysis of the feasibility and economic viability of this product — just like what a researcher does (this is what the thinking part of the term stands for).
 

@@ -1,5 +1,5 @@
 ---
-title: The person left. Your value didn't.
+title: The Person Left, Your Value Didn't
 createdAt: 2026-12-02
 lastUpdated: 2026-12-02
 tags: 

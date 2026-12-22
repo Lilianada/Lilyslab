@@ -33,7 +33,7 @@ The best approaches to writing code are:
 - **Stay consistent with learning:** You have to show up consistently. Thirty minutes each day can make a better impact than a couple of hours once a week. Progress will be slow but it compounds over time. 
 - **Always ask for help:** You’ll hit roadblocks and get stuck. Unblocking yourself might require you to get help from documentation, videos and articles; that’s okay.  In fact, that’s the best time to watch or read anything because you learn better from your mistakes. You can also join a community, find an accountability partner or get a mentor. Surrounding yourself with people or having someone who understands your struggles and is willing to help makes the journey easier.
 
-My goal here is to get you to own your own website. With this in mind, rest assured that the journey won't be too difficult. It might challenge you, but fear not, with a little persistence, you'll overcome. I have prepared a simple guide to get you from novice to website owner. You can access it via the [resources](/resources) page.
+My goal is to get you to own your own website. With this in mind, rest assured that the journey won't be too difficult. It might challenge you, but fear not, with a little persistence, you'll overcome. I have prepared a simple guide to get you from novice to website owner. You can access it via the [resources](/resources) page.
 
 Learning to write code can be difficult, but the difficulty depends on what your end goal is. Software engineer or simple personal website? HTML or Java?
 

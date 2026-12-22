@@ -1,5 +1,5 @@
 ---
-title: Make notebooks fun again
+title: Make Notebooks Fun Again
 createdAt: 2026-11-13
 lastUpdated: 2026-11-17
 tags: 
